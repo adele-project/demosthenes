@@ -1,0 +1,20 @@
+# example commands
+
+CHAIN ZERO SHOT
+python scripts/run_llm_chain.py --provider openrouter --rpm-limit 19 --split test --window wchain --prompt-style zero-shot --model "nvidia/nemotron-3-ultra-550b-a55b:free" --limit-chains 0 --output results/llm/f3_example.jsonl --concurrency 2
+
+CANDIDATE ZERO SHOT
+python scripts/run_llm_candidate_selection.py --rpm-limit 25 --tpm-limit 16000 --model gemma-4-26b-a4b-it --split test --window wchain --prompt-style zero-shot --limit 0 --output results/llm/f2_example.jsonl --concurrency 6 --demo-max-candidates 40 
+
+CANDIDATE FEW SHOT 
+--prompt-style few-shot
+--selector static 
+--selector knn
+--selector target-knn
+
+
+PAIRWISE ZERO-SHOT
+python scripts/run_llm_pairwise.py --rpm-limit 10 --tpm-limit 250000 --model gemini-3.5-flash-lite --split test --window wchain --variant zero_shot --limit 0 --output results/llm/f1_example.jsonl --concurrency 2 
+
+
+--resume (flag to continue run)

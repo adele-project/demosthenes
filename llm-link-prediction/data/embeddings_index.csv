@@ -1,0 +1,2543 @@
+row_idx,doc_id,comp_id
+0,A2008_Commission of the European Communities v Salzgitter AG,A1
+1,A2008_Commission of the European Communities v Salzgitter AG,A2
+2,A2008_Commission of the European Communities v Salzgitter AG,A3
+3,A2008_Commission of the European Communities v Salzgitter AG,A4
+4,A2008_Commission of the European Communities v Salzgitter AG,A5
+5,A2008_Commission of the European Communities v Salzgitter AG,A6
+6,A2008_Commission of the European Communities v Salzgitter AG,A7
+7,A2008_Commission of the European Communities v Salzgitter AG,A8
+8,A2008_Commission of the European Communities v Salzgitter AG,A9
+9,A2008_Commission of the European Communities v Salzgitter AG,A10
+10,A2008_Commission of the European Communities v Salzgitter AG,A11
+11,A2008_Commission of the European Communities v Salzgitter AG,A12
+12,A2008_Commission of the European Communities v Salzgitter AG,A13
+13,A2008_Commission of the European Communities v Salzgitter AG,A14
+14,A2008_Commission of the European Communities v Salzgitter AG,B1
+15,A2008_Commission of the European Communities v Salzgitter AG,B2
+16,A2008_Commission of the European Communities v Salzgitter AG,C1
+17,A2008_Commission of the European Communities v Salzgitter AG,C2
+18,A2008_Commission of the European Communities v Salzgitter AG,D1
+19,A2008_Commission of the European Communities v Salzgitter AG,D2
+20,A2008_Commission of the European Communities v Salzgitter AG,D3
+21,A2008_Commission of the European Communities v Salzgitter AG,D4
+22,A2008_Commission of the European Communities v Salzgitter AG,D5
+23,A2008_Commission of the European Communities v Salzgitter AG,D6
+24,A2008_Commission of the European Communities v Salzgitter AG,D7
+25,A2008_Commission of the European Communities v Salzgitter AG,D8
+26,A2008_Commission of the European Communities v Salzgitter AG,D9
+27,A2008_Commission of the European Communities v Salzgitter AG,E1
+28,A2008_Commission of the European Communities v Salzgitter AG,E2
+29,A2008_Commission of the European Communities v Salzgitter AG,E3
+30,A2008_Commission of the European Communities v Salzgitter AG,E4
+31,A2008_Commission of the European Communities v Salzgitter AG,F1
+32,A2008_Commission of the European Communities v Salzgitter AG,F2
+33,A2008_Commission of the European Communities v Salzgitter AG,F3
+34,A2008_Commission of the European Communities v Salzgitter AG,F4
+35,A2008_Commission of the European Communities v Salzgitter AG,F5
+36,A2008_Commission of the European Communities v Salzgitter AG,F6
+37,A2008_Commission of the European Communities v Salzgitter AG,F7
+38,A2008_Commission of the European Communities v Salzgitter AG,F8
+39,A2008_Commission of the European Communities v Salzgitter AG,F8bis
+40,A2008_Commission of the European Communities v Salzgitter AG,F9
+41,A2008_Commission of the European Communities v Salzgitter AG,F10
+42,A2008_Commission of the European Communities v Salzgitter AG,F11
+43,A2008_Commission of the European Communities v Salzgitter AG,G1
+44,A2008_Commission of the European Communities v Salzgitter AG,G2
+45,A2008_Commission of the European Communities v Salzgitter AG,G3
+46,A2008_Commission of the European Communities v Salzgitter AG,G4
+47,A2008_Commission of the European Communities v Salzgitter AG,G5
+48,A2008_Commission of the European Communities v Salzgitter AG,G6
+49,A2008_Commission of the European Communities v Salzgitter AG,G7
+50,A2008_Commission of the European Communities v Salzgitter AG,G8
+51,A2008_Commission of the European Communities v Salzgitter AG,G9
+52,A2008_Commission of the European Communities v Salzgitter AG,G10
+53,A2008_Commission of the European Communities v Salzgitter AG,G11
+54,A2008_Commission of the European Communities v Salzgitter AG,G12
+55,A2008_Commission of the European Communities v Salzgitter AG,G13
+56,A2009_3F v Commission of the European Communities,A1
+57,A2009_3F v Commission of the European Communities,A2
+58,A2009_3F v Commission of the European Communities,A3
+59,A2009_3F v Commission of the European Communities,A4
+60,A2009_3F v Commission of the European Communities,A5
+61,A2009_3F v Commission of the European Communities,A6
+62,A2009_3F v Commission of the European Communities,A7
+63,A2009_3F v Commission of the European Communities,A7bis
+64,A2009_3F v Commission of the European Communities,A8
+65,A2009_3F v Commission of the European Communities,A9
+66,A2009_3F v Commission of the European Communities,A10
+67,A2009_3F v Commission of the European Communities,A11
+68,A2009_3F v Commission of the European Communities,A12
+69,A2009_3F v Commission of the European Communities,A13
+70,A2009_3F v Commission of the European Communities,A14
+71,A2009_3F v Commission of the European Communities,A15
+72,A2009_3F v Commission of the European Communities,A16
+73,A2009_3F v Commission of the European Communities,A17
+74,A2009_3F v Commission of the European Communities,A18
+75,A2009_3F v Commission of the European Communities,A19
+76,A2009_3F v Commission of the European Communities,A20
+77,A2009_3F v Commission of the European Communities,A21
+78,A2009_3F v Commission of the European Communities,A22
+79,A2009_3F v Commission of the European Communities,A23
+80,A2009_3F v Commission of the European Communities,A24
+81,A2009_3F v Commission of the European Communities,A25
+82,A2009_3F v Commission of the European Communities,A26
+83,A2009_3F v Commission of the European Communities,A27
+84,A2009_3F v Commission of the European Communities,B1
+85,A2009_3F v Commission of the European Communities,B2
+86,A2009_3F v Commission of the European Communities,B3
+87,A2009_3F v Commission of the European Communities,B4
+88,A2009_3F v Commission of the European Communities,B5
+89,A2009_3F v Commission of the European Communities,B6
+90,A2009_3F v Commission of the European Communities,B7
+91,A2009_3F v Commission of the European Communities,B8
+92,A2009_3F v Commission of the European Communities,B9
+93,A2009_3F v Commission of the European Communities,C1
+94,A2009_3F v Commission of the European Communities,C2
+95,A2009_3F v Commission of the European Communities,C3
+96,A2009_3F v Commission of the European Communities,C4
+97,A2009_3F v Commission of the European Communities,C5
+98,A2009_3F v Commission of the European Communities,C6
+99,A2009_3F v Commission of the European Communities,C7
+100,A2009_3F v Commission of the European Communities,C8
+101,A2009_3F v Commission of the European Communities,C9
+102,A2009_3F v Commission of the European Communities,C10
+103,A2009_3F v Commission of the European Communities,D1
+104,A2009_3F v Commission of the European Communities,D2
+105,A2009_3F v Commission of the European Communities,D3
+106,A2009_3F v Commission of the European Communities,D4
+107,A2009_3F v Commission of the European Communities,D5
+108,A2009_3F v Commission of the European Communities,D5bis
+109,A2009_3F v Commission of the European Communities,D6
+110,A2009_3F v Commission of the European Communities,D7
+111,A2009_3F v Commission of the European Communities,D8
+112,A2009_3F v Commission of the European Communities,D9
+113,A2009_3F v Commission of the European Communities,D10
+114,A2009_3F v Commission of the European Communities,D11
+115,A2009_3F v Commission of the European Communities,D12
+116,A2009_3F v Commission of the European Communities,D13
+117,A2009_3F v Commission of the European Communities,D14
+118,A2009_3F v Commission of the European Communities,D15
+119,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A1
+120,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A2
+121,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A3
+122,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A4
+123,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A5
+124,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A6
+125,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A7
+126,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A7bis
+127,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A8
+128,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A9
+129,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A10
+130,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A11
+131,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A12
+132,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A13
+133,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A14
+134,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A15
+135,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A16
+136,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A17
+137,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A18
+138,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,A19
+139,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,B1
+140,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,B2
+141,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,B3
+142,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,B4
+143,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,B5
+144,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,B6
+145,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,B7
+146,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,B8
+147,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,B9
+148,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,B10
+149,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C1
+150,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C2
+151,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C3
+152,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C4
+153,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C5
+154,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C6
+155,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C7
+156,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C8
+157,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C9
+158,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C10
+159,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C11
+160,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C12
+161,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C12bis
+162,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C13
+163,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C14
+164,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C15
+165,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,C16
+166,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,D1
+167,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,D2
+168,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,D3
+169,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,D4
+170,A2009_Commission of the European Communities v Koninklijke FrieslandCampina NV_M,D5
+171,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,A1
+172,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,A2
+173,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,A3
+174,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,A4
+175,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,A5
+176,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B1
+177,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B2
+178,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B3
+179,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B4
+180,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B5
+181,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B6
+182,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B7
+183,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B8
+184,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B9
+185,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B10
+186,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B10bis
+187,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B11
+188,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B12
+189,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B13
+190,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B14
+191,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B15
+192,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B16
+193,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B17
+194,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B18
+195,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B18bis
+196,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B19
+197,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B20
+198,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B21
+199,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B22
+200,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B23
+201,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B24
+202,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B25
+203,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B26
+204,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B27
+205,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B28
+206,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B29
+207,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B30
+208,A2010_NDSHT Nya Destination Stockholm Hotell & Teaterpaket AB v European Commission,B31
+209,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A1
+210,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A2
+211,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A3
+212,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A4
+213,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A5
+214,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A6
+215,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A7
+216,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A8
+217,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A9
+218,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A10
+219,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A11
+220,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A12
+221,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A13
+222,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A14
+223,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A15
+224,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A16
+225,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A17
+226,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A18
+227,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A19
+228,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A20
+229,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,A21
+230,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B1
+231,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B2
+232,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B3
+233,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B4
+234,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B5
+235,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B6
+236,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B7
+237,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B8
+238,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B9
+239,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B10
+240,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B11
+241,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B12
+242,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B13
+243,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B14
+244,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B15
+245,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B16
+246,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B17
+247,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B18
+248,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B19
+249,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B20
+250,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B21
+251,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B22
+252,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B23
+253,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B24
+254,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B25
+255,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B26
+256,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B27
+257,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B28
+258,A2011_European Commission (C-106_09 P) and Kingdom of Spain (C-107_09 P) v Government of Gibraltar and United Kingdom of Great Britain and Northern Ireland,B29
+259,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A1
+260,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A2
+261,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A3
+262,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A3bis
+263,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A4
+264,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A5
+265,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A5bis
+266,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A6
+267,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A7
+268,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A8
+269,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A9
+270,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A9bis
+271,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A9ter
+272,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A10
+273,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A11
+274,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A12
+275,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A12bis
+276,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A13
+277,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A14
+278,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A15
+279,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A16
+280,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A17
+281,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A18
+282,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A19
+283,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A20
+284,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A21
+285,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A22
+286,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A23
+287,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A24
+288,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,A25
+289,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,B1
+290,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,B2
+291,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,B3
+292,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,B4
+293,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C1
+294,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C2
+295,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C3
+296,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C4
+297,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C5
+298,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C5bis
+299,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C6
+300,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C7
+301,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C8
+302,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C8bis
+303,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C9
+304,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C10
+305,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C11
+306,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C12
+307,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C13
+308,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C14
+309,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C15
+310,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C16
+311,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C17
+312,A2012_BNP Paribas and Banca Nazionale del Lavoro SpA (BNL) v European Commission,C18
+313,A2013_European Commission v Ireland and Others,A1
+314,A2013_European Commission v Ireland and Others,A2
+315,A2013_European Commission v Ireland and Others,A3
+316,A2013_European Commission v Ireland and Others,A4
+317,A2013_European Commission v Ireland and Others,A5
+318,A2013_European Commission v Ireland and Others,A6
+319,A2013_European Commission v Ireland and Others,A7
+320,A2013_European Commission v Ireland and Others,A8
+321,A2013_European Commission v Ireland and Others,A9
+322,A2013_European Commission v Ireland and Others,A10
+323,A2013_European Commission v Ireland and Others,A11
+324,A2013_European Commission v Ireland and Others,A12
+325,A2013_European Commission v Ireland and Others,A13
+326,A2013_European Commission v Ireland and Others,A14
+327,A2013_European Commission v Ireland and Others,A15
+328,A2013_European Commission v Ireland and Others,A16
+329,A2013_European Commission v Ireland and Others,A17
+330,A2013_European Commission v Ireland and Others,A18
+331,A2013_European Commission v Ireland and Others,A19
+332,A2013_European Commission v Ireland and Others,A20
+333,A2013_European Commission v Ireland and Others,A21
+334,A2013_European Commission v Ireland and Others,A22
+335,A2013_European Commission v Ireland and Others,A23
+336,A2013_European Commission v Ireland and Others,A23bis
+337,A2013_European Commission v Ireland and Others,A24
+338,A2013_European Commission v Ireland and Others,A25
+339,A2013_European Commission v Ireland and Others,A25bis
+340,A2013_European Commission v Ireland and Others,A26
+341,A2013_European Commission v Ireland and Others,A27
+342,A2013_European Commission v Ireland and Others,A28
+343,A2013_European Commission v Ireland and Others,A29
+344,A2013_European Commission v Ireland and Others,A30
+345,A2013_European Commission v Ireland and Others,A31
+346,A2013_European Commission v Ireland and Others,A32
+347,A2013_European Commission v Ireland and Others,A33
+348,A2013_European Commission v Ireland and Others,A34
+349,A2013_European Commission v Ireland and Others,A35
+350,A2013_European Commission v Ireland and Others,A36
+351,A2013_European Commission v Ireland and Others,A37
+352,A2013_European Commission v Ireland and Others,A38
+353,A2013_European Commission v Ireland and Others,A39
+354,A2013_European Commission v Ireland and Others,A40
+355,A2013_European Commission v Ireland and Others,A41
+356,A2013_European Commission v Ireland and Others,A42
+357,A2013_European Commission v Ireland and Others,A43
+358,A2013_European Commission v Ireland and Others,A44
+359,A2013_Frucona Košice a.s. v European Commission,A1
+360,A2013_Frucona Košice a.s. v European Commission,A1bis
+361,A2013_Frucona Košice a.s. v European Commission,A1ter
+362,A2013_Frucona Košice a.s. v European Commission,A2
+363,A2013_Frucona Košice a.s. v European Commission,A3
+364,A2013_Frucona Košice a.s. v European Commission,A4
+365,A2013_Frucona Košice a.s. v European Commission,A5
+366,A2013_Frucona Košice a.s. v European Commission,A6
+367,A2013_Frucona Košice a.s. v European Commission,A7
+368,A2013_Frucona Košice a.s. v European Commission,A8
+369,A2013_Frucona Košice a.s. v European Commission,A9
+370,A2013_Frucona Košice a.s. v European Commission,A10
+371,A2013_Frucona Košice a.s. v European Commission,A11
+372,A2013_Frucona Košice a.s. v European Commission,A12
+373,A2013_Frucona Košice a.s. v European Commission,A13
+374,A2013_Frucona Košice a.s. v European Commission,A14
+375,A2013_Frucona Košice a.s. v European Commission,A15
+376,A2013_Frucona Košice a.s. v European Commission,A16
+377,A2013_Frucona Košice a.s. v European Commission,A17
+378,A2013_Frucona Košice a.s. v European Commission,A18
+379,A2013_Frucona Košice a.s. v European Commission,A19
+380,A2013_Frucona Košice a.s. v European Commission,A20
+381,A2013_Frucona Košice a.s. v European Commission,A21
+382,A2013_Frucona Košice a.s. v European Commission,A22
+383,A2013_Frucona Košice a.s. v European Commission,A23
+384,A2013_Frucona Košice a.s. v European Commission,A24
+385,A2013_Frucona Košice a.s. v European Commission,A25
+386,A2013_Frucona Košice a.s. v European Commission,A26
+387,A2013_Frucona Košice a.s. v European Commission,A27
+388,A2013_Frucona Košice a.s. v European Commission,A28
+389,A2013_Frucona Košice a.s. v European Commission,A29
+390,A2013_Frucona Košice a.s. v European Commission,A30
+391,A2013_Frucona Košice a.s. v European Commission,A31
+392,A2013_Frucona Košice a.s. v European Commission,B1
+393,A2013_Frucona Košice a.s. v European Commission,B2
+394,A2013_Frucona Košice a.s. v European Commission,B3
+395,A2013_Frucona Košice a.s. v European Commission,B4
+396,A2013_Frucona Košice a.s. v European Commission,B4bis
+397,A2013_Frucona Košice a.s. v European Commission,B5
+398,A2013_Frucona Košice a.s. v European Commission,B6
+399,A2013_Frucona Košice a.s. v European Commission,B7
+400,A2013_Frucona Košice a.s. v European Commission,B8
+401,A2013_Frucona Košice a.s. v European Commission,B9
+402,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,A1
+403,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,A2
+404,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,A3
+405,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,A4
+406,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,A5
+407,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,A6
+408,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,A7
+409,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,A8
+410,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,B1
+411,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,B2
+412,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,B3
+413,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,B4
+414,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,B5
+415,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C1
+416,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C2
+417,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C3
+418,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C4
+419,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C5
+420,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C6
+421,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C7
+422,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C8
+423,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C9
+424,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C10
+425,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C11
+426,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C12
+427,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C13
+428,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C14
+429,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,C15
+430,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D1
+431,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D2
+432,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D3
+433,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D4
+434,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D5
+435,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D6
+436,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D7
+437,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D8
+438,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D9
+439,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D10
+440,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D11
+441,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D12
+442,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D13
+443,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D14
+444,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D15
+445,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D16
+446,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D17
+447,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D18
+448,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D19
+449,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D20
+450,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D21
+451,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D22
+452,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D23
+453,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D24
+454,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D25
+455,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D26
+456,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D27
+457,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D28
+458,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D28bis
+459,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D29
+460,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D30
+461,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D31
+462,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D32
+463,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D33
+464,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D34
+465,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D35
+466,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D36
+467,A2016_European Commission v Aer Lingus Ltd and Ryanair Designated Activity Company,D37
+468,A2016_European_Commission_v_World_Duty_Free,A1
+469,A2016_European_Commission_v_World_Duty_Free,A1bis
+470,A2016_European_Commission_v_World_Duty_Free,A1ter
+471,A2016_European_Commission_v_World_Duty_Free,A1quinquies
+472,A2016_European_Commission_v_World_Duty_Free,A1quater
+473,A2016_European_Commission_v_World_Duty_Free,A2
+474,A2016_European_Commission_v_World_Duty_Free,A3
+475,A2016_European_Commission_v_World_Duty_Free,A4
+476,A2016_European_Commission_v_World_Duty_Free,A5
+477,A2016_European_Commission_v_World_Duty_Free,A6
+478,A2016_European_Commission_v_World_Duty_Free,A7
+479,A2016_European_Commission_v_World_Duty_Free,A8
+480,A2016_European_Commission_v_World_Duty_Free,A9
+481,A2016_European_Commission_v_World_Duty_Free,A10
+482,A2016_European_Commission_v_World_Duty_Free,A11
+483,A2016_European_Commission_v_World_Duty_Free,A12
+484,A2016_European_Commission_v_World_Duty_Free,A13
+485,A2016_European_Commission_v_World_Duty_Free,A14
+486,A2016_European_Commission_v_World_Duty_Free,A15
+487,A2016_European_Commission_v_World_Duty_Free,A16
+488,A2016_European_Commission_v_World_Duty_Free,A17
+489,A2016_European_Commission_v_World_Duty_Free,A18
+490,A2016_European_Commission_v_World_Duty_Free,A19
+491,A2016_European_Commission_v_World_Duty_Free,A20
+492,A2016_European_Commission_v_World_Duty_Free,A21
+493,A2016_European_Commission_v_World_Duty_Free,A22
+494,A2016_European_Commission_v_World_Duty_Free,A23
+495,A2016_European_Commission_v_World_Duty_Free,A24
+496,A2016_European_Commission_v_World_Duty_Free,A25
+497,A2016_European_Commission_v_World_Duty_Free,A26
+498,A2016_European_Commission_v_World_Duty_Free,A27
+499,A2016_European_Commission_v_World_Duty_Free,A28
+500,A2016_European_Commission_v_World_Duty_Free,A29
+501,A2016_European_Commission_v_World_Duty_Free,A30
+502,A2016_European_Commission_v_World_Duty_Free,A31
+503,A2016_European_Commission_v_World_Duty_Free,A32
+504,A2016_European_Commission_v_World_Duty_Free,A33
+505,A2016_European_Commission_v_World_Duty_Free,A34
+506,A2016_European_Commission_v_World_Duty_Free,A35
+507,A2016_European_Commission_v_World_Duty_Free,A36
+508,A2016_European_Commission_v_World_Duty_Free,A37
+509,A2016_European_Commission_v_World_Duty_Free,A38
+510,A2016_European_Commission_v_World_Duty_Free,A39
+511,A2016_European_Commission_v_World_Duty_Free,A39bis
+512,A2016_European_Commission_v_World_Duty_Free,A40
+513,A2016_European_Commission_v_World_Duty_Free,A41
+514,A2016_European_Commission_v_World_Duty_Free,A42
+515,A2016_European_Commission_v_World_Duty_Free,A43
+516,A2016_European_Commission_v_World_Duty_Free,A44
+517,A2016_European_Commission_v_World_Duty_Free,A45
+518,A2016_European_Commission_v_World_Duty_Free,A46
+519,A2016_European_Commission_v_World_Duty_Free,A47
+520,A2016_European_Commission_v_World_Duty_Free,A48
+521,A2016_European_Commission_v_World_Duty_Free,A49
+522,A2016_European_Commission_v_World_Duty_Free,A50
+523,A2016_European_Commission_v_World_Duty_Free,A51
+524,A2016_European_Commission_v_World_Duty_Free,A52
+525,A2016_European_Commission_v_World_Duty_Free,B1
+526,A2016_European_Commission_v_World_Duty_Free,B2
+527,A2016_European_Commission_v_World_Duty_Free,B3
+528,A2016_European_Commission_v_World_Duty_Free,B4
+529,A2016_European_Commission_v_World_Duty_Free,B5
+530,A2016_European_Commission_v_World_Duty_Free,B6
+531,A2016_European_Commission_v_World_Duty_Free,B7
+532,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A1
+533,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A2
+534,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A3
+535,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A3bis
+536,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A4
+537,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A4bis
+538,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A5
+539,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A6
+540,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A7
+541,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A8
+542,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A9
+543,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A10
+544,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A11
+545,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A12
+546,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A13
+547,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A14
+548,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A15
+549,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A16
+550,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,A17
+551,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B1
+552,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B2
+553,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B3
+554,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B4
+555,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B5
+556,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B6
+557,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B7
+558,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B8
+559,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B9
+560,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B10
+561,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,B11
+562,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,C1
+563,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,C2
+564,A2017_Ellinikos Chrysos AE Metalleion kai Viomichanias Chrysou v European Commission,C3
+565,A2017_European Commission v Italian Republic_DT,A1
+566,A2017_European Commission v Italian Republic_DT,A2
+567,A2017_European Commission v Italian Republic_DT,A3
+568,A2017_European Commission v Italian Republic_DT,A4
+569,A2017_European Commission v Italian Republic_DT,A5
+570,A2017_European Commission v Italian Republic_DT,A6
+571,A2017_European Commission v Italian Republic_DT,A7
+572,A2017_European Commission v Italian Republic_DT,A8
+573,A2017_European Commission v Italian Republic_DT,A9
+574,A2017_European Commission v Italian Republic_DT,A10
+575,A2017_European Commission v Italian Republic_DT,A11
+576,A2017_European Commission v Italian Republic_DT,A12
+577,A2017_European Commission v Italian Republic_DT,B1
+578,A2017_European Commission v Italian Republic_DT,B2
+579,A2017_European Commission v Italian Republic_DT,B3
+580,A2017_European Commission v Italian Republic_DT,B4
+581,A2017_European Commission v Italian Republic_DT,B5
+582,A2017_European Commission v Italian Republic_DT,B6
+583,A2017_European Commission v Italian Republic_DT,B7
+584,A2017_European Commission v Italian Republic_DT,B8
+585,A2017_European Commission v Italian Republic_DT,B9
+586,A2017_European Commission v Italian Republic_DT,B10
+587,A2017_European Commission v Italian Republic_DT,B11
+588,A2017_European Commission v Italian Republic_DT,B12
+589,A2017_European Commission v Italian Republic_DT,B13
+590,A2017_European Commission v Italian Republic_DT,B14
+591,A2017_European Commission v Italian Republic_DT,B15
+592,A2017_European Commission v Italian Republic_DT,B16
+593,A2017_European Commission v Italian Republic_DT,B17
+594,A2017_European Commission v Italian Republic_DT,B18
+595,A2017_European Commission v Italian Republic_DT,B19
+596,A2017_European Commission v Italian Republic_DT,B20
+597,A2017_European Commission v Italian Republic_DT,B21
+598,A2017_European Commission v Italian Republic_DT,B22
+599,A2017_European Commission v Italian Republic_DT,B23
+600,A2017_European Commission v Italian Republic_DT,B24
+601,A2017_European Commission v Italian Republic_DT,B25
+602,A2017_European Commission v Italian Republic_DT,B26
+603,A2017_European Commission v Italian Republic_DT,B27
+604,A2017_European Commission v Italian Republic_DT,B28
+605,A2017_European Commission v Italian Republic_DT,B29
+606,A2017_European Commission v Italian Republic_DT,B30
+607,A2017_European Commission v Italian Republic_DT,B31
+608,A2017_European Commission v Italian Republic_DT,B31bis
+609,A2017_European Commission v Italian Republic_DT,B32
+610,A2017_European Commission v Italian Republic_DT,B33
+611,A2017_European Commission v Italian Republic_DT,B34
+612,A2017_European Commission v Italian Republic_DT,B35
+613,A2017_European Commission v Italian Republic_DT,B36
+614,A2017_European Commission v Italian Republic_DT,B37
+615,A2017_European Commission v Italian Republic_DT,B38
+616,A2017_European Commission v Italian Republic_DT,B39
+617,A2017_European Commission v TV2_Danmark A_S,A1
+618,A2017_European Commission v TV2_Danmark A_S,A2
+619,A2017_European Commission v TV2_Danmark A_S,A2bis
+620,A2017_European Commission v TV2_Danmark A_S,A2ter
+621,A2017_European Commission v TV2_Danmark A_S,A2quater
+622,A2017_European Commission v TV2_Danmark A_S,A2quinquies
+623,A2017_European Commission v TV2_Danmark A_S,A3
+624,A2017_European Commission v TV2_Danmark A_S,A4
+625,A2017_European Commission v TV2_Danmark A_S,A5
+626,A2017_European Commission v TV2_Danmark A_S,A6
+627,A2017_European Commission v TV2_Danmark A_S,A7
+628,A2017_European Commission v TV2_Danmark A_S,A8
+629,A2017_European Commission v TV2_Danmark A_S,A9
+630,A2017_European Commission v TV2_Danmark A_S,A10
+631,A2017_European Commission v TV2_Danmark A_S,A11
+632,A2017_European Commission v TV2_Danmark A_S,A12
+633,A2017_European Commission v TV2_Danmark A_S,A13
+634,A2017_European Commission v TV2_Danmark A_S,A14
+635,A2017_European Commission v TV2_Danmark A_S,A15
+636,A2017_European Commission v TV2_Danmark A_S,A16
+637,A2017_European Commission v TV2_Danmark A_S,A17
+638,A2017_European Commission v TV2_Danmark A_S,A18
+639,A2017_European Commission v TV2_Danmark A_S,A19
+640,A2017_European Commission v TV2_Danmark A_S,A20
+641,A2017_European Commission v TV2_Danmark A_S,A21
+642,A2017_European Commission v TV2_Danmark A_S,A22
+643,A2017_European Commission v TV2_Danmark A_S,A23
+644,A2017_European Commission v TV2_Danmark A_S,A24
+645,A2017_European Commission v TV2_Danmark A_S,A25
+646,A2017_European Commission v TV2_Danmark A_S,A26
+647,A2017_European Commission v TV2_Danmark A_S,A27
+648,A2017_European Commission v TV2_Danmark A_S,A28
+649,A2017_European Commission v TV2_Danmark A_S,A29
+650,A2018_Commission v Spain,A1
+651,A2018_Commission v Spain,A2
+652,A2018_Commission v Spain,A3
+653,A2018_Commission v Spain,A4
+654,A2018_Commission v Spain,A5
+655,A2018_Commission v Spain,A6
+656,A2018_Commission v Spain,A7
+657,A2018_Commission v Spain,A8
+658,A2018_Commission v Spain,A9
+659,A2018_Commission v Spain,A9bis
+660,A2018_Commission v Spain,A10
+661,A2018_Commission v Spain,A10bis
+662,A2018_Commission v Spain,A10ter
+663,A2018_Commission v Spain,A10quater
+664,A2018_Commission v Spain,A10quinquies
+665,A2018_Commission v Spain,A11
+666,A2018_Commission v Spain,A12
+667,A2018_Commission v Spain,A13
+668,A2018_Commission v Spain,A14
+669,A2018_Commission v Spain,A15
+670,A2018_Commission v Spain,A16
+671,A2018_Commission v Spain,A17
+672,A2018_Commission v Spain,A18
+673,A2018_Commission v Spain,A19
+674,A2018_Commission v Spain,A20
+675,A2018_Commission v Spain,A21
+676,A2018_Commission v Spain,A22
+677,A2018_Commission v Spain,A23
+678,A2018_Commission v Spain,A24
+679,A2018_Commission v Spain,A25
+680,A2018_Commission v Spain,A26
+681,A2018_Commission v Spain,A27
+682,A2018_Commission v Spain,A28
+683,A2018_Commission v Spain,A29
+684,A2018_Commission v Spain,A30
+685,A2018_Commission v Spain,A31
+686,A2018_Commission v Spain,A32
+687,A2018_Commission v Spain,A33
+688,A2018_Commission v Spain,A34
+689,A2018_Commission v Spain,A35
+690,A2018_Commission v Spain,B1
+691,A2018_Commission v Spain,B2
+692,A2018_Commission v Spain,B3
+693,A2018_Commission v Spain,B4
+694,A2018_Commission v Spain,B5
+695,A2018_Commission v Spain,B6
+696,A2018_Commission v Spain,B7
+697,A2018_Commission v Spain,B8
+698,A2018_Commission v Spain,B9
+699,A2018_Commission v Spain,B10
+700,A2018_Commission v Spain,C1
+701,A2018_Commission v Spain,C2
+702,A2018_Commission v Spain,C3
+703,A2018_Commission v Spain,C4
+704,A2018_Commission v Spain,C5
+705,A2018_Commission v Spain,C6
+706,A2018_Commission v Spain,C7
+707,A2018_Commission v Spain,C8
+708,A2018_Commission v Spain,C9
+709,A2018_Commission v Spain,C10
+710,A2018_Commission v Spain,C11
+711,A2018_Commission v Spain,C12
+712,A2018_Commission v Spain,D1
+713,A2018_Commission v Spain,D2
+714,A2018_Commission v Spain,D3
+715,A2018_Commission v Spain,D4
+716,A2018_Commission v Spain,D5
+717,A2018_Commission v Spain,D6
+718,A2018_Commission v Spain,D7
+719,A2018_Commission v Spain,D8
+720,A2018_Commission v Spain,D9
+721,A2018_Commission v Spain,D10
+722,A2018_Commission v Spain,D11
+723,A2018_Commission v Spain,D12
+724,A2018_Commission v Spain,D13
+725,A2018_Commission v Spain,D14
+726,A2018_Commission v Spain,D15
+727,A2018_Commission v Spain,D15bis
+728,A2018_Commission v Spain,D16
+729,A2018_Commission v Spain,D17
+730,A2018_Commission v Spain,D18
+731,A2018_Commission v Spain,D19
+732,A2018_Commission v Spain,D20
+733,A2018_Commission v Spain,D21
+734,A2018_Commission v Spain,D22
+735,A2018_Commission v Spain,D22bis
+736,A2018_Commission v Spain,D23
+737,A2018_Commission v Spain,D24
+738,A2018_Commission v Spain,D25
+739,A2018_Commission v Spain,D26
+740,A2018_Commission v Spain,D27
+741,A2018_Commission v Spain,D28
+742,A2018_Commission v Spain,D29
+743,A2018_Commission v Spain,D30
+744,A2018_Commission v Spain,D31
+745,A2018_Commission v Spain,D32
+746,A2018_Commission v Spain,D33
+747,A2018_Commission v Spain,D34
+748,A2018_Dirk Andres v European Commission,A1
+749,A2018_Dirk Andres v European Commission,A2
+750,A2018_Dirk Andres v European Commission,A3
+751,A2018_Dirk Andres v European Commission,A4
+752,A2018_Dirk Andres v European Commission,A5
+753,A2018_Dirk Andres v European Commission,A6
+754,A2018_Dirk Andres v European Commission,A7
+755,A2018_Dirk Andres v European Commission,A8
+756,A2018_Dirk Andres v European Commission,A9
+757,A2018_Dirk Andres v European Commission,A10
+758,A2018_Dirk Andres v European Commission,A11
+759,A2018_Dirk Andres v European Commission,A12
+760,A2018_Dirk Andres v European Commission,A13
+761,A2018_Dirk Andres v European Commission,A14
+762,A2018_Dirk Andres v European Commission,A15
+763,A2018_Dirk Andres v European Commission,A16
+764,A2018_Dirk Andres v European Commission,A17
+765,A2018_Dirk Andres v European Commission,A18
+766,A2018_Dirk Andres v European Commission,A19
+767,A2018_Dirk Andres v European Commission,A20
+768,A2018_Dirk Andres v European Commission,B1
+769,A2018_Dirk Andres v European Commission,B2
+770,A2018_Dirk Andres v European Commission,B3
+771,A2018_Dirk Andres v European Commission,B4
+772,A2018_Dirk Andres v European Commission,B5
+773,A2018_Dirk Andres v European Commission,B5bis
+774,A2018_Dirk Andres v European Commission,B6
+775,A2018_Dirk Andres v European Commission,B7
+776,A2018_Dirk Andres v European Commission,B8
+777,A2018_Dirk Andres v European Commission,C1
+778,A2018_Dirk Andres v European Commission,C2
+779,A2018_Dirk Andres v European Commission,C3
+780,A2018_Dirk Andres v European Commission,C4
+781,A2018_Dirk Andres v European Commission,C5
+782,A2018_Dirk Andres v European Commission,C6
+783,A2018_Dirk Andres v European Commission,C7
+784,A2018_Dirk Andres v European Commission,C8
+785,A2018_Dirk Andres v European Commission,C9
+786,A2018_Dirk Andres v European Commission,C9bis
+787,A2018_Dirk Andres v European Commission,C9ter
+788,A2018_Dirk Andres v European Commission,C9quater
+789,A2018_Dirk Andres v European Commission,C9quinquies
+790,A2018_Dirk Andres v European Commission,C10
+791,A2018_Dirk Andres v European Commission,C11
+792,A2018_Dirk Andres v European Commission,C12
+793,A2018_Dirk Andres v European Commission,C13
+794,A2018_Dirk Andres v European Commission,C14
+795,A2018_Dirk Andres v European Commission,C15
+796,A2018_Dirk Andres v European Commission,C16
+797,A2018_Dirk Andres v European Commission,C17
+798,A2018_Dirk Andres v European Commission,C18
+799,A2018_Dirk Andres v European Commission,C19
+800,A2018_Dirk Andres v European Commission,C19bis
+801,A2018_Dirk Andres v European Commission,C20
+802,A2018_Dirk Andres v European Commission,C21
+803,A2018_Dirk Andres v European Commission,C22
+804,A2018_Dirk Andres v European Commission,C23
+805,A2018_Dirk Andres v European Commission,C24
+806,A2018_Dirk Andres v European Commission,C25
+807,A2018_Dirk Andres v European Commission,C26
+808,A2018_Dirk Andres v European Commission,C27
+809,A2018_Dirk Andres v European Commission,C28
+810,A2018_Dirk Andres v European Commission,C29
+811,A2018_Dirk Andres v European Commission,C30
+812,A2018_Dirk Andres v European Commission,C31
+813,A2018_Dirk Andres v European Commission,C32
+814,A2018_Dirk Andres v European Commission,C32bis
+815,A2018_Dirk Andres v European Commission,C33
+816,A2018_Dirk Andres v European Commission,C34
+817,A2018_Dirk Andres v European Commission,C35
+818,A2018_Dirk Andres v European Commission,C36
+819,A2018_Dirk Andres v European Commission,C37
+820,A2018_Dirk Andres v European Commission,C38
+821,A2018_Dirk Andres v European Commission,C39
+822,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A1
+823,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A1bis
+824,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A2
+825,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A3
+826,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A3bis
+827,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A4
+828,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A5
+829,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A6
+830,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A7
+831,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A8
+832,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A9
+833,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A10
+834,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A11
+835,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A12
+836,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A13
+837,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A14
+838,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A15
+839,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A16
+840,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A17
+841,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A18
+842,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A19
+843,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A20
+844,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A21
+845,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A22
+846,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A23
+847,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A24
+848,A2018_Scuola Elementare Maria Montessori Srl v European Commission,A25
+849,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B1
+850,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B2
+851,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B3
+852,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B4
+853,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B5
+854,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B6
+855,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B7
+856,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B8
+857,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B9
+858,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B10
+859,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B11
+860,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B12
+861,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B13
+862,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B14
+863,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B15
+864,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B16
+865,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B17
+866,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B18
+867,A2018_Scuola Elementare Maria Montessori Srl v European Commission,B19
+868,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C1
+869,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C2
+870,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C3
+871,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C4
+872,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C5
+873,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C6
+874,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C7
+875,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C8
+876,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C9
+877,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C10
+878,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C11
+879,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C12
+880,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C13
+881,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C14
+882,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C15
+883,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C16
+884,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C17
+885,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C18
+886,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C19
+887,A2018_Scuola Elementare Maria Montessori Srl v European Commission,C20
+888,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D1
+889,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D2
+890,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D3
+891,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D4
+892,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D5
+893,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D6
+894,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D7
+895,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D8
+896,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D9
+897,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D10
+898,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D11
+899,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D12
+900,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D13
+901,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D14
+902,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D15
+903,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D16
+904,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D17
+905,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D18
+906,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D19
+907,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D20
+908,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D21
+909,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D22
+910,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D23
+911,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D23bis
+912,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D24
+913,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D25
+914,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D26
+915,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D27
+916,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D28
+917,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D29
+918,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D30
+919,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D31
+920,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D32
+921,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D33
+922,A2018_Scuola Elementare Maria Montessori Srl v European Commission,D34
+923,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E1
+924,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E2
+925,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E3
+926,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E4
+927,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E5
+928,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E6
+929,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E7
+930,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E8
+931,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E9
+932,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E10
+933,A2018_Scuola Elementare Maria Montessori Srl v European Commission,E11
+934,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A1
+935,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A2
+936,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A3
+937,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A4
+938,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A5
+939,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A6
+940,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A7
+941,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A8
+942,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A8bis
+943,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A9
+944,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A10
+945,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A11
+946,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A12
+947,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A13
+948,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A14
+949,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A15
+950,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A16
+951,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A17
+952,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A18
+953,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A19
+954,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A20
+955,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A21
+956,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A22
+957,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A23
+958,R1997_Tiercé Ladbroke SA v Commission of the European Communities,A24
+959,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A1
+960,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A2
+961,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A3
+962,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A4
+963,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A5
+964,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A6
+965,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A7
+966,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A8
+967,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A9
+968,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A10
+969,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A11
+970,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A12
+971,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A13
+972,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A14
+973,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A15
+974,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A16
+975,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A17
+976,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A18
+977,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A19
+978,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A20
+979,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A21
+980,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A22
+981,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A23
+982,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A24
+983,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A25
+984,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A26
+985,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A27
+986,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A28
+987,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A29
+988,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A30
+989,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A31
+990,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A32
+991,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A33
+992,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A34
+993,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,A35
+994,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,B1
+995,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,B2
+996,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,B3
+997,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,B4
+998,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,B5
+999,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,B6
+1000,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,B7
+1001,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C1
+1002,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C2
+1003,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C3
+1004,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C4
+1005,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C5
+1006,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C6
+1007,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C7
+1008,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C8
+1009,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C9
+1010,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C10
+1011,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,C11
+1012,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,D1
+1013,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,D2
+1014,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,D3
+1015,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,D4
+1016,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,D5
+1017,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,D6
+1018,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,D7
+1019,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,D8
+1020,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E1
+1021,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E2
+1022,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E3
+1023,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E4
+1024,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E5
+1025,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E6
+1026,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E7
+1027,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E8
+1028,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E9
+1029,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E10
+1030,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E11
+1031,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E12
+1032,R2000_French Republic v Ladbroke Racing Ltd and Commission of the European Communitie,E13
+1033,R2002_Associação dos Refinadores de Açúcar Portugueses,A1
+1034,R2002_Associação dos Refinadores de Açúcar Portugueses,A2
+1035,R2002_Associação dos Refinadores de Açúcar Portugueses,A3
+1036,R2002_Associação dos Refinadores de Açúcar Portugueses,A4
+1037,R2002_Associação dos Refinadores de Açúcar Portugueses,A5
+1038,R2002_Associação dos Refinadores de Açúcar Portugueses,A6
+1039,R2002_Associação dos Refinadores de Açúcar Portugueses,A6bis
+1040,R2002_Associação dos Refinadores de Açúcar Portugueses,A7
+1041,R2002_Associação dos Refinadores de Açúcar Portugueses,B1
+1042,R2002_Associação dos Refinadores de Açúcar Portugueses,B2
+1043,R2002_Associação dos Refinadores de Açúcar Portugueses,B3
+1044,R2002_Associação dos Refinadores de Açúcar Portugueses,B4
+1045,R2002_Associação dos Refinadores de Açúcar Portugueses,B5
+1046,R2002_Associação dos Refinadores de Açúcar Portugueses,B6
+1047,R2002_Associação dos Refinadores de Açúcar Portugueses,B7
+1048,R2002_Associação dos Refinadores de Açúcar Portugueses,B7bis
+1049,R2002_Associação dos Refinadores de Açúcar Portugueses,B8
+1050,R2002_Associação dos Refinadores de Açúcar Portugueses,B9
+1051,R2002_Associação dos Refinadores de Açúcar Portugueses,B10
+1052,R2002_Associação dos Refinadores de Açúcar Portugueses,B11
+1053,R2002_Associação dos Refinadores de Açúcar Portugueses,B12
+1054,R2002_Associação dos Refinadores de Açúcar Portugueses,B13
+1055,R2002_Associação dos Refinadores de Açúcar Portugueses,B14
+1056,R2002_Associação dos Refinadores de Açúcar Portugueses,B15
+1057,R2002_Associação dos Refinadores de Açúcar Portugueses,B16
+1058,R2002_Associação dos Refinadores de Açúcar Portugueses,B17
+1059,R2002_Associação dos Refinadores de Açúcar Portugueses,C1
+1060,R2002_Associação dos Refinadores de Açúcar Portugueses,C2
+1061,R2002_Associação dos Refinadores de Açúcar Portugueses,C2bis
+1062,R2002_Associação dos Refinadores de Açúcar Portugueses,C3
+1063,R2002_Associação dos Refinadores de Açúcar Portugueses,C4
+1064,R2002_Associação dos Refinadores de Açúcar Portugueses,C5
+1065,R2002_Associação dos Refinadores de Açúcar Portugueses,C6
+1066,R2002_Associação dos Refinadores de Açúcar Portugueses,C7
+1067,R2002_Associação dos Refinadores de Açúcar Portugueses,C8
+1068,R2002_Associação dos Refinadores de Açúcar Portugueses,C9
+1069,R2002_Associação dos Refinadores de Açúcar Portugueses,C10
+1070,R2002_Associação dos Refinadores de Açúcar Portugueses,C11
+1071,R2002_Associação dos Refinadores de Açúcar Portugueses,D1
+1072,R2002_Associação dos Refinadores de Açúcar Portugueses,D2
+1073,R2002_Associação dos Refinadores de Açúcar Portugueses,D3
+1074,R2002_Associação dos Refinadores de Açúcar Portugueses,D4
+1075,R2002_Associação dos Refinadores de Açúcar Portugueses,D5
+1076,R2002_Associação dos Refinadores de Açúcar Portugueses,D6
+1077,R2002_Associação dos Refinadores de Açúcar Portugueses,D7
+1078,R2002_Associação dos Refinadores de Açúcar Portugueses,D8
+1079,R2002_Associação dos Refinadores de Açúcar Portugueses,D9
+1080,R2002_Associação dos Refinadores de Açúcar Portugueses,D10
+1081,R2002_Associação dos Refinadores de Açúcar Portugueses,D11
+1082,R2002_Associação dos Refinadores de Açúcar Portugueses,D12
+1083,R2002_Associação dos Refinadores de Açúcar Portugueses,D13
+1084,R2002_Associação dos Refinadores de Açúcar Portugueses,D14
+1085,R2002_Associação dos Refinadores de Açúcar Portugueses,E1
+1086,R2002_Associação dos Refinadores de Açúcar Portugueses,E2
+1087,R2002_Associação dos Refinadores de Açúcar Portugueses,E3
+1088,R2002_Associação dos Refinadores de Açúcar Portugueses,E4
+1089,R2002_Associação dos Refinadores de Açúcar Portugueses,E5
+1090,R2002_Associação dos Refinadores de Açúcar Portugueses,E6
+1091,R2002_Associação dos Refinadores de Açúcar Portugueses,E7
+1092,R2002_Associação dos Refinadores de Açúcar Portugueses,E8
+1093,R2002_Associação dos Refinadores de Açúcar Portugueses,E9
+1094,R2002_Associação dos Refinadores de Açúcar Portugueses,E10
+1095,R2002_Associação dos Refinadores de Açúcar Portugueses,E11
+1096,R2002_Associação dos Refinadores de Açúcar Portugueses,E12
+1097,R2002_Associação dos Refinadores de Açúcar Portugueses,E12bis
+1098,R2002_Associação dos Refinadores de Açúcar Portugueses,E13
+1099,R2002_Associação dos Refinadores de Açúcar Portugueses,E14
+1100,R2002_Associação dos Refinadores de Açúcar Portugueses,E15
+1101,R2002_Associação dos Refinadores de Açúcar Portugueses,E16
+1102,R2002_Associação dos Refinadores de Açúcar Portugueses,E17
+1103,R2002_Associação dos Refinadores de Açúcar Portugueses,E18
+1104,R2002_Associação dos Refinadores de Açúcar Portugueses,E19
+1105,R2002_Associação dos Refinadores de Açúcar Portugueses,E20
+1106,R2002_Associação dos Refinadores de Açúcar Portugueses,E21
+1107,R2002_Associação dos Refinadores de Açúcar Portugueses,E22
+1108,R2002_Associação dos Refinadores de Açúcar Portugueses,E23
+1109,R2002_Associação dos Refinadores de Açúcar Portugueses,E24
+1110,R2002_Associação dos Refinadores de Açúcar Portugueses,F1
+1111,R2002_Associação dos Refinadores de Açúcar Portugueses,F2
+1112,R2002_Associação dos Refinadores de Açúcar Portugueses,F3
+1113,R2002_Associação dos Refinadores de Açúcar Portugueses,F4
+1114,R2002_Associação dos Refinadores de Açúcar Portugueses,F5
+1115,R2002_Associação dos Refinadores de Açúcar Portugueses,F6
+1116,R2002_Associação dos Refinadores de Açúcar Portugueses,F7
+1117,R2002_Associação dos Refinadores de Açúcar Portugueses,F8
+1118,R2002_Associação dos Refinadores de Açúcar Portugueses,F9
+1119,R2002_Associação dos Refinadores de Açúcar Portugueses,F10
+1120,R2002_Associação dos Refinadores de Açúcar Portugueses,F11
+1121,R2002_Associação dos Refinadores de Açúcar Portugueses,F12
+1122,R2002_Associação dos Refinadores de Açúcar Portugueses,F13
+1123,R2002_Associação dos Refinadores de Açúcar Portugueses,G1
+1124,R2002_Associação dos Refinadores de Açúcar Portugueses,G2
+1125,R2002_Associação dos Refinadores de Açúcar Portugueses,G3
+1126,R2002_Associação dos Refinadores de Açúcar Portugueses,G4
+1127,R2002_Associação dos Refinadores de Açúcar Portugueses,G5
+1128,R2002_Associação dos Refinadores de Açúcar Portugueses,G6
+1129,R2002_Associação dos Refinadores de Açúcar Portugueses,G7
+1130,R2002_Associação dos Refinadores de Açúcar Portugueses,G8
+1131,R2002_Associação dos Refinadores de Açúcar Portugueses,G9
+1132,R2002_Associação dos Refinadores de Açúcar Portugueses,G10
+1133,R2002_Associação dos Refinadores de Açúcar Portugueses,H1
+1134,R2002_Associação dos Refinadores de Açúcar Portugueses,H2
+1135,R2002_Associação dos Refinadores de Açúcar Portugueses,H3
+1136,R2002_Associação dos Refinadores de Açúcar Portugueses,H4
+1137,R2002_Associação dos Refinadores de Açúcar Portugueses,H5
+1138,R2002_Associação dos Refinadores de Açúcar Portugueses,H6
+1139,R2002_Associação dos Refinadores de Açúcar Portugueses,H7
+1140,R2002_Associação dos Refinadores de Açúcar Portugueses,H8
+1141,R2002_Associação dos Refinadores de Açúcar Portugueses,H9
+1142,R2002_Associação dos Refinadores de Açúcar Portugueses,H10
+1143,R2002_Associação dos Refinadores de Açúcar Portugueses,H11
+1144,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A1
+1145,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A2
+1146,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A3
+1147,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A4
+1148,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A5
+1149,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A6
+1150,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A7
+1151,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A8
+1152,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A9
+1153,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A10
+1154,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A11
+1155,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A12
+1156,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,A13
+1157,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,B1
+1158,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,B2
+1159,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,B3
+1160,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,B4
+1161,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,B5
+1162,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,B6
+1163,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,B7
+1164,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,B8
+1165,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,C1
+1166,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,C2
+1167,R2004_Daewoo Electronics Manufacturing España SA and Territorio Histórico de Álava - Diputación Foral de Álava v Commission of the European Communities,C3
+1168,R2004_Italian Republic v Commission of the European Communities,A1
+1169,R2004_Italian Republic v Commission of the European Communities,A2
+1170,R2004_Italian Republic v Commission of the European Communities,A3
+1171,R2004_Italian Republic v Commission of the European Communities,A4
+1172,R2004_Italian Republic v Commission of the European Communities,A5
+1173,R2004_Italian Republic v Commission of the European Communities,A5bis
+1174,R2004_Italian Republic v Commission of the European Communities,A6
+1175,R2004_Italian Republic v Commission of the European Communities,A7
+1176,R2004_Italian Republic v Commission of the European Communities,A8
+1177,R2004_Italian Republic v Commission of the European Communities,A9
+1178,R2004_Italian Republic v Commission of the European Communities,A10
+1179,R2004_Italian Republic v Commission of the European Communities,A11
+1180,R2004_Italian Republic v Commission of the European Communities,A12
+1181,R2004_Italian Republic v Commission of the European Communities,B1
+1182,R2004_Italian Republic v Commission of the European Communities,B2
+1183,R2004_Italian Republic v Commission of the European Communities,B3
+1184,R2004_Italian Republic v Commission of the European Communities,B4
+1185,R2004_Italian Republic v Commission of the European Communities,B5
+1186,R2004_Italian Republic v Commission of the European Communities,B6
+1187,R2004_Italian Republic v Commission of the European Communities,B7
+1188,R2004_Italian Republic v Commission of the European Communities,B8
+1189,R2004_Italian Republic v Commission of the European Communities,B9
+1190,R2004_Italian Republic v Commission of the European Communities,B10
+1191,R2004_Italian Republic v Commission of the European Communities,B11
+1192,R2004_Italian Republic v Commission of the European Communities,B12
+1193,R2004_Italian Republic v Commission of the European Communities,B13
+1194,R2004_Italian Republic v Commission of the European Communities,C1
+1195,R2004_Italian Republic v Commission of the European Communities,C2
+1196,R2004_Italian Republic v Commission of the European Communities,C3
+1197,R2004_Italian Republic v Commission of the European Communities,C4
+1198,R2004_Italian Republic v Commission of the European Communities,C5
+1199,R2004_Italian Republic v Commission of the European Communities,C6
+1200,R2004_Italian Republic v Commission of the European Communities,C7
+1201,R2004_Italian Republic v Commission of the European Communities,C8
+1202,R2004_Italian Republic v Commission of the European Communities,C9
+1203,R2004_Italian Republic v Commission of the European Communities,C10
+1204,R2004_Italian Republic v Commission of the European Communities,C11
+1205,R2004_Italian Republic v Commission of the European Communities,C12
+1206,R2004_Italian Republic v Commission of the European Communities,C13
+1207,R2004_Italian Republic v Commission of the European Communities,C14
+1208,R2004_Italian Republic v Commission of the European Communities,C15
+1209,R2004_Italian Republic v Commission of the European Communities,D1
+1210,R2004_Italian Republic v Commission of the European Communities,D2
+1211,R2004_Italian Republic v Commission of the European Communities,D3
+1212,R2004_Italian Republic v Commission of the European Communities,D4
+1213,R2004_Italian Republic v Commission of the European Communities,D5
+1214,R2004_Italian Republic v Commission of the European Communities,E1
+1215,R2004_Italian Republic v Commission of the European Communities,E2
+1216,R2004_Italian Republic v Commission of the European Communities,F1
+1217,R2004_Italian Republic v Commission of the European Communities,F2
+1218,R2004_Italian Republic v Commission of the European Communities,F3
+1219,R2004_Italian Republic v Commission of the European Communities,F4
+1220,R2004_Italian Republic v Commission of the European Communities,F5
+1221,R2004_Italian Republic v Commission of the European Communities,F6
+1222,R2004_Italian Republic v Commission of the European Communities,F7
+1223,R2004_Italian Republic v Commission of the European Communities,F8
+1224,R2004_Italian Republic v Commission of the European Communities,F9
+1225,R2004_Italian Republic v Commission of the European Communities,G1
+1226,R2004_Italian Republic v Commission of the European Communities,G2
+1227,R2004_Italian Republic v Commission of the European Communities,G3
+1228,R2004_Italian Republic v Commission of the European Communities,G4
+1229,R2004_Italian Republic v Commission of the European Communities,G5
+1230,R2004_Italian Republic v Commission of the European Communities,G6
+1231,R2004_Italian Republic v Commission of the European Communities,G7
+1232,R2004_Italian Republic v Commission of the European Communities,G8
+1233,R2004_Italian Republic v Commission of the European Communities,G9
+1234,R2004_Italian Republic v Commission of the European Communities,G10
+1235,R2004_Italian Republic v Commission of the European Communities,G11
+1236,R2004_Italian Republic v Commission of the European Communities,G12
+1237,R2004_Italian Republic v Commission of the European Communities,G13
+1238,R2004_Italian Republic v Commission of the European Communities,G14
+1239,R2004_Italian Republic v Commission of the European Communities,G15
+1240,R2004_Italian Republic v Commission of the European Communities,G16
+1241,R2004_Italian Republic v Commission of the European Communities,H1
+1242,R2004_Italian Republic v Commission of the European Communities,H2
+1243,R2004_Italian Republic v Commission of the European Communities,H3
+1244,R2004_Italian Republic v Commission of the European Communities,H4
+1245,R2004_Italian Republic v Commission of the European Communities,H5
+1246,R2004_Italian Republic v Commission of the European Communities,H6
+1247,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A1
+1248,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A2
+1249,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A3
+1250,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A4
+1251,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A4bis
+1252,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A5
+1253,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A6
+1254,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A6bis
+1255,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A7
+1256,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A7bis
+1257,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A8
+1258,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A9
+1259,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A10
+1260,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A11
+1261,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A12
+1262,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A13
+1263,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A14
+1264,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A15
+1265,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A16
+1266,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A17
+1267,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),A18
+1268,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),B1
+1269,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),B1bis
+1270,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),B2
+1271,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),B3
+1272,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),B4
+1273,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),B5
+1274,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),B6
+1275,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),B7
+1276,R2004_Ramondín SA and Ramondín Cápsulas SA (C-186_02 P) and Territorio Histórico de Álava - Diputación Foral de Álava (C-188_02 P),B8
+1277,R2006_European Commission v Italian Republic,A1
+1278,R2006_European Commission v Italian Republic,A2
+1279,R2006_European Commission v Italian Republic,A3
+1280,R2006_European Commission v Italian Republic,A4
+1281,R2006_European Commission v Italian Republic,A5
+1282,R2006_European Commission v Italian Republic,A6
+1283,R2006_European Commission v Italian Republic,A7
+1284,R2006_European Commission v Italian Republic,A8
+1285,R2006_European Commission v Italian Republic,A9
+1286,R2006_European Commission v Italian Republic,A10
+1287,R2006_European Commission v Italian Republic,A11
+1288,R2006_European Commission v Italian Republic,B1
+1289,R2006_European Commission v Italian Republic,B2
+1290,R2006_European Commission v Italian Republic,B3
+1291,R2006_European Commission v Italian Republic,B4
+1292,R2006_European Commission v Italian Republic,B5
+1293,R2006_European Commission v Italian Republic,B6
+1294,R2006_European Commission v Italian Republic,B7
+1295,R2006_European Commission v Italian Republic,B8
+1296,R2006_European Commission v Italian Republic,B9
+1297,R2006_European Commission v Italian Republic,B10
+1298,R2006_European Commission v Italian Republic,B11
+1299,R2006_European Commission v Italian Republic,B12
+1300,R2006_European Commission v Italian Republic,B13
+1301,R2006_European Commission v Italian Republic,B14
+1302,R2006_European Commission v Italian Republic,B15
+1303,R2006_European Commission v Italian Republic,B16
+1304,R2006_European Commission v Italian Republic,B17
+1305,R2006_European Commission v Italian Republic,B18
+1306,R2006_European Commission v Italian Republic,B19
+1307,R2006_European Commission v Italian Republic,B20
+1308,R2006_European Commission v Italian Republic,B21
+1309,R2006_European Commission v Italian Republic,B22
+1310,R2006_European Commission v Italian Republic,B23
+1311,R2006_European Commission v Italian Republic,B24
+1312,R2006_European Commission v Italian Republic,B25
+1313,R2006_European Commission v Italian Republic,B26
+1314,R2010_AceaElectrabel Produzione SpA v European Commission,A1
+1315,R2010_AceaElectrabel Produzione SpA v European Commission,A2
+1316,R2010_AceaElectrabel Produzione SpA v European Commission,A3
+1317,R2010_AceaElectrabel Produzione SpA v European Commission,A4
+1318,R2010_AceaElectrabel Produzione SpA v European Commission,A5
+1319,R2010_AceaElectrabel Produzione SpA v European Commission,A6
+1320,R2010_AceaElectrabel Produzione SpA v European Commission,B1
+1321,R2010_AceaElectrabel Produzione SpA v European Commission,B2
+1322,R2010_AceaElectrabel Produzione SpA v European Commission,B3
+1323,R2010_AceaElectrabel Produzione SpA v European Commission,B4
+1324,R2010_AceaElectrabel Produzione SpA v European Commission,B5
+1325,R2010_AceaElectrabel Produzione SpA v European Commission,B6
+1326,R2010_AceaElectrabel Produzione SpA v European Commission,B7
+1327,R2010_AceaElectrabel Produzione SpA v European Commission,B8
+1328,R2010_AceaElectrabel Produzione SpA v European Commission,B9
+1329,R2010_AceaElectrabel Produzione SpA v European Commission,B9bis
+1330,R2010_AceaElectrabel Produzione SpA v European Commission,B10
+1331,R2010_AceaElectrabel Produzione SpA v European Commission,B11
+1332,R2010_AceaElectrabel Produzione SpA v European Commission,B12
+1333,R2010_AceaElectrabel Produzione SpA v European Commission,B13
+1334,R2010_AceaElectrabel Produzione SpA v European Commission,B14
+1335,R2010_AceaElectrabel Produzione SpA v European Commission,B15
+1336,R2010_AceaElectrabel Produzione SpA v European Commission,B16
+1337,R2010_AceaElectrabel Produzione SpA v European Commission,B17
+1338,R2010_AceaElectrabel Produzione SpA v European Commission,B18
+1339,R2010_AceaElectrabel Produzione SpA v European Commission,B19
+1340,R2010_AceaElectrabel Produzione SpA v European Commission,B20
+1341,R2010_AceaElectrabel Produzione SpA v European Commission,B21
+1342,R2010_AceaElectrabel Produzione SpA v European Commission,B22
+1343,R2010_AceaElectrabel Produzione SpA v European Commission,B23
+1344,R2010_AceaElectrabel Produzione SpA v European Commission,B24
+1345,R2010_AceaElectrabel Produzione SpA v European Commission,B25
+1346,R2010_AceaElectrabel Produzione SpA v European Commission,B26
+1347,R2010_AceaElectrabel Produzione SpA v European Commission,B27
+1348,R2010_AceaElectrabel Produzione SpA v European Commission,B28
+1349,R2010_AceaElectrabel Produzione SpA v European Commission,B28bis
+1350,R2010_AceaElectrabel Produzione SpA v European Commission,B29
+1351,R2010_AceaElectrabel Produzione SpA v European Commission,B30
+1352,R2010_AceaElectrabel Produzione SpA v European Commission,C1
+1353,R2010_AceaElectrabel Produzione SpA v European Commission,C2
+1354,R2010_AceaElectrabel Produzione SpA v European Commission,C3
+1355,R2010_AceaElectrabel Produzione SpA v European Commission,C4
+1356,R2010_AceaElectrabel Produzione SpA v European Commission,C5
+1357,R2010_AceaElectrabel Produzione SpA v European Commission,D1
+1358,R2010_AceaElectrabel Produzione SpA v European Commission,D2
+1359,R2010_AceaElectrabel Produzione SpA v European Commission,D3
+1360,R2010_AceaElectrabel Produzione SpA v European Commission,D4
+1361,R2010_AceaElectrabel Produzione SpA v European Commission,E1
+1362,R2010_AceaElectrabel Produzione SpA v European Commission,E2
+1363,R2010_AceaElectrabel Produzione SpA v European Commission,E3
+1364,R2010_AceaElectrabel Produzione SpA v European Commission,E4
+1365,R2010_AceaElectrabel Produzione SpA v European Commission,E5
+1366,R2010_AceaElectrabel Produzione SpA v European Commission,E6
+1367,R2010_AceaElectrabel Produzione SpA v European Commission,E7
+1368,R2010_AceaElectrabel Produzione SpA v European Commission,E8
+1369,R2010_AceaElectrabel Produzione SpA v European Commission,E9
+1370,R2010_AceaElectrabel Produzione SpA v European Commission,E10
+1371,R2010_AceaElectrabel Produzione SpA v European Commission,F1
+1372,R2010_AceaElectrabel Produzione SpA v European Commission,F2
+1373,R2010_AceaElectrabel Produzione SpA v European Commission,F3
+1374,R2010_AceaElectrabel Produzione SpA v European Commission,F4
+1375,R2010_AceaElectrabel Produzione SpA v European Commission,F5
+1376,R2010_AceaElectrabel Produzione SpA v European Commission,F6
+1377,R2010_AceaElectrabel Produzione SpA v European Commission,F7
+1378,R2010_AceaElectrabel Produzione SpA v European Commission,F8
+1379,R2010_AceaElectrabel Produzione SpA v European Commission,F9
+1380,R2010_AceaElectrabel Produzione SpA v European Commission,F10
+1381,R2010_AceaElectrabel Produzione SpA v European Commission,F11
+1382,R2010_AceaElectrabel Produzione SpA v European Commission,F12
+1383,R2011_European Commission v Kronoply GmbH & Co,A1
+1384,R2011_European Commission v Kronoply GmbH & Co,A2
+1385,R2011_European Commission v Kronoply GmbH & Co,A3
+1386,R2011_European Commission v Kronoply GmbH & Co,A3bis
+1387,R2011_European Commission v Kronoply GmbH & Co,A4
+1388,R2011_European Commission v Kronoply GmbH & Co,A5
+1389,R2011_European Commission v Kronoply GmbH & Co,A6
+1390,R2011_European Commission v Kronoply GmbH & Co,A7
+1391,R2011_European Commission v Kronoply GmbH & Co,A8
+1392,R2011_European Commission v Kronoply GmbH & Co,A9
+1393,R2011_European Commission v Kronoply GmbH & Co,A10
+1394,R2011_European Commission v Kronoply GmbH & Co,A11
+1395,R2011_European Commission v Kronoply GmbH & Co,A12
+1396,R2011_European Commission v Kronoply GmbH & Co,A13
+1397,R2011_European Commission v Kronoply GmbH & Co,A14
+1398,R2011_European Commission v Kronoply GmbH & Co,A15
+1399,R2011_European Commission v Kronoply GmbH & Co,A16
+1400,R2011_European Commission v Kronoply GmbH & Co,A17
+1401,R2011_European Commission v Kronoply GmbH & Co,A18
+1402,R2011_European Commission v Kronoply GmbH & Co,A19
+1403,R2011_European Commission v Kronoply GmbH & Co,A20
+1404,R2011_European Commission v Kronoply GmbH & Co,A21
+1405,R2011_European Commission v Kronoply GmbH & Co,A22
+1406,R2011_European Commission v Kronoply GmbH & Co,A23
+1407,R2011_European Commission v Kronoply GmbH & Co,A24
+1408,R2011_European Commission v Kronoply GmbH & Co,A25
+1409,R2011_European Commission v Kronoply GmbH & Co,A26
+1410,R2011_European Commission v Kronoply GmbH & Co,A27
+1411,R2011_European Commission v Kronoply GmbH & Co,A28
+1412,R2011_European Commission v Kronoply GmbH & Co,A29
+1413,R2011_European Commission v Kronoply GmbH & Co,B1
+1414,R2011_European Commission v Kronoply GmbH & Co,B2
+1415,R2011_European Commission v Kronoply GmbH & Co,B3
+1416,R2011_European Commission v Kronoply GmbH & Co,B4
+1417,R2011_European Commission v Kronoply GmbH & Co,B5
+1418,R2011_European Commission v Kronoply GmbH & Co,B6
+1419,R2011_European Commission v Kronoply GmbH & Co,B7
+1420,R2011_European Commission v Kronoply GmbH & Co,B8
+1421,R2011_European Commission v Kronoply GmbH & Co,B9
+1422,R2011_European Commission v Kronoply GmbH & Co,B10
+1423,R2011_European Commission v Kronoply GmbH & Co,B11
+1424,R2011_France Télécom SA v European Commission,A1
+1425,R2011_France Télécom SA v European Commission,A2
+1426,R2011_France Télécom SA v European Commission,A3
+1427,R2011_France Télécom SA v European Commission,A4
+1428,R2011_France Télécom SA v European Commission,A5
+1429,R2011_France Télécom SA v European Commission,A6
+1430,R2011_France Télécom SA v European Commission,A7
+1431,R2011_France Télécom SA v European Commission,A8
+1432,R2011_France Télécom SA v European Commission,A9
+1433,R2011_France Télécom SA v European Commission,A10
+1434,R2011_France Télécom SA v European Commission,A11
+1435,R2011_France Télécom SA v European Commission,A12
+1436,R2011_France Télécom SA v European Commission,A13
+1437,R2011_France Télécom SA v European Commission,A14
+1438,R2011_France Télécom SA v European Commission,A15
+1439,R2011_France Télécom SA v European Commission,A16
+1440,R2011_France Télécom SA v European Commission,A17
+1441,R2011_France Télécom SA v European Commission,A18
+1442,R2011_France Télécom SA v European Commission,A19
+1443,R2011_France Télécom SA v European Commission,A20
+1444,R2011_France Télécom SA v European Commission,A21
+1445,R2011_France Télécom SA v European Commission,A22
+1446,R2011_France Télécom SA v European Commission,A23
+1447,R2011_France Télécom SA v European Commission,B1
+1448,R2011_France Télécom SA v European Commission,B2
+1449,R2011_France Télécom SA v European Commission,B3
+1450,R2011_France Télécom SA v European Commission,B4
+1451,R2011_France Télécom SA v European Commission,B5
+1452,R2011_France Télécom SA v European Commission,B6
+1453,R2011_France Télécom SA v European Commission,B7
+1454,R2011_France Télécom SA v European Commission,B8
+1455,R2011_France Télécom SA v European Commission,B9
+1456,R2011_France Télécom SA v European Commission,B10
+1457,R2011_France Télécom SA v European Commission,B11
+1458,R2011_France Télécom SA v European Commission,B12
+1459,R2011_France Télécom SA v European Commission,B13
+1460,R2011_France Télécom SA v European Commission,B14
+1461,R2011_France Télécom SA v European Commission,B14bis
+1462,R2011_France Télécom SA v European Commission,B15
+1463,R2011_France Télécom SA v European Commission,B16
+1464,R2011_France Télécom SA v European Commission,B17
+1465,R2011_France Télécom SA v European Commission,B18
+1466,R2011_France Télécom SA v European Commission,B19
+1467,R2011_France Télécom SA v European Commission,B20
+1468,R2011_France Télécom SA v European Commission,B21
+1469,R2011_France Télécom SA v European Commission,B22
+1470,R2011_France Télécom SA v European Commission,B23
+1471,R2011_France Télécom SA v European Commission,B24
+1472,R2011_France Télécom SA v European Commission,B25
+1473,R2011_France Télécom SA v European Commission,B26
+1474,R2011_France Télécom SA v European Commission,B27
+1475,R2011_France Télécom SA v European Commission,B28
+1476,R2011_France Télécom SA v European Commission,C1
+1477,R2011_France Télécom SA v European Commission,C2
+1478,R2011_France Télécom SA v European Commission,C3
+1479,R2011_France Télécom SA v European Commission,C4
+1480,R2011_France Télécom SA v European Commission,C5
+1481,R2011_France Télécom SA v European Commission,C6
+1482,R2011_France Télécom SA v European Commission,C7
+1483,R2011_France Télécom SA v European Commission,C8
+1484,R2011_France Télécom SA v European Commission,C9
+1485,R2011_France Télécom SA v European Commission,C10
+1486,R2011_France Télécom SA v European Commission,D1
+1487,R2011_France Télécom SA v European Commission,D2
+1488,R2011_France Télécom SA v European Commission,D3
+1489,R2011_France Télécom SA v European Commission,D4
+1490,R2011_France Télécom SA v European Commission,D5
+1491,R2011_France Télécom SA v European Commission,D6
+1492,R2011_France Télécom SA v European Commission,D7
+1493,R2011_France Télécom SA v European Commission,E1
+1494,R2011_France Télécom SA v European Commission,E2
+1495,R2011_France Télécom SA v European Commission,E3
+1496,R2011_France Télécom SA v European Commission,E4
+1497,R2011_France Télécom SA v European Commission,E5
+1498,R2011_France Télécom SA v European Commission,E6
+1499,R2011_France Télécom SA v European Commission,E7
+1500,R2011_France Télécom SA v European Commission,E8
+1501,R2011_France Télécom SA v European Commission,E9
+1502,R2011_France Télécom SA v European Commission,E10
+1503,R2011_France Télécom SA v European Commission,E11
+1504,R2011_France Télécom SA v European Commission,E12
+1505,R2011_France Télécom SA v European Commission,E13
+1506,R2011_France Télécom SA v European Commission,E14
+1507,R2011_France Télécom SA v European Commission,E15
+1508,R2011_France Télécom SA v European Commission,E16
+1509,R2011_France Télécom SA v European Commission,E17
+1510,R2011_France Télécom SA v European Commission,F1
+1511,R2011_France Télécom SA v European Commission,F2
+1512,R2011_France Télécom SA v European Commission,F3
+1513,R2011_France Télécom SA v European Commission,F4
+1514,R2011_France Télécom SA v European Commission,F5
+1515,R2011_France Télécom SA v European Commission,F6
+1516,R2011_France Télécom SA v European Commission,F7
+1517,R2011_France Télécom SA v European Commission,F8
+1518,R2011_France Télécom SA v European Commission,F9
+1519,R2011_France Télécom SA v European Commission,F10
+1520,R2011_France Télécom SA v European Commission,F11
+1521,R2012_European Commission v Électricité de France (EDF),A1
+1522,R2012_European Commission v Électricité de France (EDF),A2
+1523,R2012_European Commission v Électricité de France (EDF),A3
+1524,R2012_European Commission v Électricité de France (EDF),A4
+1525,R2012_European Commission v Électricité de France (EDF),A5
+1526,R2012_European Commission v Électricité de France (EDF),A6
+1527,R2012_European Commission v Électricité de France (EDF),A7
+1528,R2012_European Commission v Électricité de France (EDF),A8
+1529,R2012_European Commission v Électricité de France (EDF),A9
+1530,R2012_European Commission v Électricité de France (EDF),A10
+1531,R2012_European Commission v Électricité de France (EDF),A11
+1532,R2012_European Commission v Électricité de France (EDF),A12
+1533,R2012_European Commission v Électricité de France (EDF),A13
+1534,R2012_European Commission v Électricité de France (EDF),A14
+1535,R2012_European Commission v Électricité de France (EDF),A15
+1536,R2012_European Commission v Électricité de France (EDF),A16
+1537,R2012_European Commission v Électricité de France (EDF),A17
+1538,R2012_European Commission v Électricité de France (EDF),A18
+1539,R2012_European Commission v Électricité de France (EDF),A19
+1540,R2012_European Commission v Électricité de France (EDF),A20
+1541,R2012_European Commission v Électricité de France (EDF),A21
+1542,R2012_European Commission v Électricité de France (EDF),A22
+1543,R2012_European Commission v Électricité de France (EDF),A23
+1544,R2012_European Commission v Électricité de France (EDF),A24
+1545,R2012_European Commission v Électricité de France (EDF),A25
+1546,R2012_European Commission v Électricité de France (EDF),A26
+1547,R2012_European Commission v Électricité de France (EDF),A27
+1548,R2012_European Commission v Électricité de France (EDF),A28
+1549,R2012_European Commission v Électricité de France (EDF),A29
+1550,R2012_European Commission v Électricité de France (EDF),A30
+1551,R2012_European Commission v Électricité de France (EDF),A30bis
+1552,R2012_European Commission v Électricité de France (EDF),A30ter
+1553,R2012_European Commission v Électricité de France (EDF),A31
+1554,R2012_European Commission v Électricité de France (EDF),A32
+1555,R2012_European Commission v Électricité de France (EDF),A32bis
+1556,R2012_European Commission v Électricité de France (EDF),A33
+1557,R2012_European Commission v Électricité de France (EDF),A34
+1558,R2012_European Commission v Électricité de France (EDF),A35
+1559,R2012_European Commission v Électricité de France (EDF),A36
+1560,R2012_European Commission v Électricité de France (EDF),A37
+1561,R2012_European Commission v Électricité de France (EDF),A38
+1562,R2012_European Commission v Électricité de France (EDF),A39
+1563,R2012_European Commission v Électricité de France (EDF),A40
+1564,R2012_European Commission v Électricité de France (EDF),A41
+1565,R2012_European Commission v Électricité de France (EDF),A42
+1566,R2012_European Commission v Électricité de France (EDF),B1
+1567,R2012_European Commission v Électricité de France (EDF),B2
+1568,R2012_European Commission v Électricité de France (EDF),B3
+1569,R2012_European Commission v Électricité de France (EDF),B4
+1570,R2012_European Commission v Électricité de France (EDF),B5
+1571,R2012_European Commission v Électricité de France (EDF),B6
+1572,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A1
+1573,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A2
+1574,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A3
+1575,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A3bis
+1576,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A4
+1577,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A5
+1578,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A6
+1579,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A7
+1580,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A8
+1581,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A8bis
+1582,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A9
+1583,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A10
+1584,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A11
+1585,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A12
+1586,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A13
+1587,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A14
+1588,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A15
+1589,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A16
+1590,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A17
+1591,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A18
+1592,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",A19
+1593,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B1
+1594,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B2
+1595,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B3
+1596,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B4
+1597,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B5
+1598,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B6
+1599,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B7
+1600,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B8
+1601,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B9
+1602,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B10
+1603,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B11
+1604,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B12
+1605,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B13
+1606,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B14
+1607,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B15
+1608,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",B16
+1609,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C1
+1610,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C2
+1611,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C3
+1612,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C4
+1613,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C5
+1614,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C6
+1615,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C7
+1616,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C8
+1617,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C9
+1618,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C10
+1619,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C11
+1620,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C12
+1621,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C13
+1622,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C13bis
+1623,"R2013_3F, formerly Specialarbejderforbundet i Danmark (SID) v European Commission",C14
+1624,R2013_Telefónica SA v European Commission,A1
+1625,R2013_Telefónica SA v European Commission,A2
+1626,R2013_Telefónica SA v European Commission,A3
+1627,R2013_Telefónica SA v European Commission,A4
+1628,R2013_Telefónica SA v European Commission,A5
+1629,R2013_Telefónica SA v European Commission,A6
+1630,R2013_Telefónica SA v European Commission,A7
+1631,R2013_Telefónica SA v European Commission,A8
+1632,R2013_Telefónica SA v European Commission,A9
+1633,R2013_Telefónica SA v European Commission,A10
+1634,R2013_Telefónica SA v European Commission,A11
+1635,R2013_Telefónica SA v European Commission,A12
+1636,R2013_Telefónica SA v European Commission,A13
+1637,R2013_Telefónica SA v European Commission,A14
+1638,R2013_Telefónica SA v European Commission,A15
+1639,R2013_Telefónica SA v European Commission,A16
+1640,R2013_Telefónica SA v European Commission,A17
+1641,R2013_Telefónica SA v European Commission,A18
+1642,R2013_Telefónica SA v European Commission,A19
+1643,R2013_Telefónica SA v European Commission,A20
+1644,R2013_Telefónica SA v European Commission,B1
+1645,R2013_Telefónica SA v European Commission,B2
+1646,R2013_Telefónica SA v European Commission,B3
+1647,R2013_Telefónica SA v European Commission,B4
+1648,R2013_Telefónica SA v European Commission,B5
+1649,R2013_Telefónica SA v European Commission,B6
+1650,R2013_Telefónica SA v European Commission,B6bis
+1651,R2013_Telefónica SA v European Commission,B7
+1652,R2013_Telefónica SA v European Commission,B8
+1653,R2013_Telefónica SA v European Commission,B9
+1654,R2013_Telefónica SA v European Commission,B10
+1655,R2013_Telefónica SA v European Commission,C1
+1656,R2013_Telefónica SA v European Commission,C2
+1657,R2013_Telefónica SA v European Commission,C3
+1658,R2013_Telefónica SA v European Commission,C4
+1659,R2013_Telefónica SA v European Commission,C5
+1660,R2013_Telefónica SA v European Commission,C6
+1661,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A1
+1662,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A2
+1663,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A3
+1664,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A4
+1665,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A5
+1666,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A6
+1667,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A7
+1668,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A8
+1669,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A9
+1670,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A10
+1671,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A11
+1672,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A12
+1673,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A13
+1674,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A14
+1675,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A15
+1676,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A16
+1677,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A17
+1678,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,A18
+1679,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,B1
+1680,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,B2
+1681,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,B3
+1682,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,B4
+1683,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,B5
+1684,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,B6
+1685,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,B7
+1686,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,B8
+1687,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,B9
+1688,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,B10
+1689,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C1
+1690,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C2
+1691,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C3
+1692,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C4
+1693,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C5
+1694,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C6
+1695,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C7
+1696,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C8
+1697,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C9
+1698,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C10
+1699,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C11
+1700,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C12
+1701,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C13
+1702,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C14
+1703,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C15
+1704,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C16
+1705,R2015_European Commission v MOL Magyar Olaj- és Gázipari Nyrt,C17
+1706,R2016_DTS Distribuidora de Televisión Digital,A1
+1707,R2016_DTS Distribuidora de Televisión Digital,A2
+1708,R2016_DTS Distribuidora de Televisión Digital,A3
+1709,R2016_DTS Distribuidora de Televisión Digital,A4
+1710,R2016_DTS Distribuidora de Televisión Digital,A5
+1711,R2016_DTS Distribuidora de Televisión Digital,A6
+1712,R2016_DTS Distribuidora de Televisión Digital,A7
+1713,R2016_DTS Distribuidora de Televisión Digital,A8
+1714,R2016_DTS Distribuidora de Televisión Digital,A9
+1715,R2016_DTS Distribuidora de Televisión Digital,A10
+1716,R2016_DTS Distribuidora de Televisión Digital,A11
+1717,R2016_DTS Distribuidora de Televisión Digital,A12
+1718,R2016_DTS Distribuidora de Televisión Digital,A13
+1719,R2016_DTS Distribuidora de Televisión Digital,B1
+1720,R2016_DTS Distribuidora de Televisión Digital,B2
+1721,R2016_DTS Distribuidora de Televisión Digital,B3
+1722,R2016_DTS Distribuidora de Televisión Digital,B4
+1723,R2016_DTS Distribuidora de Televisión Digital,B5
+1724,R2016_DTS Distribuidora de Televisión Digital,B6
+1725,R2016_DTS Distribuidora de Televisión Digital,B7
+1726,R2016_DTS Distribuidora de Televisión Digital,B8
+1727,R2016_DTS Distribuidora de Televisión Digital,B9
+1728,R2016_DTS Distribuidora de Televisión Digital,B10
+1729,R2016_DTS Distribuidora de Televisión Digital,B11
+1730,R2016_DTS Distribuidora de Televisión Digital,B12
+1731,R2016_DTS Distribuidora de Televisión Digital,B13
+1732,R2016_DTS Distribuidora de Televisión Digital,C1
+1733,R2016_DTS Distribuidora de Televisión Digital,C2
+1734,R2016_DTS Distribuidora de Televisión Digital,C3
+1735,R2016_DTS Distribuidora de Televisión Digital,D1
+1736,R2016_DTS Distribuidora de Televisión Digital,D2
+1737,R2016_DTS Distribuidora de Televisión Digital,D3
+1738,R2016_DTS Distribuidora de Televisión Digital,D4
+1739,R2016_DTS Distribuidora de Televisión Digital,D5
+1740,R2016_DTS Distribuidora de Televisión Digital,D6
+1741,R2016_DTS Distribuidora de Televisión Digital,D7
+1742,R2016_DTS Distribuidora de Televisión Digital,D8
+1743,R2016_DTS Distribuidora de Televisión Digital,D9
+1744,R2016_DTS Distribuidora de Televisión Digital,D10
+1745,R2016_DTS Distribuidora de Televisión Digital,D11
+1746,R2016_DTS Distribuidora de Televisión Digital,D12
+1747,R2016_DTS Distribuidora de Televisión Digital,D13
+1748,R2016_DTS Distribuidora de Televisión Digital,D14
+1749,R2016_DTS Distribuidora de Televisión Digital,D15
+1750,R2016_DTS Distribuidora de Televisión Digital,D16
+1751,R2016_DTS Distribuidora de Televisión Digital,D17
+1752,R2016_DTS Distribuidora de Televisión Digital,D18
+1753,R2016_DTS Distribuidora de Televisión Digital,D19
+1754,R2016_DTS Distribuidora de Televisión Digital,D20
+1755,R2016_DTS Distribuidora de Televisión Digital,D21
+1756,R2016_DTS Distribuidora de Televisión Digital,D22
+1757,R2016_DTS Distribuidora de Televisión Digital,D23
+1758,R2016_DTS Distribuidora de Televisión Digital,D24
+1759,R2016_DTS Distribuidora de Televisión Digital,D25
+1760,R2016_DTS Distribuidora de Televisión Digital,D26
+1761,R2016_DTS Distribuidora de Televisión Digital,D27
+1762,R2016_DTS Distribuidora de Televisión Digital,D28
+1763,R2016_DTS Distribuidora de Televisión Digital,D29
+1764,R2016_DTS Distribuidora de Televisión Digital,D30
+1765,R2016_DTS Distribuidora de Televisión Digital,D31
+1766,R2016_DTS Distribuidora de Televisión Digital,D32
+1767,R2016_DTS Distribuidora de Televisión Digital,E1
+1768,R2016_DTS Distribuidora de Televisión Digital,E2
+1769,R2016_DTS Distribuidora de Televisión Digital,E3
+1770,R2016_DTS Distribuidora de Televisión Digital,E3bis
+1771,R2016_DTS Distribuidora de Televisión Digital,E4
+1772,R2016_DTS Distribuidora de Televisión Digital,E5
+1773,R2016_DTS Distribuidora de Televisión Digital,F1
+1774,R2016_DTS Distribuidora de Televisión Digital,F2
+1775,R2016_DTS Distribuidora de Televisión Digital,F3
+1776,R2016_DTS Distribuidora de Televisión Digital,F4
+1777,R2016_DTS Distribuidora de Televisión Digital,F5
+1778,R2016_DTS Distribuidora de Televisión Digital,F6
+1779,R2016_DTS Distribuidora de Televisión Digital,F7
+1780,R2016_DTS Distribuidora de Televisión Digital,F8
+1781,R2016_DTS Distribuidora de Televisión Digital,F9
+1782,R2016_DTS Distribuidora de Televisión Digital,G1
+1783,R2016_DTS Distribuidora de Televisión Digital,G2
+1784,R2016_DTS Distribuidora de Televisión Digital,G3
+1785,R2016_DTS Distribuidora de Televisión Digital,G4
+1786,R2016_DTS Distribuidora de Televisión Digital,G5
+1787,R2016_DTS Distribuidora de Televisión Digital,G6
+1788,R2016_DTS Distribuidora de Televisión Digital,H1
+1789,R2016_DTS Distribuidora de Televisión Digital,H1bis
+1790,R2016_DTS Distribuidora de Televisión Digital,H2
+1791,R2016_DTS Distribuidora de Televisión Digital,H3
+1792,R2016_DTS Distribuidora de Televisión Digital,H4
+1793,R2016_DTS Distribuidora de Televisión Digital,H5
+1794,R2016_DTS Distribuidora de Televisión Digital,H6
+1795,R2016_DTS Distribuidora de Televisión Digital,H7
+1796,R2016_DTS Distribuidora de Televisión Digital,H8
+1797,R2016_DTS Distribuidora de Televisión Digital,H9
+1798,R2016_DTS Distribuidora de Televisión Digital,H10
+1799,R2016_DTS Distribuidora de Televisión Digital,H11
+1800,R2016_DTS Distribuidora de Televisión Digital,H11bis
+1801,R2016_DTS Distribuidora de Televisión Digital,H12
+1802,R2016_European Commission v Hansestadt Lübeck,A1
+1803,R2016_European Commission v Hansestadt Lübeck,A2
+1804,R2016_European Commission v Hansestadt Lübeck,A3
+1805,R2016_European Commission v Hansestadt Lübeck,A4
+1806,R2016_European Commission v Hansestadt Lübeck,A5
+1807,R2016_European Commission v Hansestadt Lübeck,A6
+1808,R2016_European Commission v Hansestadt Lübeck,A7
+1809,R2016_European Commission v Hansestadt Lübeck,A8
+1810,R2016_European Commission v Hansestadt Lübeck,A9
+1811,R2016_European Commission v Hansestadt Lübeck,A10
+1812,R2016_European Commission v Hansestadt Lübeck,A11
+1813,R2016_European Commission v Hansestadt Lübeck,B1
+1814,R2016_European Commission v Hansestadt Lübeck,B2
+1815,R2016_European Commission v Hansestadt Lübeck,B3
+1816,R2016_European Commission v Hansestadt Lübeck,B4
+1817,R2016_European Commission v Hansestadt Lübeck,B5
+1818,R2016_European Commission v Hansestadt Lübeck,B6
+1819,R2016_European Commission v Hansestadt Lübeck,B7
+1820,R2016_European Commission v Hansestadt Lübeck,B8
+1821,R2016_European Commission v Hansestadt Lübeck,B9
+1822,R2016_European Commission v Hansestadt Lübeck,B10
+1823,R2016_European Commission v Hansestadt Lübeck,B11
+1824,R2016_European Commission v Hansestadt Lübeck,B12
+1825,R2016_European Commission v Hansestadt Lübeck,B13
+1826,R2016_European Commission v Hansestadt Lübeck,B14
+1827,R2016_European Commission v Hansestadt Lübeck,C1
+1828,R2016_European Commission v Hansestadt Lübeck,C1bis
+1829,R2016_European Commission v Hansestadt Lübeck,C1ter
+1830,R2016_European Commission v Hansestadt Lübeck,C1quater
+1831,R2016_European Commission v Hansestadt Lübeck,C1quinquies
+1832,R2016_European Commission v Hansestadt Lübeck,C2
+1833,R2016_European Commission v Hansestadt Lübeck,C3
+1834,R2016_European Commission v Hansestadt Lübeck,C4
+1835,R2016_European Commission v Hansestadt Lübeck,C5
+1836,R2016_European Commission v Hansestadt Lübeck,C6
+1837,R2016_European Commission v Hansestadt Lübeck,C7
+1838,R2016_European Commission v Hansestadt Lübeck,C8
+1839,R2016_European Commission v Hansestadt Lübeck,C9
+1840,R2016_European Commission v Hansestadt Lübeck,C9bis
+1841,R2016_European Commission v Hansestadt Lübeck,C10
+1842,R2016_European Commission v Hansestadt Lübeck,C11
+1843,R2016_European Commission v Hansestadt Lübeck,C12
+1844,R2016_European Commission v Hansestadt Lübeck,C13
+1845,R2016_European Commission v Hansestadt Lübeck,C14
+1846,R2016_European Commission v Hansestadt Lübeck,C15
+1847,R2016_European Commission v Hansestadt Lübeck,C16
+1848,R2016_European Commission v Hansestadt Lübeck,C17
+1849,R2016_European Commission v Hansestadt Lübeck,C18
+1850,R2016_European Commission v Hansestadt Lübeck,C19
+1851,R2016_European Commission v Hansestadt Lübeck,C20
+1852,R2016_European Commission v Hansestadt Lübeck,C21
+1853,R2016_European Commission v Hansestadt Lübeck,C22
+1854,R2016_European Commission v Hansestadt Lübeck,C23
+1855,R2016_European Commission v Hansestadt Lübeck,C24
+1856,R2016_European Commission v Hansestadt Lübeck,C25
+1857,R2016_European Commission v Hansestadt Lübeck,C26
+1858,R2016_European Commission v Hansestadt Lübeck,C27
+1859,R2016_European Commission v Hansestadt Lübeck,C28
+1860,R2016_European Commission v Hansestadt Lübeck,C29
+1861,R2016_European Commission v Hansestadt Lübeck,C30
+1862,R2016_European Commission v Hansestadt Lübeck,C31
+1863,R2016_European Commission v Hansestadt Lübeck,C32
+1864,R2016_European Commission v Hansestadt Lübeck,C33
+1865,R2016_European Commission v Hansestadt Lübeck,C34
+1866,R2016_European Commission v Hansestadt Lübeck,C35
+1867,R2016_European Commission v Hansestadt Lübeck,C36
+1868,R2016_European Commission v Hansestadt Lübeck,D1
+1869,R2016_European Commission v Hansestadt Lübeck,D2
+1870,R2016_European Commission v Hansestadt Lübeck,D3
+1871,R2016_European Commission v Hansestadt Lübeck,D4
+1872,R2016_European Commission v Hansestadt Lübeck,D5
+1873,R2016_European Commission v Hansestadt Lübeck,D6
+1874,R2016_European Commission v Hansestadt Lübeck,E1
+1875,R2016_European Commission v Hansestadt Lübeck,E2
+1876,R2016_European Commission v Hansestadt Lübeck,E3
+1877,R2016_European Commission v Hansestadt Lübeck,E4
+1878,R2016_Hellenic Republic v European Commission,A1
+1879,R2016_Hellenic Republic v European Commission,A2
+1880,R2016_Hellenic Republic v European Commission,A3
+1881,R2016_Hellenic Republic v European Commission,A4
+1882,R2016_Hellenic Republic v European Commission,A5
+1883,R2016_Hellenic Republic v European Commission,A6
+1884,R2016_Hellenic Republic v European Commission,A7
+1885,R2016_Hellenic Republic v European Commission,A8
+1886,R2016_Hellenic Republic v European Commission,A9
+1887,R2016_Hellenic Republic v European Commission,A10
+1888,R2016_Hellenic Republic v European Commission,A11
+1889,R2016_Hellenic Republic v European Commission,A12
+1890,R2016_Hellenic Republic v European Commission,A13
+1891,R2016_Hellenic Republic v European Commission,A14
+1892,R2016_Hellenic Republic v European Commission,A15
+1893,R2016_Hellenic Republic v European Commission,A16
+1894,R2016_Hellenic Republic v European Commission,A17
+1895,R2016_Hellenic Republic v European Commission,A18
+1896,R2016_Hellenic Republic v European Commission,A19
+1897,R2016_Hellenic Republic v European Commission,A20
+1898,R2016_Hellenic Republic v European Commission,A21
+1899,R2016_Hellenic Republic v European Commission,A22
+1900,R2016_Hellenic Republic v European Commission,A23
+1901,R2016_Hellenic Republic v European Commission,A24
+1902,R2016_Hellenic Republic v European Commission,A25
+1903,R2016_Hellenic Republic v European Commission,A26
+1904,R2016_Hellenic Republic v European Commission,A27
+1905,R2016_Hellenic Republic v European Commission,A28
+1906,R2016_Hellenic Republic v European Commission,A29
+1907,R2016_Hellenic Republic v European Commission,A30
+1908,R2016_Hellenic Republic v European Commission,A31
+1909,R2016_Hellenic Republic v European Commission,A32
+1910,R2016_Hellenic Republic v European Commission,A33
+1911,R2016_Hellenic Republic v European Commission,A34
+1912,R2016_Hellenic Republic v European Commission,A35
+1913,R2016_Hellenic Republic v European Commission,A36
+1914,R2016_Hellenic Republic v European Commission,A36bis
+1915,R2016_Hellenic Republic v European Commission,A37
+1916,R2016_Hellenic Republic v European Commission,A38
+1917,R2016_Hellenic Republic v European Commission,B1
+1918,R2016_Hellenic Republic v European Commission,B2
+1919,R2016_Hellenic Republic v European Commission,B3
+1920,R2016_Hellenic Republic v European Commission,B4
+1921,R2016_Hellenic Republic v European Commission,B5
+1922,R2016_Hellenic Republic v European Commission,B6
+1923,R2016_Hellenic Republic v European Commission,B7
+1924,R2016_Hellenic Republic v European Commission,B8
+1925,R2016_Hellenic Republic v European Commission,B9
+1926,R2016_Hellenic Republic v European Commission,B10
+1927,R2016_Hellenic Republic v European Commission,B11
+1928,R2016_Hellenic Republic v European Commission,B12
+1929,R2016_Hellenic Republic v European Commission,C1
+1930,R2016_Hellenic Republic v European Commission,C2
+1931,R2016_Hellenic Republic v European Commission,C3
+1932,R2016_Hellenic Republic v European Commission,C4
+1933,R2016_Hellenic Republic v European Commission,C5
+1934,R2016_Hellenic Republic v European Commission,C6
+1935,R2016_Hellenic Republic v European Commission,C7
+1936,R2016_Hellenic Republic v European Commission,C8
+1937,R2016_Hellenic Republic v European Commission,C9
+1938,R2016_Hellenic Republic v European Commission,C10
+1939,R2016_Hellenic Republic v European Commission,C11
+1940,R2016_Hellenic Republic v European Commission,C12
+1941,R2016_Hellenic Republic v European Commission,C13
+1942,R2016_Hellenic Republic v European Commission,C14
+1943,R2016_Hellenic Republic v European Commission,C15
+1944,R2016_Hellenic Republic v European Commission,C16
+1945,R2016_Hellenic Republic v European Commission,C17
+1946,R2016_Hellenic Republic v European Commission,C18
+1947,R2016_Hellenic Republic v European Commission,D1
+1948,R2016_Hellenic Republic v European Commission,D2
+1949,R2016_Hellenic Republic v European Commission,D3
+1950,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A1
+1951,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A2
+1952,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A3
+1953,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A4
+1954,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A5
+1955,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A6
+1956,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A7
+1957,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A8
+1958,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A9
+1959,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A10
+1960,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A11
+1961,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A12
+1962,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A13
+1963,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A14
+1964,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A15
+1965,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A16
+1966,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A17
+1967,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A18
+1968,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A19
+1969,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A20
+1970,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A21
+1971,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A22
+1972,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A23
+1973,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A24
+1974,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",A25
+1975,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",B1
+1976,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",B2
+1977,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",B3
+1978,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",B4
+1979,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",B5
+1980,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",B6
+1981,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",B7
+1982,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",B8
+1983,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C1
+1984,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C2
+1985,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C3
+1986,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C4
+1987,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C5
+1988,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C6
+1989,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C7
+1990,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C8
+1991,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C9
+1992,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C10
+1993,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C11
+1994,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C12
+1995,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C13
+1996,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C14
+1997,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C15
+1998,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C16
+1999,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C17
+2000,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C18
+2001,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C19
+2002,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C20
+2003,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C21
+2004,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C22
+2005,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C23
+2006,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C24
+2007,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C25
+2008,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C26
+2009,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C27
+2010,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C28
+2011,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C29
+2012,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C30
+2013,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C30bis
+2014,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C31
+2015,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C32
+2016,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C32bis
+2017,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C33
+2018,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C34
+2019,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C35
+2020,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C36
+2021,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C37
+2022,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C38
+2023,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C39
+2024,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C40
+2025,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C41
+2026,"R2016_Netherlands Maritime Technology Association, formerly Scheepsbouw Nederland v European Commission",C42
+2027,R2016_Orange v European Commission,A1
+2028,R2016_Orange v European Commission,A2
+2029,R2016_Orange v European Commission,A3
+2030,R2016_Orange v European Commission,A4
+2031,R2016_Orange v European Commission,A5
+2032,R2016_Orange v European Commission,A6
+2033,R2016_Orange v European Commission,A7
+2034,R2016_Orange v European Commission,A8
+2035,R2016_Orange v European Commission,A9
+2036,R2016_Orange v European Commission,A10
+2037,R2016_Orange v European Commission,A11
+2038,R2016_Orange v European Commission,A12
+2039,R2016_Orange v European Commission,A13
+2040,R2016_Orange v European Commission,A14
+2041,R2016_Orange v European Commission,A15
+2042,R2016_Orange v European Commission,A16
+2043,R2016_Orange v European Commission,A17
+2044,R2016_Orange v European Commission,A18
+2045,R2016_Orange v European Commission,A19
+2046,R2016_Orange v European Commission,A20
+2047,R2016_Orange v European Commission,A21
+2048,R2016_Orange v European Commission,A22
+2049,R2016_Orange v European Commission,A23
+2050,R2016_Orange v European Commission,A24
+2051,R2016_Orange v European Commission,A25
+2052,R2016_Orange v European Commission,A26
+2053,R2016_Orange v European Commission,A27
+2054,R2016_Orange v European Commission,A28
+2055,R2016_Orange v European Commission,A29
+2056,R2016_Orange v European Commission,A30
+2057,R2016_Orange v European Commission,B1
+2058,R2016_Orange v European Commission,B2
+2059,R2016_Orange v European Commission,B3
+2060,R2016_Orange v European Commission,B4
+2061,R2016_Orange v European Commission,C1
+2062,R2016_Orange v European Commission,C2
+2063,R2016_Orange v European Commission,C3
+2064,R2016_Orange v European Commission,C4
+2065,R2016_Orange v European Commission,C5
+2066,R2016_Orange v European Commission,C6
+2067,R2016_Orange v European Commission,C7
+2068,R2016_Orange v European Commission,C8
+2069,R2016_Orange v European Commission,C9
+2070,R2016_Orange v European Commission,C10
+2071,R2016_Orange v European Commission,C11
+2072,R2016_Orange v European Commission,D1
+2073,R2016_Orange v European Commission,D2
+2074,R2016_Orange v European Commission,D3
+2075,R2016_Orange v European Commission,D4
+2076,R2016_Orange v European Commission,D5
+2077,R2016_Orange v European Commission,D6
+2078,R2016_Orange v European Commission,D7
+2079,R2016_Orange v European Commission,E1
+2080,R2016_Orange v European Commission,E2
+2081,R2016_Orange v European Commission,E3
+2082,R2016_Orange v European Commission,F1
+2083,R2016_Orange v European Commission,F2
+2084,R2016_Orange v European Commission,F3
+2085,R2016_Orange v European Commission,F4
+2086,R2016_Orange v European Commission,F5
+2087,R2016_Orange v European Commission,F6
+2088,R2016_Orange v European Commission,F7
+2089,R2016_Orange v European Commission,F8
+2090,R2016_Orange v European Commission,F9
+2091,R2016_Orange v European Commission,F10
+2092,R2017_European Commission v Frucona Košice a,A1
+2093,R2017_European Commission v Frucona Košice a,A2
+2094,R2017_European Commission v Frucona Košice a,A2bis
+2095,R2017_European Commission v Frucona Košice a,A2ter
+2096,R2017_European Commission v Frucona Košice a,A2quater
+2097,R2017_European Commission v Frucona Košice a,A3
+2098,R2017_European Commission v Frucona Košice a,A4
+2099,R2017_European Commission v Frucona Košice a,A5
+2100,R2017_European Commission v Frucona Košice a,A6
+2101,R2017_European Commission v Frucona Košice a,A7
+2102,R2017_European Commission v Frucona Košice a,A8
+2103,R2017_European Commission v Frucona Košice a,A9
+2104,R2017_European Commission v Frucona Košice a,A10
+2105,R2017_European Commission v Frucona Košice a,A11
+2106,R2017_European Commission v Frucona Košice a,A12
+2107,R2017_European Commission v Frucona Košice a,A13
+2108,R2017_European Commission v Frucona Košice a,A14
+2109,R2017_European Commission v Frucona Košice a,A15
+2110,R2017_European Commission v Frucona Košice a,B1
+2111,R2017_European Commission v Frucona Košice a,B2
+2112,R2017_European Commission v Frucona Košice a,B3
+2113,R2017_European Commission v Frucona Košice a,B4
+2114,R2017_European Commission v Frucona Košice a,B5
+2115,R2017_European Commission v Frucona Košice a,B6
+2116,R2017_European Commission v Frucona Košice a,C1
+2117,R2017_European Commission v Frucona Košice a,C2
+2118,R2017_European Commission v Frucona Košice a,D1
+2119,R2017_European Commission v Frucona Košice a,D2
+2120,R2017_European Commission v Frucona Košice a,D3
+2121,R2017_European Commission v Frucona Košice a,D4
+2122,R2017_European Commission v Frucona Košice a,D5
+2123,R2017_European Commission v Frucona Košice a,D6
+2124,R2017_European Commission v Frucona Košice a,D7
+2125,R2017_European Commission v Frucona Košice a,D8
+2126,R2017_European Commission v Frucona Košice a,D9
+2127,R2017_European Commission v Frucona Košice a,D10
+2128,R2017_European Commission v Frucona Košice a,D11
+2129,R2017_European Commission v Frucona Košice a,D12
+2130,R2017_European Commission v Frucona Košice a,D13
+2131,R2017_European Commission v Frucona Košice a,D14
+2132,R2017_European Commission v Frucona Košice a,D15
+2133,R2017_European Commission v Frucona Košice a,D16
+2134,R2017_European Commission v Frucona Košice a,D17
+2135,R2017_European Commission v Frucona Košice a,D18
+2136,R2017_European Commission v Frucona Košice a,D19
+2137,R2017_European Commission v Frucona Košice a,D20
+2138,R2017_European Commission v Frucona Košice a,D21
+2139,R2017_European Commission v Frucona Košice a,D22
+2140,R2017_European Commission v Frucona Košice a,D23
+2141,R2017_European Commission v Frucona Košice a,D24
+2142,R2017_European Commission v Frucona Košice a,D25
+2143,R2017_European Commission v Frucona Košice a,D26
+2144,R2017_European Commission v Frucona Košice a,D27
+2145,R2017_Viasat Broadcasting UK Ltd v European Commission,A1
+2146,R2017_Viasat Broadcasting UK Ltd v European Commission,A1bis
+2147,R2017_Viasat Broadcasting UK Ltd v European Commission,A2
+2148,R2017_Viasat Broadcasting UK Ltd v European Commission,A3
+2149,R2017_Viasat Broadcasting UK Ltd v European Commission,A4
+2150,R2017_Viasat Broadcasting UK Ltd v European Commission,A5
+2151,R2017_Viasat Broadcasting UK Ltd v European Commission,A6
+2152,R2017_Viasat Broadcasting UK Ltd v European Commission,A7
+2153,R2017_Viasat Broadcasting UK Ltd v European Commission,A8
+2154,R2017_Viasat Broadcasting UK Ltd v European Commission,B1
+2155,R2017_Viasat Broadcasting UK Ltd v European Commission,B2
+2156,R2017_Viasat Broadcasting UK Ltd v European Commission,B2bis
+2157,R2017_Viasat Broadcasting UK Ltd v European Commission,B2ter
+2158,R2017_Viasat Broadcasting UK Ltd v European Commission,B3
+2159,R2017_Viasat Broadcasting UK Ltd v European Commission,B3bis
+2160,R2017_Viasat Broadcasting UK Ltd v European Commission,B4
+2161,R2017_Viasat Broadcasting UK Ltd v European Commission,B5
+2162,R2017_Viasat Broadcasting UK Ltd v European Commission,B6
+2163,R2017_Viasat Broadcasting UK Ltd v European Commission,B6a
+2164,R2017_Viasat Broadcasting UK Ltd v European Commission,B6b
+2165,R2017_Viasat Broadcasting UK Ltd v European Commission,B6c
+2166,R2017_Viasat Broadcasting UK Ltd v European Commission,B6d
+2167,R2017_Viasat Broadcasting UK Ltd v European Commission,B7
+2168,R2017_Viasat Broadcasting UK Ltd v European Commission,B8
+2169,R2017_Viasat Broadcasting UK Ltd v European Commission,B9
+2170,R2017_Viasat Broadcasting UK Ltd v European Commission,B10
+2171,R2017_Viasat Broadcasting UK Ltd v European Commission,B10a
+2172,R2017_Viasat Broadcasting UK Ltd v European Commission,B11
+2173,R2017_Viasat Broadcasting UK Ltd v European Commission,B12
+2174,R2017_Viasat Broadcasting UK Ltd v European Commission,B13
+2175,R2017_Viasat Broadcasting UK Ltd v European Commission,B14
+2176,R2017_Viasat Broadcasting UK Ltd v European Commission,B14a
+2177,R2017_Viasat Broadcasting UK Ltd v European Commission,B15
+2178,R2017_Viasat Broadcasting UK Ltd v European Commission,B16
+2179,R2017_Viasat Broadcasting UK Ltd v European Commission,B17
+2180,R2017_Viasat Broadcasting UK Ltd v European Commission,B18
+2181,R2017_Viasat Broadcasting UK Ltd v European Commission,B19
+2182,R2017_Viasat Broadcasting UK Ltd v European Commission,C1
+2183,R2017_Viasat Broadcasting UK Ltd v European Commission,C2
+2184,R2017_Viasat Broadcasting UK Ltd v European Commission,C3
+2185,R2017_Viasat Broadcasting UK Ltd v European Commission,C4
+2186,R2017_Viasat Broadcasting UK Ltd v European Commission,C5
+2187,R2017_Viasat Broadcasting UK Ltd v European Commission,C6
+2188,R2017_Viasat Broadcasting UK Ltd v European Commission,C7
+2189,R2017_Viasat Broadcasting UK Ltd v European Commission,C8
+2190,R2017_Viasat Broadcasting UK Ltd v European Commission,C9
+2191,R2017_Viasat Broadcasting UK Ltd v European Commission,C10
+2192,R2021_FVE Holýšov I and Others v Commission,A1
+2193,R2021_FVE Holýšov I and Others v Commission,A2
+2194,R2021_FVE Holýšov I and Others v Commission,A3
+2195,R2021_FVE Holýšov I and Others v Commission,A4
+2196,R2021_FVE Holýšov I and Others v Commission,B1
+2197,R2021_FVE Holýšov I and Others v Commission,B2
+2198,R2021_FVE Holýšov I and Others v Commission,B3
+2199,R2021_FVE Holýšov I and Others v Commission,B4
+2200,R2021_FVE Holýšov I and Others v Commission,B5
+2201,R2021_FVE Holýšov I and Others v Commission,B6
+2202,R2021_FVE Holýšov I and Others v Commission,C1
+2203,R2021_FVE Holýšov I and Others v Commission,C2
+2204,R2021_FVE Holýšov I and Others v Commission,C3
+2205,R2021_FVE Holýšov I and Others v Commission,C4
+2206,R2021_FVE Holýšov I and Others v Commission,C5
+2207,R2021_FVE Holýšov I and Others v Commission,C6
+2208,R2021_FVE Holýšov I and Others v Commission,C7
+2209,R2021_FVE Holýšov I and Others v Commission,C8
+2210,R2021_FVE Holýšov I and Others v Commission,C9
+2211,R2021_FVE Holýšov I and Others v Commission,C10
+2212,R2021_FVE Holýšov I and Others v Commission,C11
+2213,R2021_FVE Holýšov I and Others v Commission,C12
+2214,R2021_FVE Holýšov I and Others v Commission,D1
+2215,R2021_FVE Holýšov I and Others v Commission,D2
+2216,R2021_FVE Holýšov I and Others v Commission,D3
+2217,R2021_FVE Holýšov I and Others v Commission,D3bis
+2218,R2021_FVE Holýšov I and Others v Commission,D4
+2219,R2021_FVE Holýšov I and Others v Commission,D5
+2220,R2021_FVE Holýšov I and Others v Commission,D6
+2221,R2021_FVE Holýšov I and Others v Commission,D7
+2222,R2021_FVE Holýšov I and Others v Commission,D8
+2223,R2021_FVE Holýšov I and Others v Commission,D9
+2224,R2021_FVE Holýšov I and Others v Commission,D10
+2225,R2021_FVE Holýšov I and Others v Commission,D11
+2226,R2021_FVE Holýšov I and Others v Commission,D12
+2227,R2021_FVE Holýšov I and Others v Commission,E1
+2228,R2021_FVE Holýšov I and Others v Commission,E2
+2229,R2021_FVE Holýšov I and Others v Commission,E3
+2230,R2021_FVE Holýšov I and Others v Commission,E4
+2231,R2021_FVE Holýšov I and Others v Commission,F1
+2232,R2021_FVE Holýšov I and Others v Commission,F2
+2233,R2021_FVE Holýšov I and Others v Commission,F3
+2234,R2021_FVE Holýšov I and Others v Commission,G1
+2235,R2021_FVE Holýšov I and Others v Commission,G2
+2236,R2021_FVE Holýšov I and Others v Commission,G3
+2237,R2021_FVE Holýšov I and Others v Commission,G4
+2238,R2021_FVE Holýšov I and Others v Commission,G5
+2239,R2021_FVE Holýšov I and Others v Commission,H1
+2240,R2021_FVE Holýšov I and Others v Commission,H2
+2241,R2021_FVE Holýšov I and Others v Commission,H3
+2242,R2021_FVE Holýšov I and Others v Commission,H4
+2243,R2021_FVE Holýšov I and Others v Commission,H5
+2244,R2021_FVE Holýšov I and Others v Commission,H6
+2245,R2021_FVE Holýšov I and Others v Commission,H7
+2246,R2021_FVE Holýšov I and Others v Commission,H8
+2247,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",A1
+2248,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",A2
+2249,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",A3
+2250,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",A4
+2251,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",A5
+2252,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",A6
+2253,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",A7
+2254,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",A8
+2255,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B1
+2256,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B2
+2257,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B3
+2258,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B4
+2259,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B5
+2260,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B6
+2261,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B7
+2262,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B8
+2263,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B9
+2264,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B10
+2265,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B11
+2266,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B12
+2267,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B13
+2268,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B14
+2269,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B15
+2270,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B16
+2271,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B16bis
+2272,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B16ter
+2273,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B16quater
+2274,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B17
+2275,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B18
+2276,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B19
+2277,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B20
+2278,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B21
+2279,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B22
+2280,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B23
+2281,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B24
+2282,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B25
+2283,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B26
+2284,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B27
+2285,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B27bis
+2286,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B28
+2287,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B29
+2288,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B30
+2289,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B31
+2290,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B32
+2291,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B33
+2292,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B34
+2293,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B35
+2294,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B35bis
+2295,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B36
+2296,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B37
+2297,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B38
+2298,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B39
+2299,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B40
+2300,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B41
+2301,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B42
+2302,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B43
+2303,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B44
+2304,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B45
+2305,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B46
+2306,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B47
+2307,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B48
+2308,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B49
+2309,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B50
+2310,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B51
+2311,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B52
+2312,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B53
+2313,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B54
+2314,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B55
+2315,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B56
+2316,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B57
+2317,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B57bis
+2318,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B58
+2319,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B59
+2320,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B60
+2321,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B61
+2322,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B62
+2323,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B63
+2324,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B64
+2325,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B65
+2326,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B65bis
+2327,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B66
+2328,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B67
+2329,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B68
+2330,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B69
+2331,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B70
+2332,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B70bis
+2333,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",B71
+2334,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C1
+2335,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C1bis
+2336,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C2
+2337,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C3
+2338,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C4
+2339,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C5
+2340,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C5bis
+2341,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C6
+2342,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C7
+2343,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C8
+2344,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",C9
+2345,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D1
+2346,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D2
+2347,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D3
+2348,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D4
+2349,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D5
+2350,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D6
+2351,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D7
+2352,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D8
+2353,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D8bis
+2354,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D9
+2355,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D10
+2356,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D11
+2357,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D12
+2358,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D13
+2359,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D14
+2360,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D15
+2361,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D15bis
+2362,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D16
+2363,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D17
+2364,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D18
+2365,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",D19
+2366,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",E1
+2367,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",E2
+2368,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",E3
+2369,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",E4
+2370,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",E5
+2371,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",E6
+2372,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",E7
+2373,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",F1
+2374,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",F2
+2375,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",F3
+2376,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",F4
+2377,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",G1
+2378,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",G2
+2379,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",G3
+2380,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",G4
+2381,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",G5
+2382,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",G6
+2383,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H1
+2384,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H2
+2385,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H3
+2386,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H4
+2387,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H5
+2388,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H6
+2389,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H6bis
+2390,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H7
+2391,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H8
+2392,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H9
+2393,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H10
+2394,"R2021_Prosegur Compañía de Seguridad SA, established in Madrid (Spain) v Commission",H11
+2395,R2021_World Duty Free v. Commission,A1
+2396,R2021_World Duty Free v. Commission,A2
+2397,R2021_World Duty Free v. Commission,A3
+2398,R2021_World Duty Free v. Commission,A4
+2399,R2021_World Duty Free v. Commission,A5
+2400,R2021_World Duty Free v. Commission,A6
+2401,R2021_World Duty Free v. Commission,A7
+2402,R2021_World Duty Free v. Commission,A8
+2403,R2021_World Duty Free v. Commission,B1
+2404,R2021_World Duty Free v. Commission,B2
+2405,R2021_World Duty Free v. Commission,B3
+2406,R2021_World Duty Free v. Commission,B4
+2407,R2021_World Duty Free v. Commission,B5
+2408,R2021_World Duty Free v. Commission,B6
+2409,R2021_World Duty Free v. Commission,B7
+2410,R2021_World Duty Free v. Commission,B8
+2411,R2021_World Duty Free v. Commission,B9
+2412,R2021_World Duty Free v. Commission,B10
+2413,R2021_World Duty Free v. Commission,B11
+2414,R2021_World Duty Free v. Commission,B12
+2415,R2021_World Duty Free v. Commission,B13
+2416,R2021_World Duty Free v. Commission,B14
+2417,R2021_World Duty Free v. Commission,B15
+2418,R2021_World Duty Free v. Commission,B16
+2419,R2021_World Duty Free v. Commission,B16bis
+2420,R2021_World Duty Free v. Commission,B16ter
+2421,R2021_World Duty Free v. Commission,B16quater
+2422,R2021_World Duty Free v. Commission,B17
+2423,R2021_World Duty Free v. Commission,B18
+2424,R2021_World Duty Free v. Commission,B19
+2425,R2021_World Duty Free v. Commission,B20
+2426,R2021_World Duty Free v. Commission,B21
+2427,R2021_World Duty Free v. Commission,B22
+2428,R2021_World Duty Free v. Commission,B23
+2429,R2021_World Duty Free v. Commission,B24
+2430,R2021_World Duty Free v. Commission,B25
+2431,R2021_World Duty Free v. Commission,B26
+2432,R2021_World Duty Free v. Commission,B27
+2433,R2021_World Duty Free v. Commission,B28
+2434,R2021_World Duty Free v. Commission,B29
+2435,R2021_World Duty Free v. Commission,B30
+2436,R2021_World Duty Free v. Commission,B31
+2437,R2021_World Duty Free v. Commission,B32
+2438,R2021_World Duty Free v. Commission,B33
+2439,R2021_World Duty Free v. Commission,B34
+2440,R2021_World Duty Free v. Commission,B35
+2441,R2021_World Duty Free v. Commission,B35bis
+2442,R2021_World Duty Free v. Commission,B36
+2443,R2021_World Duty Free v. Commission,B37
+2444,R2021_World Duty Free v. Commission,B38
+2445,R2021_World Duty Free v. Commission,B39
+2446,R2021_World Duty Free v. Commission,B40
+2447,R2021_World Duty Free v. Commission,B41
+2448,R2021_World Duty Free v. Commission,B42
+2449,R2021_World Duty Free v. Commission,B43
+2450,R2021_World Duty Free v. Commission,B44
+2451,R2021_World Duty Free v. Commission,B45
+2452,R2021_World Duty Free v. Commission,B46
+2453,R2021_World Duty Free v. Commission,B47
+2454,R2021_World Duty Free v. Commission,B48
+2455,R2021_World Duty Free v. Commission,B49
+2456,R2021_World Duty Free v. Commission,B50
+2457,R2021_World Duty Free v. Commission,B51
+2458,R2021_World Duty Free v. Commission,B52
+2459,R2021_World Duty Free v. Commission,B53
+2460,R2021_World Duty Free v. Commission,B54
+2461,R2021_World Duty Free v. Commission,B55
+2462,R2021_World Duty Free v. Commission,B56
+2463,R2021_World Duty Free v. Commission,B57
+2464,R2021_World Duty Free v. Commission,B57bis
+2465,R2021_World Duty Free v. Commission,B58
+2466,R2021_World Duty Free v. Commission,B59
+2467,R2021_World Duty Free v. Commission,B60
+2468,R2021_World Duty Free v. Commission,B61
+2469,R2021_World Duty Free v. Commission,B62
+2470,R2021_World Duty Free v. Commission,B63
+2471,R2021_World Duty Free v. Commission,B64
+2472,R2021_World Duty Free v. Commission,B65
+2473,R2021_World Duty Free v. Commission,B65bis
+2474,R2021_World Duty Free v. Commission,B66
+2475,R2021_World Duty Free v. Commission,B67
+2476,R2021_World Duty Free v. Commission,B68
+2477,R2021_World Duty Free v. Commission,B69
+2478,R2021_World Duty Free v. Commission,B70
+2479,R2021_World Duty Free v. Commission,B70bis
+2480,R2021_World Duty Free v. Commission,B71
+2481,R2021_World Duty Free v. Commission,C1
+2482,R2021_World Duty Free v. Commission,C1bis
+2483,R2021_World Duty Free v. Commission,C2
+2484,R2021_World Duty Free v. Commission,C3
+2485,R2021_World Duty Free v. Commission,C4
+2486,R2021_World Duty Free v. Commission,C5
+2487,R2021_World Duty Free v. Commission,C5bis
+2488,R2021_World Duty Free v. Commission,C6
+2489,R2021_World Duty Free v. Commission,C7
+2490,R2021_World Duty Free v. Commission,C8
+2491,R2021_World Duty Free v. Commission,C9
+2492,R2021_World Duty Free v. Commission,D1
+2493,R2021_World Duty Free v. Commission,D2
+2494,R2021_World Duty Free v. Commission,D3
+2495,R2021_World Duty Free v. Commission,D4
+2496,R2021_World Duty Free v. Commission,D5
+2497,R2021_World Duty Free v. Commission,D6
+2498,R2021_World Duty Free v. Commission,D7
+2499,R2021_World Duty Free v. Commission,D8
+2500,R2021_World Duty Free v. Commission,D8bis
+2501,R2021_World Duty Free v. Commission,D9
+2502,R2021_World Duty Free v. Commission,D10
+2503,R2021_World Duty Free v. Commission,D11
+2504,R2021_World Duty Free v. Commission,D12
+2505,R2021_World Duty Free v. Commission,D13
+2506,R2021_World Duty Free v. Commission,D14
+2507,R2021_World Duty Free v. Commission,D15
+2508,R2021_World Duty Free v. Commission,D15bis
+2509,R2021_World Duty Free v. Commission,D16
+2510,R2021_World Duty Free v. Commission,D17
+2511,R2021_World Duty Free v. Commission,D18
+2512,R2021_World Duty Free v. Commission,D19
+2513,R2021_World Duty Free v. Commission,E1
+2514,R2021_World Duty Free v. Commission,E2
+2515,R2021_World Duty Free v. Commission,E3
+2516,R2021_World Duty Free v. Commission,E4
+2517,R2021_World Duty Free v. Commission,E5
+2518,R2021_World Duty Free v. Commission,E6
+2519,R2021_World Duty Free v. Commission,E7
+2520,R2021_World Duty Free v. Commission,F1
+2521,R2021_World Duty Free v. Commission,F2
+2522,R2021_World Duty Free v. Commission,F3
+2523,R2021_World Duty Free v. Commission,F4
+2524,R2021_World Duty Free v. Commission,G1
+2525,R2021_World Duty Free v. Commission,G2
+2526,R2021_World Duty Free v. Commission,G3
+2527,R2021_World Duty Free v. Commission,G4
+2528,R2021_World Duty Free v. Commission,G5
+2529,R2021_World Duty Free v. Commission,G6
+2530,R2021_World Duty Free v. Commission,H1
+2531,R2021_World Duty Free v. Commission,H2
+2532,R2021_World Duty Free v. Commission,H3
+2533,R2021_World Duty Free v. Commission,H4
+2534,R2021_World Duty Free v. Commission,H5
+2535,R2021_World Duty Free v. Commission,H6
+2536,R2021_World Duty Free v. Commission,H6bis
+2537,R2021_World Duty Free v. Commission,H7
+2538,R2021_World Duty Free v. Commission,H8
+2539,R2021_World Duty Free v. Commission,H9
+2540,R2021_World Duty Free v. Commission,H10
+2541,R2021_World Duty Free v. Commission,H11

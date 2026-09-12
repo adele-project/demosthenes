@@ -1,0 +1,238 @@
+{
+  "source": "train",
+  "mined_with": "scripts/mine_fewshot_chain_demos.py build",
+  "demos": [
+    {
+      "doc_id": "R2017_Viasat Broadcasting UK Ltd v European Commission",
+      "chain_prefix": "A",
+      "n_components": 9,
+      "n_links": 8,
+      "link_type_counts": {
+        "SUP": 8
+      },
+      "components": [
+        {
+          "comp_id": "A1",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "Following the delivery of the Advocate General’s Opinion, Viasat, by letter of 3 January 2017, requested the Court to reopen the oral part of the procedure."
+        },
+        {
+          "comp_id": "A1bis",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "In support of its request, Viasat submits that the Advocate General’s Opinion distorts some of its arguments and raises separate arguments which were not debated between the parties."
+        },
+        {
+          "comp_id": "A2",
+          "tag_type": "prem",
+          "T": "L",
+          "S": "Rule",
+          "text": "It should be borne in mind that, according to Article 83 of the Rules of Procedure of the Court of Justice, that court may, at any time, after hearing the Advocate General, order the reopening of the oral part of the procedure, in particular if it considers that it lacks sufficient information or where a party has, after the close of that part of the procedure, submitted a new fact which is of such a nature as to be a decisive factor for the decision of the Court, or where the case must be decided on the basis of an argument which has not been debated between the parties or the interested persons referred to in Article 23 of the Statute of the Court of Justice of the European Union."
+        },
+        {
+          "comp_id": "A3",
+          "tag_type": "prem",
+          "T": "L",
+          "S": "Prec",
+          "text": "However, the Statute and those Rules make no provision for interested parties to submit observations in response to the Advocate General’s Opinion (judgment of 4 September 2014, Vnuk, C‑162/13, EU:C:2014:2146, paragraph 30 and the case-law cited)."
+        },
+        {
+          "comp_id": "A4",
+          "tag_type": "prem",
+          "T": "L",
+          "S": "Rule",
+          "text": "In that regard, it follows from the second paragraph of Article 252 TFEU that it is the duty of the Advocate General, acting with complete impartiality and independence, to make, in open court, reasoned submissions on cases which require his involvement."
+        },
+        {
+          "comp_id": "A5",
+          "tag_type": "prem",
+          "T": "L",
+          "S": "Itpr",
+          "text": "The Court is not bound either by the Advocate General’s Opinion or by the reasoning on which it is based."
+        },
+        {
+          "comp_id": "A6",
+          "tag_type": "prem",
+          "T": "L",
+          "S": "Prec",
+          "text": "Consequently, a party’s disagreement with the Opinion of the Advocate General, irrespective of the questions examined in that Opinion, cannot in itself constitute grounds justifying the reopening of the oral procedure (see judgment of 21 December 2016, Council v Front Polisario, C‑104/16 P, EU:C:2016:973, paragraphs 60 and 61 and the case-law cited)."
+        },
+        {
+          "comp_id": "A7",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "The Court therefore considers, having heard the Advocate General, that it has before it all the necessary information to give judgment and that the information has been the subject of debate between the parties."
+        },
+        {
+          "comp_id": "A8",
+          "tag_type": "conc",
+          "T": null,
+          "S": null,
+          "text": "In the light of the foregoing, the Court considers that there is no need to reopen the oral part of the procedure."
+        }
+      ],
+      "links": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "doc_id": "A2013_Frucona Košice a.s. v European Commission",
+      "chain_prefix": "B",
+      "n_components": 10,
+      "n_links": 10,
+      "link_type_counts": {
+        "SUP": 9,
+        "ATT": 1
+      },
+      "components": [
+        {
+          "comp_id": "B1",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "It follows, inter alia, from paragraphs 78 to 81 above that, in a situation such as that of the present case, the duration of the bankruptcy procedure is a factor which is liable to have a significant influence on the decision-making process of a normally prudent and diligent private creditor in a situation as close as possible to that of the local Tax Office and that, therefore, the Commission was required to take into account, in its assessment of the private creditor test, the available information relating to, inter alia, the duration of such a procedure."
+        },
+        {
+          "comp_id": "B2",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "It must, however, be stated that Title VI of the contested decision, which contains the Commission’s assessment and, in particular, Section 2.1 thereof, relating to the comparison of the arrangement and of the bankruptcy, do not contain any reference to the duration of such a procedure."
+        },
+        {
+          "comp_id": "B3",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "In so far as the Commission submits that, in the specific circumstances of the present case, it was entitled to find that the duration of a bankruptcy procedure was not liable to influence the decision-making process of a private creditor, it must be noted that, having regard to the arguments and to the evidence produced by Frucona Košice during the administrative procedure and to the matters pointed out in paragraphs 78 to 81 above, the Commission was required to set out in the contested decision, at least in summary form, the considerations which led it to that conclusion."
+        },
+        {
+          "comp_id": "B4",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "It follows from the foregoing that, having failed to take account, in its assessment of the private creditor test, of the duration of the bankruptcy procedure, the Commission committed a manifest error of assessment."
+        },
+        {
+          "comp_id": "B4bis",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "In so far as that factor was taken into consideration by the Commission, the latter did not set out sufficient reasons for its decision."
+        },
+        {
+          "comp_id": "B5",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "Consequently, the first part of the fourth plea in law submitted at first instance must be declared to be well founded."
+        },
+        {
+          "comp_id": "B6",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "Nevertheless, as the Commission found, in recitals 93 to 99 of the contested decision, that the tax execution procedure was more advantageous for a private creditor in a situation as close as possible to that of the local Tax Office than was the proposed arrangement, the finding in the preceding paragraph cannot, in itself, lead to the annulment of that decision."
+        },
+        {
+          "comp_id": "B7",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "As the General Court noted in paragraph 92 of the judgment under appeal, it is, by reason of that finding, necessary to examine the other pleas in law raised by Frucona Košice on which it did not rule, including, in particular, those concerning the assessment of the private creditor test so far as that tax execution procedure is concerned."
+        },
+        {
+          "comp_id": "B8",
+          "tag_type": "prem",
+          "T": "F",
+          "S": null,
+          "text": "It must, however, be held that, so far as that examination is concerned, the dispute is not in such a state as to enable final judgment to be given."
+        },
+        {
+          "comp_id": "B9",
+          "tag_type": "conc",
+          "T": null,
+          "S": null,
+          "text": "Consequently, the case must be referred back to the General Court for it to give judgment on the pleas raised before it on which it did not rule."
+        }
+      ],
+      "links": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ]
+    }
+  ]
+}

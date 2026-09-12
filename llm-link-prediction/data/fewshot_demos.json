@@ -1,0 +1,63 @@
+{
+  "window": "wchain",
+  "source": "train",
+  "mined_with": "scripts/mine_fewshot_demos.py build",
+  "demos": [
+    {
+      "label": 1,
+      "src_tag_type": "prem",
+      "tgt_tag_type": "prem",
+      "src_T": "L",
+      "tgt_T": "L",
+      "src_text": "Also, it is clear from consistent case-law that Articles 4 CS and 67 CS concern two distinct areas, the first abolishing and prohibiting certain actions by Member States in the field which the ECSC Treaty places under Community jurisdiction, the second intended to prevent the distortion of competition which exercise of the residual powers of the Member States inevitably entails (see Banks, paragraph 88, and the case-law cited there)",
+      "tgt_text": "The Court deduces from this that Article 67 CS covers general measures which Member States may adopt in the context of their economic and social policy and measures taken by Member States which apply to industries other than coal and steel but which are capable of having significant repercussions on the conditions of competition in those industries (see Banks, paragraph 88)."
+    },
+    {
+      "label": 0,
+      "src_tag_type": "prem",
+      "tgt_tag_type": "prem",
+      "src_T": "L",
+      "tgt_T": "L",
+      "src_text": "Also, it is clear from consistent case-law that Articles 4 CS and 67 CS concern two distinct areas, the first abolishing and prohibiting certain actions by Member States in the field which the ECSC Treaty places under Community jurisdiction, the second intended to prevent the distortion of competition which exercise of the residual powers of the Member States inevitably entails (see Banks, paragraph 88, and the case-law cited there)",
+      "tgt_text": "In the light of the foregoing, it must consequently be held that Article 4(c) CS applies to State aid paid to coal and steel undertakings under a State aid scheme that is not specific to the coal and steel sector."
+    },
+    {
+      "label": 0,
+      "src_tag_type": "prem",
+      "tgt_tag_type": "prem",
+      "src_T": "L",
+      "tgt_T": "F",
+      "src_text": "Also, it is clear from consistent case-law that Articles 4 CS and 67 CS concern two distinct areas, the first abolishing and prohibiting certain actions by Member States in the field which the ECSC Treaty places under Community jurisdiction, the second intended to prevent the distortion of competition which exercise of the residual powers of the Member States inevitably entails (see Banks, paragraph 88, and the case-law cited there)",
+      "tgt_text": "In the present case, it is not contested that Salzgitter is an undertaking that falls within the scope of the ECSC Treaty and that the aid covered by the contested decision does not constitute protective measures falling within the scope of the first indent of Article 67(2) CS."
+    },
+    
+
+    {
+      "label": 0,
+      "src_tag_type": "prem",
+      "tgt_tag_type": "prem",
+      "src_T": "F",
+      "tgt_T": "L",
+      "src_text": "The General Court committed no error in law in ruling that the requirement to make a profit and the capping of tax at 15% of profits do not confer selective advantages.",
+      "tgt_text": "Consequently, a measure by which the public authorities grant certain undertakings favourable tax treatment which, although not involving the transfer of State resources, places the recipients in a more favourable financial position than other taxpayers amounts to State aid within the meaning of Article 87(1) EC (see Case C-387/92 Banco Exterior de España [1994] ECR I-877, paragraph 14, and Paint Graphos and Others, paragraph 46 and the case-law cited)."
+    },
+    {
+      "label": 0,
+      "src_tag_type": "prem",
+      "tgt_tag_type": "prem",
+      "src_T": "F",
+      "tgt_T": "F",
+      "src_text": "The General Court committed no error in law in ruling that the requirement to make a profit and the capping of tax at 15% of profits do not confer selective advantages.",
+      "tgt_text": "The advantages alleged by the Commission resulting from measures applicable without distinction to all economic operators, namely the requirement to make a profit, which would benefit unprofitable operators, and those resulting from the capping of tax, which would benefit very profitable operators, do not mean that the tax regime under consideration can be regarded as entailing selective effects."
+    },
+    {
+      "label": 1,
+      "src_tag_type": "prem",
+      "tgt_tag_type": "conc",
+      "src_T": "F",
+      "tgt_T": null,
+      "src_text": "The General Court committed no error in law in ruling that the requirement to make a profit and the capping of tax at 15% of profits do not confer selective advantages.",
+      "tgt_text": "It follows from the foregoing that the complaints against the General Court's conclusion that the Commission did not succeed in demonstrating that the first two elements identified in the contested decision, namely the requirement to make a profit and the capping of tax at 15% of profits, confer selective advantages must be rejected."
+    }
+  ]
+}
