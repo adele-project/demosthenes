@@ -405,7 +405,7 @@ Findings of the Court
 49
 
 
-<prem ID="A1" T="F">Contrary to what the Commission and the Irish Government claim, the first part of Ryanair’s single ground of appeal is not ineffective.</prem> <prem ID="A2" T="F">Ryanair stated, in its appeal, that that part concerns not only paragraph 74 but also paragraphs 75 and 76 of the Ryanair judgment.</prem> <prem ID="A3" T="F" ATT="A4">Moreover, those three paragraphs develop, essentially, one and the same line of reasoning, based on the fact that, during the period covered by the decision at issue, the EUR 3 rate did not apply and could not therefore be used as the reference rate.</prem>
+<prem ID="A1" T="F">Contrary to what the Commission and the Irish Government claim, the first part of Ryanair’s single ground of appeal is not ineffective.</prem> <prem ID="A2" T="F" SUP="A1">Ryanair stated, in its appeal, that that part concerns not only paragraph 74 but also paragraphs 75 and 76 of the Ryanair judgment.</prem> <prem ID="A3" T="F" ATT="A4">Moreover, those three paragraphs develop, essentially, one and the same line of reasoning, based on the fact that, during the period covered by the decision at issue, the EUR 3 rate did not apply and could not therefore be used as the reference rate.</prem>
 
 50
 
@@ -420,7 +420,7 @@ Findings of the Court
 52
 
 
-<prem ID="A6" T="F" S="Aut">As the Advocate General observed, in essence, in point 41 of his Opinion, that assessment cannot be carried out by comparing the amount which the airlines subject to the lower rate of ATT were required to pay with a hypothetical tax amount, calculated on the basis or a rate which, as Ryanair itself accepts, did not apply to any flight or any airline during the period covered by the decision at issue .</prem> <prem ID="A7" T="F" SUP="A5|A6">Thus, the General Court was correct to state, in paragraph 75 of the Ryanair judgment, that fixing a reference rate other than that actually applied during the period in question would not allow all the effects of ATT to be fully apprehended.</prem>
+<prem ID="A6" T="F|L" S="Aut">As the Advocate General observed, in essence, in point 41 of his Opinion, that assessment cannot be carried out by comparing the amount which the airlines subject to the lower rate of ATT were required to pay with a hypothetical tax amount, calculated on the basis or a rate which, as Ryanair itself accepts, did not apply to any flight or any airline during the period covered by the decision at issue .</prem> <prem ID="A7" T="F" SUP="A5|A6">Thus, the General Court was correct to state, in paragraph 75 of the Ryanair judgment, that fixing a reference rate other than that actually applied during the period in question would not allow all the effects of ATT to be fully apprehended.</prem>
 
 53
 
@@ -446,7 +446,7 @@ Findings of the Court
 56
 
 
-<prem ID="B1" T="F" SFF="B2">Contrary to what is submitted by the Irish Government, Ryanair has set out to the requisite legal standard the reasons why it considers that paragraph 89 of the Ryanair judgment is vitiated by an error of law.</prem>
+<prem ID="B1" T="F" INH="B2">Contrary to what is submitted by the Irish Government, Ryanair has set out to the requisite legal standard the reasons why it considers that paragraph 89 of the Ryanair judgment is vitiated by an error of law.</prem>
 
 57
 
@@ -663,7 +663,7 @@ Findings of the Court
 97
 
 
-<prem ID="D18" T="F" SFF="D19|D20|D21|D28|D28bis">The considerations set out in paragraphs 104 to 123 of the Aer Lingus judgment and paragraphs 120 to 149 of the Ryanair judgment cannot justify, contrary to the view reached by the General Court, any different conclusion.</prem>
+<prem ID="D18" T="F" SUP="D19|D20|D21|D28|D28bis">The considerations set out in paragraphs 104 to 123 of the Aer Lingus judgment and paragraphs 120 to 149 of the Ryanair judgment cannot justify, contrary to the view reached by the General Court, any different conclusion.</prem>
 
 98
 
@@ -678,7 +678,7 @@ Findings of the Court
 100
 
 
-<prem ID="D23" T="L" SUP="D11|D12|D13">As is apparent from paragraphs 92 and 93 above, the recovery of aid entails the restitution of the advantage procured by the aid for the beneficiary, not the restitution of the economic benefit that may have been conferred by the aid as a result of the exploitation of the advantage.</prem> <prem ID="D24" T="F" SUP="D22|D23">There is therefore no need to examine whether and to what extent those airlines actually utilised the economic advantage arising from the application of the lower rate.</prem>
+<prem ID="D23" T="L" S="Aut|Prec" SUP="D11|D12|D13">As is apparent from paragraphs 92 and 93 above, the recovery of aid entails the restitution of the advantage procured by the aid for the beneficiary, not the restitution of the economic benefit that may have been conferred by the aid as a result of the exploitation of the advantage.</prem> <prem ID="D24" T="F" SUP="D22|D23">There is therefore no need to examine whether and to what extent those airlines actually utilised the economic advantage arising from the application of the lower rate.</prem>
 
 101
 

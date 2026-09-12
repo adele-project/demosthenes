@@ -292,7 +292,7 @@ Findings of the Court
 39
 
 
-<prem ID="A2" T="F">In the present case, first, it is common ground that, as the General Court observed in paragraph 57 of the judgment under appeal, the contested decision is addressed solely to the Federal Republic of Germany.</prem> <prem ID="A3" T="F" SUP="A1" ATT="A4"> Moreover, as is apparent from paragraphs 58 to 79 of that judgment, whereas HBH was directly and individually concerned by that decision, and thus by virtue of the second situation referred to in that provision, the General Court held that HBH had locus standi.</prem>
+<prem ID="A2" T="F" SUP="A1">In the present case, first, it is common ground that, as the General Court observed in paragraph 57 of the judgment under appeal, the contested decision is addressed solely to the Federal Republic of Germany.</prem> <prem ID="A3" T="F" SUP="A1" ATT="A4"> Moreover, as is apparent from paragraphs 58 to 79 of that judgment, whereas HBH was directly and individually concerned by that decision, and thus by virtue of the second situation referred to in that provision, the General Court held that HBH had locus standi.</prem>
 
 40
 
@@ -343,7 +343,7 @@ Findings of the Court
 49
 
 
-<prem ID="A16" T="F" SUP="A5|A3|A15">It follows from the foregoing that it is without erring in law that, after setting out, in paragraphs 60 to 62 of the judgment under appeal, the case-law set out in paragraphs 41 to 44 of the present judgment, the General Court, in paragraph 63 of the judgment under appeal, committed ‘to determine whether, given its legal and factual situation, [HBH] must be regarded as being individually concerned by the contested decision’.</prem>
+<prem ID="A16" T="F" SUP="A5|A15">It follows from the foregoing that it is without erring in law that, after setting out, in paragraphs 60 to 62 of the judgment under appeal, the case-law set out in paragraphs 41 to 44 of the present judgment, the General Court, in paragraph 63 of the judgment under appeal, committed ‘to determine whether, given its legal and factual situation, [HBH] must be regarded as being individually concerned by the contested decision’.</prem>
 
 50
 
@@ -579,7 +579,7 @@ Findings of the Court
 95
 
 
-<prem ID="C25" T="F">It is in the light of those considerations that the Court must examine whether, as maintained by HBH and the Federal Republic of Germany, the General Court disregarded, in the present case, Article 107(1) TFEU, as interpreted by the Court of Justice, in holding that the Commission had not erred in holding that the relevant reference framework for assessing the selectivity of the measure at issue was constituted by the rule governing the forfeiture of losses.</prem>
+<prem ID="C25" T="F" SUP="C18|C19|C19bis|C20|C21|C22|C23|C24">It is in the light of those considerations that the Court must examine whether, as maintained by HBH and the Federal Republic of Germany, the General Court disregarded, in the present case, Article 107(1) TFEU, as interpreted by the Court of Justice, in holding that the Commission had not erred in holding that the relevant reference framework for assessing the selectivity of the measure at issue was constituted by the rule governing the forfeiture of losses.</prem>
 
 96
 
@@ -619,7 +619,7 @@ Findings of the Court
 103
 
 
- <prem ID="C22|C23|C32" T="L" S="Aut|Itpr">As also noted, in essence, by the Advocate General in point 109 of his Opinion, it follows from the case-law of the Court, recalled in paragraphs 90 to 93 of the present judgment, that the selectivity of a tax measure cannot be precisely assessed on the basis of a reference framework consisting of some provisions that have been artificially taken from a broader legislative framework.</prem> <prem ID="C33" T="F" SUP="C32">Therefore, by thus excluding from the relevant reference framework in the present case the general rule of loss carry-forward, manifestly the General Court defined it too narrowly.</prem>
+ <prem ID="C32bis" T="L" S="Aut|Itpr" SUP="C20|C21">As also noted, in essence, by the Advocate General in point 109 of his Opinion, it follows from the case-law of the Court, recalled in paragraphs 90 to 93 of the present judgment, that the selectivity of a tax measure cannot be precisely assessed on the basis of a reference framework consisting of some provisions that have been artificially taken from a broader legislative framework.</prem> <prem ID="C33" T="F" SUP="C32bis">Therefore, by thus excluding from the relevant reference framework in the present case the general rule of loss carry-forward, manifestly the General Court defined it too narrowly.</prem>
 
 104
 
@@ -639,7 +639,7 @@ Findings of the Court
 107
 
 
- <prem ID="C38" T="L" SUP="C17">As is apparent from the case-law referred to in paragraphs 83 and 86 to 89 of the present judgment, an error in the determination of the reference framework against which the selectivity of the measure should be assessed necessarily vitiates the whole of the analysis of the condition relating to selectivity.</prem> <conc ID="C39" SUP="C33|C34|C35|C36|C38">In those circumstances, the Court must uphold the appeal and set aside points 2 and 3 of the operative part of the judgment under appeal, without it being necessary to examine the second and third parts of the second ground of appeal, or the first ground of appeal.</conc>
+ <prem ID="C38" T="L" S="Prec" SUP="C17">As is apparent from the case-law referred to in paragraphs 83 and 86 to 89 of the present judgment, an error in the determination of the reference framework against which the selectivity of the measure should be assessed necessarily vitiates the whole of the analysis of the condition relating to selectivity.</prem> <conc ID="C39" SUP="C33|C34|C35|C36|C38">In those circumstances, the Court must uphold the appeal and set aside points 2 and 3 of the operative part of the judgment under appeal, without it being necessary to examine the second and third parts of the second ground of appeal, or the first ground of appeal.</conc>
 
 The action before the General Court
 

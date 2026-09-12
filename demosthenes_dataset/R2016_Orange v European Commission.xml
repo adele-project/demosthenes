@@ -291,7 +291,7 @@ Therefore, according to Orange, the General Court erred in law by endorsing the 
 
 22
 
-<prem ID="A1" T="F"> It should be noted at the outset that, by the second and third arguments of the first part of the first ground of appeal, as summarised in paragraphs 15 to 20 above, Orange contends that the French State did not confer any economic advantage on it when it adopted the 1996 Law.</prem> <prem ID="A2" T="F" ATT="A24|A25|A27"> By the first argument of the first part, summarised in paragraphs 13 and 14 above, that company maintains that, even if that law had conferred such an advantage, it would simply have compensated for the structural disadvantage to which it was subject under the arrangements introduced by the 1990 Law by comparison with its competitors, so that such an advantage could not justify a finding of State aid.</prem>
+<prem ID="A1" T="F"> It should be noted at the outset that, by the second and third arguments of the first part of the first ground of appeal, as summarised in paragraphs 15 to 20 above, Orange contends that the French State did not confer any economic advantage on it when it adopted the 1996 Law.</prem> <prem ID="A2" T="F" SUP="A1" ATT="A24|A25|A27"> By the first argument of the first part, summarised in paragraphs 13 and 14 above, that company maintains that, even if that law had conferred such an advantage, it would simply have compensated for the structural disadvantage to which it was subject under the arrangements introduced by the 1990 Law by comparison with its competitors, so that such an advantage could not justify a finding of State aid.</prem>
 
 23
 
@@ -317,7 +317,7 @@ Therefore, according to Orange, the General Court erred in law by endorsing the 
 
 28
 
-<prem ID="A8" T="F" S="Aut"> It should be noted, as observed by the Advocate General in point 42 of his Opinion, that a particular feature of the situation which gave rise to the judgment of 23 March 2006, Enirisorse (C‑237/04, EU:C:2006:197), was that it concerned a national measure which had the effect of neutralising the effects of a system which derogated from the general system in place.</prem>
+<prem ID="A8" T="L" S="Aut|Prec"> It should be noted, as observed by the Advocate General in point 42 of his Opinion, that a particular feature of the situation which gave rise to the judgment of 23 March 2006, Enirisorse (C‑237/04, EU:C:2006:197), was that it concerned a national measure which had the effect of neutralising the effects of a system which derogated from the general system in place.</prem>
 
 29
 
@@ -334,7 +334,7 @@ Therefore, according to Orange, the General Court erred in law by endorsing the 
 
 32
 
-<prem ID="A13" T="F"> With regard to the third argument of the first part of the first ground of appeal, concerning the choice of reference framework, it should be noted that the General Court held, in paragraph 37 of the judgment under appeal, that by reducing the social security contributions introduced by the 1990 Law, the 1996 Law conferred, in principle, an advantage on France Télécom.</prem>
+<prem ID="A13" T="F" SUP="A4"> With regard to the third argument of the first part of the first ground of appeal, concerning the choice of reference framework, it should be noted that the General Court held, in paragraph 37 of the judgment under appeal, that by reducing the social security contributions introduced by the 1990 Law, the 1996 Law conferred, in principle, an advantage on France Télécom.</prem>
 
 33
 
@@ -481,7 +481,7 @@ If the General Court had carried out a thorough review of the assessments made b
 
 63
 
-<prem ID="C5" T="F|L" SUP="C4"> As the reasoning adopted therefore enabled, as required by the Court’s established case law, the interested parties to know the grounds upon which the General Court relied and provided the Court with sufficient material for it to exercise its powers of review on appeal, the complaint alleging that the judgment under appeal fails to state adequate reasons must be rejected.</prem>
+<prem ID="C5" T="F|L" S="Prec|Itpr" SUP="C4"> As the reasoning adopted therefore enabled, as required by the Court’s established case law, the interested parties to know the grounds upon which the General Court relied and provided the Court with sufficient material for it to exercise its powers of review on appeal, the complaint alleging that the judgment under appeal fails to state adequate reasons must be rejected.</prem>
 
 64
 
@@ -541,7 +541,7 @@ Orange maintains that, contrary to the General Court’s assertion, the exceptio
 
 75
 
-<prem ID="D3" T="F" S="Aut" SUP="D1"> Accordingly, first, as the Advocate General observed in point 86 of his Opinion, the judgment under appeal sets out clearly the reasons why the General Court rejected Orange’s claims.</prem>
+<prem ID="D3" T="F|L" S="Aut" SUP="D1"> Accordingly, first, as the Advocate General observed in point 86 of his Opinion, the judgment under appeal sets out clearly the reasons why the General Court rejected Orange’s claims.</prem>
 
 76
 
@@ -549,11 +549,11 @@ Orange maintains that, contrary to the General Court’s assertion, the exceptio
 
 77
 
-<prem ID="D5" T="F" S="Aut" SUP="D1"> Second, as the Advocate General observed in point 85 of his Opinion, the argument summarised in paragraph 71 above cannot invalidate the finding set out in paragraph 92 of the judgment under appeal.</prem> <prem ID="D6" T="F|L" S="Itpr" SUP="D1"> Accordingly, it is clear that the distortion alleged is not manifestly apparent from the documents before the Court, and that, by its arguments, Orange is in fact asking the Court to carry out a fresh assessment of the facts and evidence, which falls outside the Court’s jurisdiction.</prem> 
+<prem ID="D5" T="F|L" S="Aut" SUP="D1"> Second, as the Advocate General observed in point 85 of his Opinion, the argument summarised in paragraph 71 above cannot invalidate the finding set out in paragraph 92 of the judgment under appeal.</prem> <prem ID="D6" T="F|L" S="Itpr" SUP="D1"> Accordingly, it is clear that the distortion alleged is not manifestly apparent from the documents before the Court, and that, by its arguments, Orange is in fact asking the Court to carry out a fresh assessment of the facts and evidence, which falls outside the Court’s jurisdiction.</prem> 
 
 78
 
-<conc ID="D7" SUP="D4|D6|D7"> It follows that the argument alleging that the 1996 Law was distorted must be rejected as manifestly unfounded.</conc>
+<conc ID="D7" SUP="D4|D6"> It follows that the argument alleging that the 1996 Law was distorted must be rejected as manifestly unfounded.</conc>
 
 79
 
@@ -575,7 +575,7 @@ The second part of the second ground of appeal, alleging that the General Court 
 
 82
 
-<prem ID="E1" T="F" S="Aut"> As the Advocate General noted in points 90 to 93 of his Opinion, the observations made by the General Court in paragraphs 99 to 101 of the judgment under appeal were made purely for the sake of completeness.</prem> <prem ID="E2" T="F" S="Aut" SUP="E1"> Therefore, the arguments put forward by Orange in the appeal are ineffective as, even if they were well founded, they could not result in the judgment under appeal being set aside.</prem>
+<prem ID="E1" T="F|L" S="Aut"> As the Advocate General noted in points 90 to 93 of his Opinion, the observations made by the General Court in paragraphs 99 to 101 of the judgment under appeal were made purely for the sake of completeness.</prem> <prem ID="E2" T="F|L" S="Aut" SUP="E1"> Therefore, the arguments put forward by Orange in the appeal are ineffective as, even if they were well founded, they could not result in the judgment under appeal being set aside.</prem>
 
 83
 

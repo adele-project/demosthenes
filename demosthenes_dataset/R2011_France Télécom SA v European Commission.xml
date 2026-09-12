@@ -246,7 +246,7 @@ This Decision is addressed to the French Republic.”
 
 16 <prem ID="A2" T="L" S="Prec"> As regards whether that ground is well founded, according to settled case-law, the definition of aid is more general than that of a subsidy.</prem> <prem ID="A3" T="L" S="Prec" SUP="A2">It includes not only positive benefits but also measures which, in various forms, mitigate the charges which are normally included in the budget of an undertaking and which thus, without being subsidies in the strict sense of the word, are similar in character and have the same effect (see, Joined Cases C‑78/08 to C‑80/08 Paint Graphos and Others [2011] ECR I‑0000, paragraph 45 and the case-law cited).</prem>
 
-17 <prem ID="A4" T="L" REPH="A5|A6"> It should also be noted that the concept of advantage that is intrinsic to the classification of a measure as State aid is an objective one, irrespective of the motives of the persons responsible for the measure in question.</prem> <prem ID="A5" T="L" REPH="A4|A6"> Accordingly, the nature of the objectives pursued by State measures and their grounds of justification have no bearing whatsoever on whether such measures are to be classified as State aid.</prem> 
+17 <prem ID="A4" T="L" S="Itpr" REPH="A5|A6"> It should also be noted that the concept of advantage that is intrinsic to the classification of a measure as State aid is an objective one, irrespective of the motives of the persons responsible for the measure in question.</prem> <prem ID="A5" T="L" S="Tele" REPH="A4|A6"> Accordingly, the nature of the objectives pursued by State measures and their grounds of justification have no bearing whatsoever on whether such measures are to be classified as State aid.</prem> 
 
 <prem ID="A6" T="L" S="Prec|Rule" REPH="A4|A5"> It is established case-law that Article 87(1) EC does not distinguish between the causes or the objectives of State aid, but defines them in relation to their effects (see Case C‑409/00 Spain v Commission [2003] ECR I‑1487, paragraph 46 and the case-law cited).</prem>
 
@@ -258,7 +258,7 @@ This Decision is addressed to the French Republic.”
 
 21 
 
-<prem ID="A13" T="L|F" S="Itpr" SUP="A1|A3|A4|A5|A6|A7|A11"> In those circumstances, the General Court was correct to hold, at paragraph 323 of the judgment under appeal, that the finding of the existence of aid depended on a number of ‘circumstances unrelated to’ the special tax regime, such as the fact that the business tax was charged annually and the level of the tax rates voted each year by the authorities in the territory in which FT had establishments.</prem>
+<prem ID="A13" T="L|F" S="Itpr" SUP="A1|A3|A4|A5|A6|A7|A11|A12"> In those circumstances, the General Court was correct to hold, at paragraph 323 of the judgment under appeal, that the finding of the existence of aid depended on a number of ‘circumstances unrelated to’ the special tax regime, such as the fact that the business tax was charged annually and the level of the tax rates voted each year by the authorities in the territory in which FT had establishments.</prem>
 
 22 
 
@@ -266,7 +266,7 @@ This Decision is addressed to the French Republic.”
 
 23 
 
-<prem ID="A16" T="F" S="Aut"> As the Advocate General stated at point 59 of his Opinion, the present case involves a dual categorisation, in which the existence of an advantage is attributable, first, to a fixed element forming part of the special tax regime applied to FT, as opposed to the general law regime, and, second, to a variable element, which depends on factual circumstances, namely the location of premises or land in the various local authorities and the tax rate applicable in those authorities.</prem>
+<prem ID="A16" T="F|L" S="Aut"> As the Advocate General stated at point 59 of his Opinion, the present case involves a dual categorisation, in which the existence of an advantage is attributable, first, to a fixed element forming part of the special tax regime applied to FT, as opposed to the general law regime, and, second, to a variable element, which depends on factual circumstances, namely the location of premises or land in the various local authorities and the tax rate applicable in those authorities.</prem>
 
 24 
 
@@ -316,7 +316,7 @@ This Decision is addressed to the French Republic.”
 
 35 
 
-<prem ID="B7" T="F" SUP="A4|A5|A6"> Consequently, the General Court’s interpretation to the effect that the aid at issue consisted in the tax differential deriving from the application of the provisions establishing a special regime is consistent with the enacting terms of the contested decision, which categorises the regime applicable to FT between the years 1994 and 2002 as aid which is incompatible with the common market. </prem> <prem ID="B8" T="F"> Indeed, it is by virtue of that special regime that FT was not required to pay business tax in the amounts for which it would normally have been liable under the general law tax regime.</prem>
+<prem ID="B7" T="F" SUP="B4|B5|B6"> Consequently, the General Court’s interpretation to the effect that the aid at issue consisted in the tax differential deriving from the application of the provisions establishing a special regime is consistent with the enacting terms of the contested decision, which categorises the regime applicable to FT between the years 1994 and 2002 as aid which is incompatible with the common market. </prem> <prem ID="B8" T="F"> Indeed, it is by virtue of that special regime that FT was not required to pay business tax in the amounts for which it would normally have been liable under the general law tax regime.</prem>
 
 36 
 
@@ -344,7 +344,7 @@ This Decision is addressed to the French Republic.”
 
 43 
 
-<prem ID="B11" T="L"> While recognising that, when examining a measure likely to constitute State aid, the Commission is entitled to take account of the specific charges imposed on an advantage, the General Court nevertheless found, at paragraph 207 of the judgment under appeal, that a measure cannot be saved from categorisation as aid where the aid beneficiary is subject to a specific charge which is different from and unconnected with the aid in question.</prem> <prem ID="B12" T="L" S="Prec|Rule"> That affirmation on the part of the General Court is based on a correct interpretation of Article 87(1) EC (see Case 173/73 Italy v Commission [1974] ECR 709, paragraph 34), notwithstanding the fact that it referred incorrectly in that regard to the judgment in Case C‑66/02 Italy v Commission.</prem>
+<prem ID="B11" T="L" S="Itpr" SUP="B12"> While recognising that, when examining a measure likely to constitute State aid, the Commission is entitled to take account of the specific charges imposed on an advantage, the General Court nevertheless found, at paragraph 207 of the judgment under appeal, that a measure cannot be saved from categorisation as aid where the aid beneficiary is subject to a specific charge which is different from and unconnected with the aid in question.</prem> <prem ID="B12" T="L" S="Prec|Rule"> That affirmation on the part of the General Court is based on a correct interpretation of Article 87(1) EC (see Case 173/73 Italy v Commission [1974] ECR 709, paragraph 34), notwithstanding the fact that it referred incorrectly in that regard to the judgment in Case C‑66/02 Italy v Commission.</prem>
 
 44 
 
@@ -364,7 +364,7 @@ This Decision is addressed to the French Republic.”
 
 48 
 
-<prem ID="B20" T="F" SUP="B15|B16|B17|B19"> In those circumstances, the General Court was entitled to find, at paragraph 213 of the judgment under appeal, that the fixed levy must be regarded not as a charge connected with the introduction of the special tax regime, but rather as a special tax mechanism for FT established for the years prior to 1994.</prem> <prem ID="B21" T="F" SUP="B15|B16|B17|B19"> In any event, as the General Court stated at paragraph 215 of the judgment under appeal, the mere fact that the fixed levy and the special tax regime were both introduced by Law No 90‑568 does not prove that FT’s liability to pay the fixed levy from 1991 to 1993 was connected with the creation of the special tax regime for the years after 1994.</prem>
+<prem ID="B20" T="F" SUP="B10|B15|B16|B17|B18|B19"> In those circumstances, the General Court was entitled to find, at paragraph 213 of the judgment under appeal, that the fixed levy must be regarded not as a charge connected with the introduction of the special tax regime, but rather as a special tax mechanism for FT established for the years prior to 1994.</prem> <prem ID="B21" T="F" SUP="B15|B16|B17|B19"> In any event, as the General Court stated at paragraph 215 of the judgment under appeal, the mere fact that the fixed levy and the special tax regime were both introduced by Law No 90‑568 does not prove that FT’s liability to pay the fixed levy from 1991 to 1993 was connected with the creation of the special tax regime for the years after 1994.</prem>
 
 49 
 
@@ -372,7 +372,7 @@ This Decision is addressed to the French Republic.”
 
 50 
 
-<prem ID="B23" T="F"> Lastly, even if it were the case that the tax regime applicable to FT consisted of two inextricably linked periods, the first entailing over-taxation and the second under-taxation, it is accepted that Law No 90-568 introduced with effect from 1994 a special tax regime intended to be of indefinite duration.</prem> <prem ID="B24" T="F">That law did not contain any mechanism for offsetting amounts due by way of fixed levy for the period from 1991 to 1993 against amounts due as of 1994 under the special tax regime.</prem> <prem ID="B25" T="F" SUP="B23|B24|B26">It therefore provided no mechanism for determining the point at which over-taxation under the first regime should have been offset under the second regime.</prem> <prem ID="B26" T="F" S="Aut">As the Advocate General observed at point 100 of his Opinion, that over-taxation should have exhausted its effects at a given time, which necessarily entailed the conferring of an advantage on FT under the special tax regime.</prem>
+<prem ID="B23" T="F"> Lastly, even if it were the case that the tax regime applicable to FT consisted of two inextricably linked periods, the first entailing over-taxation and the second under-taxation, it is accepted that Law No 90-568 introduced with effect from 1994 a special tax regime intended to be of indefinite duration.</prem> <prem ID="B24" T="F">That law did not contain any mechanism for offsetting amounts due by way of fixed levy for the period from 1991 to 1993 against amounts due as of 1994 under the special tax regime.</prem> <prem ID="B25" T="F" SUP="B23|B24|B26">It therefore provided no mechanism for determining the point at which over-taxation under the first regime should have been offset under the second regime.</prem> <prem ID="B26" T="F|L" S="Aut">As the Advocate General observed at point 100 of his Opinion, that over-taxation should have exhausted its effects at a given time, which necessarily entailed the conferring of an advantage on FT under the special tax regime.</prem>
 
 51 <prem ID="B27" T="F" SUP="B26"> The first and third parts of the second ground of appeal cannot therefore be upheld.</prem> <conc ID="B28" SUP="B9|B26">Accordingly, the second ground must be rejected in its entirety.</conc>
 
@@ -414,7 +414,7 @@ This Decision is addressed to the French Republic.”
 
 62 
 
-<prem ID="C7" T="L|F" S="Itpr"> In so far as FT argues that there was no obligation to notify, because it had not been established that there was an advantage, it should be noted that neither the purported complexity of the tax regime at issue nor the periodic nature of the aid measure can release the Member State from its obligation to notify or give rise to any legitimate expectation on the part of the company receiving the aid.</prem>
+<prem ID="C7" T="L|F" S="Itpr" SUP="C2"> In so far as FT argues that there was no obligation to notify, because it had not been established that there was an advantage, it should be noted that neither the purported complexity of the tax regime at issue nor the periodic nature of the aid measure can release the Member State from its obligation to notify or give rise to any legitimate expectation on the part of the company receiving the aid.</prem>
 
 63 
 
@@ -422,7 +422,7 @@ This Decision is addressed to the French Republic.”
 
 64 
 
-<prem ID="C9" T="F" SFF="C4|C5|C6|C7|C8"> Consequently, the General Court concluded correctly, at paragraph 270 of the judgment under appeal, that the French Republic and FT had failed to prove the existence of exceptional circumstances enabling them to rely on the principle of the protection of legitimate expectations.</prem>
+<prem ID="C9" T="F" SUP="C4|C5|C6|C8" SFF="C7"> Consequently, the General Court concluded correctly, at paragraph 270 of the judgment under appeal, that the French Republic and FT had failed to prove the existence of exceptional circumstances enabling them to rely on the principle of the protection of legitimate expectations.</prem>
 
 65 <conc ID="C10" SUP="C9"> It must therefore be concluded that the first part of the third ground of appeal is unfounded.</conc>
 
@@ -447,17 +447,17 @@ The second part of the third ground of appeal, alleging an error in law as to th
 
 71 
 
-<prem ID="D2" T="F"> The argument based on the La Poste decision does not contain any analysis of the special business tax regime applicable to FT.</prem> <prem ID="D3" T="F">Accordingly, the General Court could do no other than point out, at paragraph 266 of the judgment under appeal, that the Commission had expressed no opinion at all on that special tax regime and had not, therefore, taken a view on whether it constituted aid.</prem>
+<prem ID="D2" T="F"> The argument based on the La Poste decision does not contain any analysis of the special business tax regime applicable to FT.</prem> <prem ID="D3" T="F" SUP="D2">Accordingly, the General Court could do no other than point out, at paragraph 266 of the judgment under appeal, that the Commission had expressed no opinion at all on that special tax regime and had not, therefore, taken a view on whether it constituted aid.</prem>
 
 72 
 
-<prem ID="D4" T="F|L" S="Itpr"> As regards the argument that FT could have interpreted the context in which the La Poste decision was adopted as a definition of the Commission’s opinion on the tax regime at issue, it must be noted that the General Court, without erring in law, rejected that argument at paragraphs 265 to 269 of the judgment under appeal.</prem>
+<prem ID="D4" T="F|L" S="Itpr" SUP="D1"> As regards the argument that FT could have interpreted the context in which the La Poste decision was adopted as a definition of the Commission’s opinion on the tax regime at issue, it must be noted that the General Court, without erring in law, rejected that argument at paragraphs 265 to 269 of the judgment under appeal.</prem>
 
 73 
 
-<prem ID="D5" T="F|L" S="Itpr"> Consequently, the General Court was entitled to find that there was nothing of relevance in the La Poste decision that could have given rise to any legitimate expectation on the part of FT that the tax regime at issue was lawful in the light of the rules on State aid.</prem> <conc ID="D6" SUP="D5">The second part of the third ground of appeal is, therefore, unfounded.</conc>
+<prem ID="D5" T="F|L" S="Itpr" SUP="D1"> Consequently, the General Court was entitled to find that there was nothing of relevance in the La Poste decision that could have given rise to any legitimate expectation on the part of FT that the tax regime at issue was lawful in the light of the rules on State aid.</prem><prem ID="D6" T="L" S="Itpr" SUP="D4|D5">  The second part of the third ground of appeal is, therefore, unfounded.</prem>
 
-74 In the light of the foregoing considerations, the third ground of appeal must be rejected in its entirety. 
+74<conc ID="D7" SUP="D6">In the light of the foregoing considerations, the third ground of appeal must be rejected in its entirety.</conc>
 
  The fourth ground of appeal, alleging a failure to state reasons in the judgment under appeal with regard to the response to the arguments relating to the principle of limitation
 
@@ -485,7 +485,7 @@ The second part of the third ground of appeal, alleging an error in law as to th
 
 82 
 
-<prem ID="E5" T="F"> The determination of the date on which aid was granted may vary depending on the nature of the aid in question.</prem> <prem ID="E6" T="F"> Thus, in the case of a multi-annual scheme, entailing payments or advantages granted on a periodic basis, the date on which an act forming the legal basis of the aid is adopted and the date on which the undertakings concerned will actually be granted the aid may be a considerable period of time apart.</prem> <prem ID="E7" T="F">In such a case, for the purpose of calculating the limitation period, the aid must be regarded as not having been awarded to the beneficiary until the date on which it was in fact received by the beneficiary.</prem>
+<prem ID="E5" T="F"> The determination of the date on which aid was granted may vary depending on the nature of the aid in question.</prem> <prem ID="E6" T="F" SUP="E5"> Thus, in the case of a multi-annual scheme, entailing payments or advantages granted on a periodic basis, the date on which an act forming the legal basis of the aid is adopted and the date on which the undertakings concerned will actually be granted the aid may be a considerable period of time apart.</prem> <prem ID="E7" T="F">In such a case, for the purpose of calculating the limitation period, the aid must be regarded as not having been awarded to the beneficiary until the date on which it was in fact received by the beneficiary.</prem>
 
 83 
 
@@ -513,7 +513,7 @@ The second part of the third ground of appeal, alleging an error in law as to th
 
 89 
 
-<prem ID="E15" T="F">It should be noted in that connection that, at paragraphs 323 and 324 of the judgment under appeal, the General Court provided a clear assessment of the characteristics of the business tax scheme, which enabled it to conclude, at paragraph 325 of the judgment, that the limitation period provided for under Article 15 of Regulation No 659/1999 had not expired by 28 June 2001, the date on which a request for information was sent to the French Republic.</prem>
+<prem ID="E15" T="F" SUP="E11">It should be noted in that connection that, at paragraphs 323 and 324 of the judgment under appeal, the General Court provided a clear assessment of the characteristics of the business tax scheme, which enabled it to conclude, at paragraph 325 of the judgment, that the limitation period provided for under Article 15 of Regulation No 659/1999 had not expired by 28 June 2001, the date on which a request for information was sent to the French Republic.</prem>
 
 90 
 
@@ -561,7 +561,7 @@ The second part of the third ground of appeal, alleging an error in law as to th
 
 103 
 
-<prem ID="F6" T="F" S="Prec" SUP="F1|F3|F4|F5"> Thus, the General Court stated, at paragraphs 302 and 303 of the judgment under appeal, that that range was based on estimates provided by the French authorities during the administrative procedure and that, since that Member State had been unable to calculate exactly the amount of the advantage from which FT had benefited under the regime at issue, the Commission was entitled to rely on the data thus provided.</prem>
+<prem ID="F6" T="F" SUP="F1|F3|F4|F5"> Thus, the General Court stated, at paragraphs 302 and 303 of the judgment under appeal, that that range was based on estimates provided by the French authorities during the administrative procedure and that, since that Member State had been unable to calculate exactly the amount of the advantage from which FT had benefited under the regime at issue, the Commission was entitled to rely on the data thus provided.</prem>
 
 104 
 

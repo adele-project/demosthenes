@@ -271,7 +271,7 @@ Findings of the Court
 28
 
 
-<prem ID="A8" T="L" SUP="A1|A2|A3" S="Rule|Itpr">Consequently, it must be considered that the concept of ‘regulatory act’ within the meaning of the third limb of the fourth paragraph of Article 263 TFEU extends to all non-legislative acts of general application.</prem> <prem ID="A9" T="L|F" SUP="A3">Since the decision at issue is not a legislative act, the General Court did not err in law by confining itself, for the purpose of examining the regulatory nature of the three parts of that decision, to assessing whether those parts are of general application.</prem>
+<prem ID="A8" T="L" SUP="A1|A2|A3" S="Rule|Itpr">Consequently, it must be considered that the concept of ‘regulatory act’ within the meaning of the third limb of the fourth paragraph of Article 263 TFEU extends to all non-legislative acts of general application.</prem> <prem ID="A9" T="L|F" S="Itpr" SUP="A3">Since the decision at issue is not a legislative act, the General Court did not err in law by confining itself, for the purpose of examining the regulatory nature of the three parts of that decision, to assessing whether those parts are of general application.</prem>
 
 29
 
@@ -407,7 +407,7 @@ Findings of the Court
 54
 
 
-<prem ID="B16" T="F">With respect to the second of those criteria, the General Court considered in paragraph 45 of the judgment of 15 September 2016, Scuola Elementare Maria Montessori v Commission (T‑220/13, not published, EU:T:2016:484), and paragraph 48 of the judgment of 15 September 2016, Ferracci v Commission (T‑219/13, EU:T:2016:485), that the decision at issue, both in its first part and in its second and third parts, produces legal effects purely automatically on the basis of the EU rules alone without the application of other intermediate rules.</prem> <prem ID="B17" T="F" SUP="B1|B16" S="Aut">As the Advocate General observes in substance in point 52 of his Opinion, that consideration, which is not contested by the Commission in these appeals, is not vitiated by any error of law.</prem>
+<prem ID="B16" T="F">With respect to the second of those criteria, the General Court considered in paragraph 45 of the judgment of 15 September 2016, Scuola Elementare Maria Montessori v Commission (T‑220/13, not published, EU:T:2016:484), and paragraph 48 of the judgment of 15 September 2016, Ferracci v Commission (T‑219/13, EU:T:2016:485), that the decision at issue, both in its first part and in its second and third parts, produces legal effects purely automatically on the basis of the EU rules alone without the application of other intermediate rules.</prem> <prem ID="B17" T="F|L" S="Aut" SUP="B1|B16">As the Advocate General observes in substance in point 52 of his Opinion, that consideration, which is not contested by the Commission in these appeals, is not vitiated by any error of law.</prem>
 
 55
 
@@ -453,7 +453,7 @@ Findings of the Court
 62
 
 
-<prem ID="C11" T="F" SUP="C1|C2|C3|C4|C5|C6|C7|C9|C10" S="Rule|Prec|Itpr">In the present case, in so far as the actions brought by Mr Ferracci and Scuola Elementare Maria Montessori sought the annulment of the first part of the decision at issue, it must be considered, as the Advocate General observes in point 69 of his Opinion, that, the materialisation of the legal effects of the decision not to order recovery of the aid found to be unlawful and incompatible with the internal market, which was the subject of that first part, did not need any implementing measures which could be the subject of judicial review by the EU judicature or the national courts.</prem> <prem ID="C12" T="F" SUP="C11">The General Court was therefore entitled to conclude that that part does not entail implementing measures within the meaning of the third limb of the fourth paragraph of Article 263 TFEU with respect to Mr Ferracci and Scuola Elementare Maria Montessori.</prem> <prem ID="C13" T="F">Nor indeed does the Commission put forward any specific argument to challenge that conclusion.</prem>
+<prem ID="C11" T="F|L" SUP="C1|C2|C3|C4|C5|C6|C7|C9|C10" S="Aut">In the present case, in so far as the actions brought by Mr Ferracci and Scuola Elementare Maria Montessori sought the annulment of the first part of the decision at issue, it must be considered, as the Advocate General observes in point 69 of his Opinion, that, the materialisation of the legal effects of the decision not to order recovery of the aid found to be unlawful and incompatible with the internal market, which was the subject of that first part, did not need any implementing measures which could be the subject of judicial review by the EU judicature or the national courts.</prem> <prem ID="C12" T="F" SUP="C11">The General Court was therefore entitled to conclude that that part does not entail implementing measures within the meaning of the third limb of the fourth paragraph of Article 263 TFEU with respect to Mr Ferracci and Scuola Elementare Maria Montessori.</prem> <prem ID="C13" T="F">Nor indeed does the Commission put forward any specific argument to challenge that conclusion.</prem>
 
 63
 
@@ -473,7 +473,7 @@ Findings of the Court
 66
 
 
-<prem ID="C18" T="F" SUP="C16" S="Aut">In those circumstances, as the Advocate General observes in point 71 of his Opinion, it would be artificial to require that competitor to request the national authorities to grant him that benefit and to contest the refusal of that request before a national court, in order to cause the national court to make a reference to the Court on the validity of the Commission’s decision concerning that measure.</prem>
+<prem ID="C18" T="L" SUP="C16" S="Aut">In those circumstances, as the Advocate General observes in point 71 of his Opinion, it would be artificial to require that competitor to request the national authorities to grant him that benefit and to contest the refusal of that request before a national court, in order to cause the national court to make a reference to the Court on the validity of the Commission’s decision concerning that measure.</prem>
 
 67
 
@@ -611,7 +611,7 @@ Findings of the Court
 92
 
 
-<prem ID="D22" T="L" S="Itpr" SUP="D21">That case-law is applicable mutatis mutandis to the assessment during the formal investigation procedure of whether it is absolutely impossible to recover unlawful aid.</prem> <prem ID="D23" T="L" SUP="D20|D22" S="Itpr">Thus a Member State which at that stage of the procedure encounters difficulties in recovering the aid concerned must submit those difficulties to the Commission for consideration and cooperate in good faith with the Commission with a view to overcoming them, in particular by suggesting alternative methods allowing recovery, if only in part, of the aid.</prem><prem ID="D23bis" T="L" S="Itpr"> In all cases, the Commission is required to undertake a detailed examination of the difficulties pleaded and the suggested alternative methods of recovery.</prem> <prem ID="D24" T="L" S="Itpr" SUP="D23|D23bis" REPH="D29">Only if the Commission finds, following such a detailed examination, that there are no alternative methods allowing even partial recovery of the unlawful aid in question may that recovery be considered to be objectively and absolutely impossible to carry out.</prem>
+<prem ID="D22" T="L" S="Itpr" SUP="D21">That case-law is applicable mutatis mutandis to the assessment during the formal investigation procedure of whether it is absolutely impossible to recover unlawful aid.</prem> <prem ID="D23" T="L" SUP="D20|D22" S="Itpr">Thus a Member State which at that stage of the procedure encounters difficulties in recovering the aid concerned must submit those difficulties to the Commission for consideration and cooperate in good faith with the Commission with a view to overcoming them, in particular by suggesting alternative methods allowing recovery, if only in part, of the aid.</prem><prem ID="D23bis" T="L" S="Itpr" SUP="D22"> In all cases, the Commission is required to undertake a detailed examination of the difficulties pleaded and the suggested alternative methods of recovery.</prem> <prem ID="D24" T="L" S="Itpr" SUP="D23|D23bis" REPH="D29">Only if the Commission finds, following such a detailed examination, that there are no alternative methods allowing even partial recovery of the unlawful aid in question may that recovery be considered to be objectively and absolutely impossible to carry out.</prem>
 
 93
 
@@ -626,12 +626,12 @@ Findings of the Court
 95
 
 
-<prem ID="D27" T="F" S="Aut">As the Advocate General observes in points 116 and 117 of his Opinion, the circumstance that the information needed for recovery of the unlawful aid in question could not be obtained from the Italian land registry and tax databases must be regarded as caused by internal difficulties attributable to the national authorities’ own acts or omissions.</prem> <prem ID="D28" T="F" SUP="28">According to the settled case-law of the Court cited in paragraph 91 above, such internal difficulties do not suffice for it to be concluded that there is absolute impossibility of recovery.</prem>
+<prem ID="D27" T="F|L" S="Aut">As the Advocate General observes in points 116 and 117 of his Opinion, the circumstance that the information needed for recovery of the unlawful aid in question could not be obtained from the Italian land registry and tax databases must be regarded as caused by internal difficulties attributable to the national authorities’ own acts or omissions.</prem> <prem ID="D28" T="F" SUP="D27">According to the settled case-law of the Court cited in paragraph 91 above, such internal difficulties do not suffice for it to be concluded that there is absolute impossibility of recovery.</prem>
 
 96
 
 
-<prem ID="D29" T="L" S="Itpr|Class" SUP="D23" REPH="D24">As may be seen from paragraphs 90 to 92 above, recovery of unlawful aid may be considered to be objectively and absolutely impossible only if the Commission finds, following a detailed examination, that two cumulative conditions are satisfied, namely that the difficulties relied on by the Member State concerned are real and that there are no alternative methods of recovery.</prem> <prem ID="D30" T="F">As noted in paragraph 93 above, the General Court upheld the first part of the decision at issue despite the fact that the Commission had omitted to carry out, in that decision, a detailed examination of whether the second of those conditions was met.</prem>
+<prem ID="D29" T="L" S="Itpr|Class" REPH="D24" SUP="D23|D23bis">As may be seen from paragraphs 90 to 92 above, recovery of unlawful aid may be considered to be objectively and absolutely impossible only if the Commission finds, following a detailed examination, that two cumulative conditions are satisfied, namely that the difficulties relied on by the Member State concerned are real and that there are no alternative methods of recovery.</prem> <prem ID="D30" T="F">As noted in paragraph 93 above, the General Court upheld the first part of the decision at issue despite the fact that the Commission had omitted to carry out, in that decision, a detailed examination of whether the second of those conditions was met.</prem>
 
 97
 
@@ -685,7 +685,7 @@ Findings of the Court
 106
 
 
-<prem ID="E6" T="F" ATT="E7|E8">In the present case, the General Court found in paragraphs 136 and 140 of the judgment of 15 September 2016, Scuola Elementare Maria Montessori v Commission (T‑220/13, not published, EU:T:2016:484), that the exemption from IMU applied only to educational activities provided free of charge or against payment of a token amount covering only part of the actual cost of the service, with that part not being related to the cost.</prem>
+<prem ID="E6" T="F">In the present case, the General Court found in paragraphs 136 and 140 of the judgment of 15 September 2016, Scuola Elementare Maria Montessori v Commission (T‑220/13, not published, EU:T:2016:484), that the exemption from IMU applied only to educational activities provided free of charge or against payment of a token amount covering only part of the actual cost of the service, with that part not being related to the cost.</prem>
 
 107
 
@@ -695,7 +695,7 @@ Findings of the Court
 108
 
 
-<prem ID="E8" T="F" SUP="E4|E6">As Scuola Elementare Maria Montessori does not claim that there was distortion, its argument that the Italian legislation allows the exemption from IMU to be granted to educational activities that are financed primarily by pupils or their parents must be rejected at the outset as inadmissible.</prem>
+<prem ID="E8" T="F" SUP="E3|E4|E6|E7">As Scuola Elementare Maria Montessori does not claim that there was distortion, its argument that the Italian legislation allows the exemption from IMU to be granted to educational activities that are financed primarily by pupils or their parents must be rejected at the outset as inadmissible.</prem>
 
 109
 

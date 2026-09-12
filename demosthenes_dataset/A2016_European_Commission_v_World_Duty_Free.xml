@@ -401,7 +401,7 @@ Findings of the Court
 61
 
 
-<prem ID="A10" T="F">Those are the factors that must guide the Court’s examination of whether, in this case, the General Court misconstrued Article 107(1) TFEU, as interpreted by the Court, by holding that the Commission had not, in the contested decisions, demonstrated to the requisite legal standard that the measure at issue conferred a selective advantage on ‘certain undertakings or the production of certain goods’.</prem>
+<prem ID="A10" T="F" SUP="A9">Those are the factors that must guide the Court’s examination of whether, in this case, the General Court misconstrued Article 107(1) TFEU, as interpreted by the Court, by holding that the Commission had not, in the contested decisions, demonstrated to the requisite legal standard that the measure at issue conferred a selective advantage on ‘certain undertakings or the production of certain goods’.</prem>
 
 62
 
@@ -441,7 +441,7 @@ Findings of the Court
 69
 
 
-<prem ID="A21" T="F" SUP="A8|A11|A16|A23">However, the General Court considered that the measure at issue, on the grounds that it did not affect any particular category of undertakings or the production of any particular category of goods, that it was applicable regardless of the nature of an undertaking’s activity and that it was accessible, a priori or potentially, to all undertakings that wanted to acquire shareholdings of at least 5% in foreign companies and that held those shareholdings without interruption for at least one year, had to be regarded not as a selective measure but as a general measure within the meaning of the case-law cited in paragraph 56 of this judgment.</prem> <prem ID="A22" T="F" SUP="A36" REPH="A17">In so doing, the General Court erred in law.</prem>
+<prem ID="A21" T="F" SUP="A8|A11|A16|A23">However, the General Court considered that the measure at issue, on the grounds that it did not affect any particular category of undertakings or the production of any particular category of goods, that it was applicable regardless of the nature of an undertaking’s activity and that it was accessible, a priori or potentially, to all undertakings that wanted to acquire shareholdings of at least 5% in foreign companies and that held those shareholdings without interruption for at least one year, had to be regarded not as a selective measure but as a general measure within the meaning of the case-law cited in paragraph 56 of this judgment.</prem> <prem ID="A22" T="F" SUP="A22|A37|A42|A45" REPH="A17">In so doing, the General Court erred in law.</prem>
 
 70
 
@@ -451,7 +451,7 @@ Findings of the Court
 71
 
 
-<prem ID="A24" T="L" SUP="30" S="Prec|Itpr">However, the imposition of such a supplementary requirement to identify a particular category of undertakings, additional to the analytical method applicable to selectivity in tax matters that may be deduced from the Court’s settled case-law, which essentially involves ascertaining whether the exclusion of certain operators from the benefit of a tax advantage that arises from a measure derogating from an ordinary tax system constitutes discrimination with respect to those operators, cannot be inferred from the Court’s case-law and, in particular, from the judgment of 15 November 2011, Commission and Spain v Government of Gibraltar and United Kingdom (C‑106/09 P and C‑107/09 P, EU:C:2011:732).</prem>
+<prem ID="A24" T="L" SUP="A30" S="Prec|Itpr">However, the imposition of such a supplementary requirement to identify a particular category of undertakings, additional to the analytical method applicable to selectivity in tax matters that may be deduced from the Court’s settled case-law, which essentially involves ascertaining whether the exclusion of certain operators from the benefit of a tax advantage that arises from a measure derogating from an ordinary tax system constitutes discrimination with respect to those operators, cannot be inferred from the Court’s case-law and, in particular, from the judgment of 15 November 2011, Commission and Spain v Government of Gibraltar and United Kingdom (C‑106/09 P and C‑107/09 P, EU:C:2011:732).</prem>
 
 72
 
@@ -485,12 +485,12 @@ Findings of the Court
 78
 
 
-<prem ID="A33" T="L|F" S="Itpr">Contrary to what was held by the General Court in the judgments under appeal,  neither can it be required of the Commission, in order to establish the selectivity of such a measure, that it should identify certain specific features that are characteristic of and common to the undertakings that are the recipients of the tax advantage, by which they can be distinguished from those undertakings that are excluded from the advantage.</prem>
+<prem ID="A33" T="L|F" S="Itpr" SUP="A32">Contrary to what was held by the General Court in the judgments under appeal,  neither can it be required of the Commission, in order to establish the selectivity of such a measure, that it should identify certain specific features that are characteristic of and common to the undertakings that are the recipients of the tax advantage, by which they can be distinguished from those undertakings that are excluded from the advantage.</prem>
 
 79
 
 
-<prem ID="A34" T="L" S="Itpr">All that matters in that regard is the fact that the measure, irrespective of its form or the legislative means used, should have the effect of placing the recipient undertakings in a position that is more favourable than that of other undertakings, although all those undertakings are in a comparable factual and legal situation in the light of the objective pursued by the tax system concerned.</prem>
+<prem ID="A34" T="L" S="Itpr" SUP="A33">All that matters in that regard is the fact that the measure, irrespective of its form or the legislative means used, should have the effect of placing the recipient undertakings in a position that is more favourable than that of other undertakings, although all those undertakings are in a comparable factual and legal situation in the light of the objective pursued by the tax system concerned.</prem>
 80
 
 
@@ -499,7 +499,7 @@ Findings of the Court
 81
 
 
-<prem ID="A36" T="L|F" SUP="A38|A39|A39bis">Accordingly, contrary to what was held by the General Court in paragraphs 53 to 58 of the judgment under appeal Autogrill España v Commission and in paragraphs 57 to 62 of the judgment under appeal Banco Santander and Santusa v Commission, the potentially selective nature of the measure at issue is in no way called into question by the fact that the essential condition for obtaining the tax advantage conferred by that measure is that there should be an economic transaction, more particularly an ‘entirely financial’ transaction, for which no minimum investment is required and which is available regardless of the nature of the business of the recipient undertakings.</prem>
+<prem ID="A36" T="L|F" S="Itpr" SUP="A38|A39|A39bis|A35">Accordingly, contrary to what was held by the General Court in paragraphs 53 to 58 of the judgment under appeal Autogrill España v Commission and in paragraphs 57 to 62 of the judgment under appeal Banco Santander and Santusa v Commission, the potentially selective nature of the measure at issue is in no way called into question by the fact that the essential condition for obtaining the tax advantage conferred by that measure is that there should be an economic transaction, more particularly an ‘entirely financial’ transaction, for which no minimum investment is required and which is available regardless of the nature of the business of the recipient undertakings.</prem>
 
 82
 
@@ -529,7 +529,7 @@ Findings of the Court
 87
 
 
-<prem ID="A43" T="L|F">Further, while, as stated by the General Court in the judgments under appeal,  the tax advantage conferred by the measure at issue can be obtained without any minimum investment requirement and without, consequently, the benefit of that measure being reserved to undertakings having sufficient financial resources, those factors do not preclude the possibility of that measure being classified as selective for other reasons, such as the fact that resident undertakings making acquisitions of shareholdings in companies resident for tax purposes in Spain could not obtain that advantage.</prem>
+<prem ID="A43" T="L|F" S="Class|Itpr">Further, while, as stated by the General Court in the judgments under appeal,  the tax advantage conferred by the measure at issue can be obtained without any minimum investment requirement and without, consequently, the benefit of that measure being reserved to undertakings having sufficient financial resources, those factors do not preclude the possibility of that measure being classified as selective for other reasons, such as the fact that resident undertakings making acquisitions of shareholdings in companies resident for tax purposes in Spain could not obtain that advantage.</prem>
 
 88
 
@@ -558,12 +558,12 @@ Findings of the Court
 93
 
 
-<prem ID="A50" T="F" SUP="17|A22|A42|A45">It follows from all the foregoing that the General Court erred in law, in annulling the contested decisions, in part, on the ground that the Commission had failed to define a particular category of undertakings favoured by the tax measure at issue, while omitting to determine whether the Commission, in applying the method of examination, described in paragraphs 29 to 33 of the judgment under appeal Autogrill España v Commission and in paragraphs 33 to 37 of the judgment under appeal Banco Santander and Santusa v Commission, which must be used in order to examine the condition relating to the selectivity of the measure at issue, had in fact analysed the question and had established that that measure was discriminatory.</prem>
+<prem ID="A50" T="F" SUP="A17|A22|A42|A45">It follows from all the foregoing that the General Court erred in law, in annulling the contested decisions, in part, on the ground that the Commission had failed to define a particular category of undertakings favoured by the tax measure at issue, while omitting to determine whether the Commission, in applying the method of examination, described in paragraphs 29 to 33 of the judgment under appeal Autogrill España v Commission and in paragraphs 33 to 37 of the judgment under appeal Banco Santander and Santusa v Commission, which must be used in order to examine the condition relating to the selectivity of the measure at issue, had in fact analysed the question and had established that that measure was discriminatory.</prem>
 
 94
 
 
-<prem ID="A51" T="F" SUP="17|A22|A42|A45">While, indeed, that examination must be carried out rigorously and while sufficient reasons must be stated to permit full judicial review, in particular of the question whether the situation of operators benefiting from the measure is comparable with that of operators excluded from it and, where appropriate, of the justification for discrimination relied on by the Member State concerned, the fact remains that the General Court erred in law by not undertaking such a review, and by ruling, in the judgments under appeal, that the examination method applied by the Commission in the contested decisions, in failing to define a particular category of undertakings which were exclusively favoured by the tax measure at issue, was based on a misinterpretation of the condition relating to selectivity as laid down by Article 107(1) TFEU.</prem>
+<prem ID="A51" T="F" SUP="A17|A22|A42|A45">While, indeed, that examination must be carried out rigorously and while sufficient reasons must be stated to permit full judicial review, in particular of the question whether the situation of operators benefiting from the measure is comparable with that of operators excluded from it and, where appropriate, of the justification for discrimination relied on by the Member State concerned, the fact remains that the General Court erred in law by not undertaking such a review, and by ruling, in the judgments under appeal, that the examination method applied by the Commission in the contested decisions, in failing to define a particular category of undertakings which were exclusively favoured by the tax measure at issue, was based on a misinterpretation of the condition relating to selectivity as laid down by Article 107(1) TFEU.</prem>
 
 95
 

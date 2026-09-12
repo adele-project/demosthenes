@@ -232,17 +232,17 @@ The request to reopen the oral procedure
 12
 
 
-<prem ID="A2" T="L">It should be borne in mind that, according to Article 83 of the Rules of Procedure of the Court of Justice, that court may, at any time, after hearing the Advocate General, order the reopening of the oral part of the procedure, in particular if it considers that it lacks sufficient information or where a party has, after the close of that part of the procedure, submitted a new fact which is of such a nature as to be a decisive factor for the decision of the Court, or where the case must be decided on the basis of an argument which has not been debated between the parties or the interested persons referred to in Article 23 of the Statute of the Court of Justice of the European Union.</prem>
+<prem ID="A2" T="L" S="Rule">It should be borne in mind that, according to Article 83 of the Rules of Procedure of the Court of Justice, that court may, at any time, after hearing the Advocate General, order the reopening of the oral part of the procedure, in particular if it considers that it lacks sufficient information or where a party has, after the close of that part of the procedure, submitted a new fact which is of such a nature as to be a decisive factor for the decision of the Court, or where the case must be decided on the basis of an argument which has not been debated between the parties or the interested persons referred to in Article 23 of the Statute of the Court of Justice of the European Union.</prem>
 
 13
 
 
-<prem ID="A3" T="L">However, the Statute and those Rules make no provision for interested parties to submit observations in response to the Advocate General’s Opinion (judgment of 4 September 2014, Vnuk, C‑162/13, EU:C:2014:2146, paragraph 30 and the case-law cited).</prem>
+<prem ID="A3" T="L" S="Prec">However, the Statute and those Rules make no provision for interested parties to submit observations in response to the Advocate General’s Opinion (judgment of 4 September 2014, Vnuk, C‑162/13, EU:C:2014:2146, paragraph 30 and the case-law cited).</prem>
 
 14
 
 
-<prem ID="A4" T="L">In that regard, it follows from the second paragraph of Article 252 TFEU that it is the duty of the Advocate General, acting with complete impartiality and independence, to make, in open court, reasoned submissions on cases which require his involvement.</prem> <prem ID="A5" T="L">The Court is not bound either by the Advocate General’s Opinion or by the reasoning on which it is based.</prem> <prem ID="A6" T="L" SUP="A2|A3|A4|A5">Consequently, a party’s disagreement with the Opinion of the Advocate General, irrespective of the questions examined in that Opinion, cannot in itself constitute grounds justifying the reopening of the oral procedure (see judgment of 21 December 2016, Council v Front Polisario, C‑104/16 P, EU:C:2016:973, paragraphs 60 and 61 and the case-law cited).</prem>
+<prem ID="A4" T="L" S="Rule">In that regard, it follows from the second paragraph of Article 252 TFEU that it is the duty of the Advocate General, acting with complete impartiality and independence, to make, in open court, reasoned submissions on cases which require his involvement.</prem> <prem ID="A5" T="L" S="Itpr">The Court is not bound either by the Advocate General’s Opinion or by the reasoning on which it is based.</prem> <prem ID="A6" T="L" SUP="A2|A3|A4|A5" S="Prec">Consequently, a party’s disagreement with the Opinion of the Advocate General, irrespective of the questions examined in that Opinion, cannot in itself constitute grounds justifying the reopening of the oral procedure (see judgment of 21 December 2016, Council v Front Polisario, C‑104/16 P, EU:C:2016:973, paragraphs 60 and 61 and the case-law cited).</prem>
 
 15
 
@@ -285,7 +285,7 @@ Findings of the Court
 21
 
 
-<prem ID="B1" T="F" SUP="B12" ATT="B18"> By its first ground of appeal, Viasat claims that the General Court erred in law in finding that the Commission was not required, in its assessment under Article 106(2) TFEU, to take the second and fourth Altmark conditions into consideration in order to ascertain whether compliance with those conditions would have obstructed the performance by TV2 of the tasks assigned to it.</prem>
+<prem ID="B1" T="F" ATT="B18"> By its first ground of appeal, Viasat claims that the General Court erred in law in finding that the Commission was not required, in its assessment under Article 106(2) TFEU, to take the second and fourth Altmark conditions into consideration in order to ascertain whether compliance with those conditions would have obstructed the performance by TV2 of the tasks assigned to it.</prem>
 
 22
 
@@ -418,7 +418,7 @@ Findings of the Court
 47
 
 
-<prem ID="C8" T="F" S="Aut">Moreover, as the Advocate General observed in point 58 of his Opinion, the complaint alleging a failure to respond to the pleas raised in the application at first instance is insufficiently developed for the other parties to the appeal to respond to or for the Court to rule on.</prem> <prem ID="C9" T="F" SUP="C8">Consequently, it is inadmissible.</prem>
+<prem ID="C8" T="F|L" S="Aut">Moreover, as the Advocate General observed in point 58 of his Opinion, the complaint alleging a failure to respond to the pleas raised in the application at first instance is insufficiently developed for the other parties to the appeal to respond to or for the Court to rule on.</prem> <prem ID="C9" T="F" SUP="C8">Consequently, it is inadmissible.</prem>
 
 48
 

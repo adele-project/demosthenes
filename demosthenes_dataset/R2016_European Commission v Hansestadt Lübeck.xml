@@ -326,7 +326,7 @@ Findings of the Court
 46
 
 
-<prem ID="C8" T="F" SUP="C1||C1bis|C1ter|C1quater|C1quinquies|C2|C3|C4|C5|C6|C7|C9">In the light of those considerations, the General Court held, in paragraphs 54 and 55 of the judgment under appeal, that the mere fact that the 2006 schedule applied only to airlines using Lübeck Airport was not relevant for the purpose of finding that that schedule was selective and that, since it was not disputed that all the airlines could benefit from the pricing provisions of that schedule, ‘the Commission was wrong, in the light of the statement of reasons contained in the [decision at issue], to have found that the 2006 schedule was selective’.</prem>
+<prem ID="C8" T="F" SUP="C1|C1bis|C1ter|C1quater|C1quinquies|C2|C3|C4|C5|C6|C7|C9">In the light of those considerations, the General Court held, in paragraphs 54 and 55 of the judgment under appeal, that the mere fact that the 2006 schedule applied only to airlines using Lübeck Airport was not relevant for the purpose of finding that that schedule was selective and that, since it was not disputed that all the airlines could benefit from the pricing provisions of that schedule, ‘the Commission was wrong, in the light of the statement of reasons contained in the [decision at issue], to have found that the 2006 schedule was selective’.</prem>
 
 47
 
@@ -406,7 +406,7 @@ Findings of the Court
 62
 
 
-<prem ID="C29" T="F" SUP="C28">It is clear from that finding that, in the present instance, it is not Paragraph 43a(1) of the LuftVZO or other legislation applicable to all airports — from which the 2006 schedule might have derogated in favour of airlines using Lübeck Airport — that lays down the airport charges applicable to an airport, but the schedule adopted for this purpose by the airport operator itself in the exercise of a power limited to that airport.</prem> <prem ID="C30" T="F" SUP="C29" S="Aut">Accordingly, it is apparent that, as the Advocate General states in point 112 of his Opinion, the relevant reference framework for examining whether the 2006 schedule had the effect of favouring certain airlines over others which were in a comparable factual and legal situation was that of the regime applicable to Lübeck Airport alone.</prem>
+<prem ID="C29" T="F" SUP="C28">It is clear from that finding that, in the present instance, it is not Paragraph 43a(1) of the LuftVZO or other legislation applicable to all airports — from which the 2006 schedule might have derogated in favour of airlines using Lübeck Airport — that lays down the airport charges applicable to an airport, but the schedule adopted for this purpose by the airport operator itself in the exercise of a power limited to that airport.</prem> <prem ID="C30" T="F|L" SUP="C29" S="Aut">Accordingly, it is apparent that, as the Advocate General states in point 112 of his Opinion, the relevant reference framework for examining whether the 2006 schedule had the effect of favouring certain airlines over others which were in a comparable factual and legal situation was that of the regime applicable to Lübeck Airport alone.</prem>
 
 63
 
@@ -427,7 +427,7 @@ Findings of the Court
 66
 
 
- <conc ID="C36" SUP="C12|C25|C32|C35" SFF="C13">It follows that the arguments advanced by the Commission in the alternative are unfounded.</conc>
+ <conc ID="C36" SUP="C12|C25|C32|C35|C21|C22" SFF="C13">It follows that the arguments advanced by the Commission in the alternative are unfounded.</conc>
 
 67
 

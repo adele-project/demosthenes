@@ -118,7 +118,7 @@ Admissibility
 
 29. <prem ID="A3" T="L" S="Rule">In that respect, it should be borne in mind that, pursuant to Article 58 of the Statute of the Court of Justice, an appeal to the Court of Justice is to be limited to points of law and is to lie on grounds, in particular, of infringement of Community law by the Court of First Instance.</prem>
 
-30. <prem ID="A4" T="F" S="Aut">As the Advocate General states in point 20 of her Opinion, the Commission’s appeal is based, precisely, upon the allegation that the Court of First Instance has infringed Community law by failing to follow and apply the interpretation of Articles 87 EC and 253 EC laid down in the case-law of the Court of Justice.</prem>
+30. <prem ID="A4" T="F|L" S="Aut">As the Advocate General states in point 20 of her Opinion, the Commission’s appeal is based, precisely, upon the allegation that the Court of First Instance has infringed Community law by failing to follow and apply the interpretation of Articles 87 EC and 253 EC laid down in the case-law of the Court of Justice.</prem>
 
 31. <prem ID="A5" T="F" SUP="A3|A4">It follows that the Italian Republic’s argument that the appeal is not based on a point of law must be rejected.</prem>
 
@@ -126,7 +126,7 @@ Admissibility
 
 33. <prem ID="A8" T="L" S="Prec">Next, it must be noted that the obligation to provide a statement of reasons is an essential procedural requirement which must be distinguished from the question whether the reasoning is well founded, the latter being concerned with the substantive legality of the measure at issue (see to that effect, Case C‑310/99 Italy v Commission [2002] ECR I‑2289, paragraph 48).</prem> <prem ID="A9" T="F" SUP="A6|A7|A8">Since the objective of the Commission’s single ground of appeal is precisely to contest the legal analysis of the obligation of the Court of First Instance to provide a statement of reasons, the Commission cannot be criticised for inviting the Court of Justice to re-examine the substance of the contested decision.</prem>
 
-34. <prem ID="A10" T="L" SUP="A9">It follows that Wam’s argument concerning the admissibility of the Commission’s single ground of appeal must be dismissed.</prem>
+34. <prem ID="A10" T="L" S="Itpr" SUP="A9">It follows that Wam’s argument concerning the admissibility of the Commission’s single ground of appeal must be dismissed.</prem>
 
 35. <conc ID="A11" SUP="A1|A5|A10">Accordingly, the appeal must be held admissible.</conc>
 

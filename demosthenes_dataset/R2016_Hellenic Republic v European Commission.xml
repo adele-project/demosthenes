@@ -446,7 +446,7 @@ Findings of the Court
 
 57
 
-<prem ID="B8" T="L" S="Itpr"> As stated in paragraph 38 of this judgment, the duty incumbent upon the General Court to state reasons for its judgments does not require the General Court to provide an account that follows exhaustively and one by one all the arguments articulated by the parties to the case.</prem> <prem ID="B9" T="F" S="Prec"> The reasoning may therefore be implicit, on condition that it enables the persons concerned to understand the grounds of the General Court’s judgment and provides the Court of Justice with sufficient information to exercise its powers of review on appeal (judgment in Isdin v Bial-Portela, C‑597/12 P, EU:C:2013:672, paragraph 21).</prem>
+<prem ID="B8" T="L" S="Itpr"> As stated in paragraph 38 of this judgment, the duty incumbent upon the General Court to state reasons for its judgments does not require the General Court to provide an account that follows exhaustively and one by one all the arguments articulated by the parties to the case.</prem> <prem ID="B9" T="L" S="Prec"> The reasoning may therefore be implicit, on condition that it enables the persons concerned to understand the grounds of the General Court’s judgment and provides the Court of Justice with sufficient information to exercise its powers of review on appeal (judgment in Isdin v Bial-Portela, C‑597/12 P, EU:C:2013:672, paragraph 21).</prem>
 
 58
 
@@ -489,7 +489,7 @@ The Commission contends that the Hellenic Republic has put forward out of time t
 
 65
 
-<prem ID="C2" T="F" S="Aut" SUP="C1"> Consequently, as the Advocate General observed in points 32 and 34 of her Opinion, even if it is apparent from paragraphs 185 to 188 of the judgment under appeal that, in its response to the fourth plea in law in the action for annulment, the General Court did not rule on the existence in 2009 of a very serious disturbance in the Greek economy, the Hellenic Republic is entitled to claim before the Court that the General Court erred in law in rejecting its argument that such a disturbance justified the application of Article 107(3)(b) TFEU to the facts of the present case.</prem>
+<prem ID="C2" T="F|L" S="Aut" SUP="C1"> Consequently, as the Advocate General observed in points 32 and 34 of her Opinion, even if it is apparent from paragraphs 185 to 188 of the judgment under appeal that, in its response to the fourth plea in law in the action for annulment, the General Court did not rule on the existence in 2009 of a very serious disturbance in the Greek economy, the Hellenic Republic is entitled to claim before the Court that the General Court erred in law in rejecting its argument that such a disturbance justified the application of Article 107(3)(b) TFEU to the facts of the present case.</prem>
 
 66
 
@@ -529,7 +529,7 @@ The Commission contends that the Hellenic Republic has put forward out of time t
 
 71
 
-<prem ID="C12" T="L" S="Rule|Itpr" SUP="C8|C9|C10|C11"> Consequently, first, the Commission may not fail to have regard to Article 107(3) TFEU by adopting guidelines vitiated by an error of law or a manifest error of assessment, nor may it waive, by the adoption of guidelines, the exercise of the discretion that that provision confers on it.</prem> <prem ID="C13" T="L" SUP="C8|C9|C10|C11">Further, when, in the exercise of that discretion, it adopts guidelines of that nature, these must be kept under continuous review for the purposes of anticipating any major developments not covered by those measures.</prem>
+<prem ID="C12" T="L" S="Rule|Itpr" SUP="C8|C9|C10|C11"> Consequently, first, the Commission may not fail to have regard to Article 107(3) TFEU by adopting guidelines vitiated by an error of law or a manifest error of assessment, nor may it waive, by the adoption of guidelines, the exercise of the discretion that that provision confers on it.</prem> <prem ID="C13" T="L" S="Tele|Itpr" SUP="C8|C9|C10|C11">Further, when, in the exercise of that discretion, it adopts guidelines of that nature, these must be kept under continuous review for the purposes of anticipating any major developments not covered by those measures.</prem>
 
 72
 
@@ -541,7 +541,7 @@ The Commission contends that the Hellenic Republic has put forward out of time t
 
 74
 
-<prem ID="C16" T="F"> However, the fact remains that although the Hellenic Republic claimed before the General Court that Article 107(3)(b) TFEU ought to be applied directly to the facts of the case, notwithstanding the existence of the rules of conduct set out in the TCF and the amended TCF, it did not argue, in support of that claim, that there were, in the present case, specific exceptional circumstances in the primary agricultural sector concerned, such as those referred to in paragraphs 70 and 72 of this judgment.</prem>
+<prem ID="C16" T="F" SUP="C15"> However, the fact remains that although the Hellenic Republic claimed before the General Court that Article 107(3)(b) TFEU ought to be applied directly to the facts of the case, notwithstanding the existence of the rules of conduct set out in the TCF and the amended TCF, it did not argue, in support of that claim, that there were, in the present case, specific exceptional circumstances in the primary agricultural sector concerned, such as those referred to in paragraphs 70 and 72 of this judgment.</prem>
 
 75
 
@@ -549,7 +549,7 @@ The Commission contends that the Hellenic Republic has put forward out of time t
 
 76
 
-<conc ID="C18" SUP="C2|C3|C4|C7|C12|C13|C14|C15" SFF="C16|C17"> Consequently, the first part of the third ground of appeal must be rejected as unfounded.</conc> 
+<conc ID="C18" SUP="C2|C3|C4|C7|C12|C13|C16|C17"> Consequently, the first part of the third ground of appeal must be rejected as unfounded.</conc> 
 
 
 The second part of the third ground of appeal, relating to the obligation to state reasons

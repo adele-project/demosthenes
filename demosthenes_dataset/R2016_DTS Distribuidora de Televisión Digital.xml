@@ -417,7 +417,7 @@ RTVE, the Kingdom of Spain and the Commission submit that the second part of the
 65
 
 
-<prem ID="D1" T="L" SUP="D5" REPH="D29" S="Prec|Itpr|Rule"> It is settled case-law of the Court that taxes do not fall within the scope of the provisions of the Treaty relating to State aid unless they constitute the method of financing an aid measure, so that they form an integral part of that measure (judgments of 13 January 2005, Streekgewest, C‑174/02, EU:C:2005:10, paragraph 25; of 13 January 2005 in Pape, C‑175/02, EU:C:2005:11, paragraph 14; and of 27 October 2005, Distribution Casino France and Others, C‑266/04 to C‑270/04, C‑276/04 and C‑321/04 to C‑325/04, EU:C:2005:657, paragraph 34).</prem>
+<prem ID="D1" T="L" SUP="D5" S="Prec|Itpr|Rule"> It is settled case-law of the Court that taxes do not fall within the scope of the provisions of the Treaty relating to State aid unless they constitute the method of financing an aid measure, so that they form an integral part of that measure (judgments of 13 January 2005, Streekgewest, C‑174/02, EU:C:2005:10, paragraph 25; of 13 January 2005 in Pape, C‑175/02, EU:C:2005:11, paragraph 14; and of 27 October 2005, Distribution Casino France and Others, C‑266/04 to C‑270/04, C‑276/04 and C‑321/04 to C‑325/04, EU:C:2005:657, paragraph 34).</prem>
 
 66
 
@@ -482,7 +482,7 @@ RTVE, the Kingdom of Spain and the Commission submit that the second part of the
 78
 
 
-<prem ID="D20" T="F" INH="D7|D21">In addition, and as also correctly noted by the General Court in paragraph 102 of the judgment under appeal, in the case giving rise to the Laboratoires Boiron judgment, the amount of the aid was determined only by the amount of the tax, since the benefit which the beneficiaries derived from the liability of their competitors to that tax necessarily depended on the amount of that tax.</prem> <prem ID="D21" T="F" REPH="D7">However, in the present case, the amount of the aid is determined, as is apparent from paragraphs 69 to 71 of the present judgment, by the net costs of fulfilling the public service mandate.</prem>
+<prem ID="D20" T="F" INH="D7|D21">In addition, and as also correctly noted by the General Court in paragraph 102 of the judgment under appeal, in the case giving rise to the Laboratoires Boiron judgment, the amount of the aid was determined only by the amount of the tax, since the benefit which the beneficiaries derived from the liability of their competitors to that tax necessarily depended on the amount of that tax.</prem> <prem ID="D21" T="F" REPH="D7" SUP="D8|D9">However, in the present case, the amount of the aid is determined, as is apparent from paragraphs 69 to 71 of the present judgment, by the net costs of fulfilling the public service mandate.</prem>
 
 79
 
@@ -507,7 +507,7 @@ RTVE, the Kingdom of Spain and the Commission submit that the second part of the
 83
 
 
-<prem ID="D29" T="L" REPH="D1" S="Itpr">On the other hand, as has already been stated in paragraph 65 of the present judgment, taxes are not, in principle, subject to the rules on State aid.</prem> <prem ID="D30" T="L" SUP="D29" S="Itpr|Aut|Rule"> As noted by the Advocate General in point 96 of his Opinion, DTS’s argument, if followed, would lead to the conclusion that any tax levied at sectoral level and imposed on undertakings in competition with the beneficiary of the aid financed by the tax must be examined under Articles 107 and 108 TFEU.</prem>
+<prem ID="D29" T="L" SUP="D1" S="Itpr">On the other hand, as has already been stated in paragraph 65 of the present judgment, taxes are not, in principle, subject to the rules on State aid.</prem> <prem ID="D30" T="L" SUP="D29" S="Itpr|Aut|Rule"> As noted by the Advocate General in point 96 of his Opinion, DTS’s argument, if followed, would lead to the conclusion that any tax levied at sectoral level and imposed on undertakings in competition with the beneficiary of the aid financed by the tax must be examined under Articles 107 and 108 TFEU.</prem>
 
 84
 
@@ -698,7 +698,7 @@ Substance
 118
 
 
-<prem ID="H5" T="L" SUP="H6|H7|H8|H9|H10">In that regard, the General Court correctly held, in paragraph 217 of the judgment under appeal, that the solution adopted in the judgment of 8 July 2010, Commission v Italy (C‑334/08, EU:C:2010:414), in the context of infringement proceedings under Article 260 TFEU, could not be transposed to an action for annulment under Article 263 TFEU.</prem>
+<prem ID="H5" T="L" S="Rule|Itpr" SUP="H6|H7|H8|H9|H10">In that regard, the General Court correctly held, in paragraph 217 of the judgment under appeal, that the solution adopted in the judgment of 8 July 2010, Commission v Italy (C‑334/08, EU:C:2010:414), in the context of infringement proceedings under Article 260 TFEU, could not be transposed to an action for annulment under Article 263 TFEU.</prem>
 
 119
 

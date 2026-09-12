@@ -403,12 +403,12 @@ Findings of the Court
 
 
 
-<prem ID="A5bis" T="L" S="Prec">‘The Court of Justice has stated that the determination of the reference framework for the purpose of determining whether a measure is selective has a particular importance in the case of tax measures, since the very existence of an advantage may be established only when compared with “normal” taxation ([Case C-88/03] Portugal v Commission [[2006] ECR I-7115], paragraph 56), that is to say, the taxation normally applicable to undertakings which are, in the light of the objective pursued by the scheme in question, in a factual and legal situation that is comparable to that of the undertakings benefiting from the scheme ([Case C-143/99] Adria-Wien Pipeline and Wietersdorfer Peggauer Zementwerke [[2001] ECR I-8365], paragraph 41).’</prem>
+<prem ID="A5bis" T="L" S="Prec" SUP="A5">‘The Court of Justice has stated that the determination of the reference framework for the purpose of determining whether a measure is selective has a particular importance in the case of tax measures, since the very existence of an advantage may be established only when compared with “normal” taxation ([Case C-88/03] Portugal v Commission [[2006] ECR I-7115], paragraph 56), that is to say, the taxation normally applicable to undertakings which are, in the light of the objective pursued by the scheme in question, in a factual and legal situation that is comparable to that of the undertakings benefiting from the scheme ([Case C-143/99] Adria-Wien Pipeline and Wietersdorfer Peggauer Zementwerke [[2001] ECR I-8365], paragraph 41).’</prem>
 
 62
 
 
-<prem ID="A6" T="F">The General Court then, in paragraphs 165 to 167 of the judgment under appeal, made the following observations:
+<prem ID="A6" T="F" SUP="A5">The General Court then, in paragraphs 165 to 167 of the judgment under appeal, made the following observations:
 
 ‘165
 
@@ -423,7 +423,7 @@ In the present case, the Commission found that, although the system of fiscal ne
 167
 
 
-<prem ID="A8" T="F" SUP="A6|A7">On the basis of those considerations, the Commission concluded that the Italian Republic had conferred a selective advantage on those undertakings, corresponding to the difference between the tax actually paid pursuant to Article 2(26) of Law … 350/2003 and the normal tax that would have been paid if the realignment had taken place in the absence of the preferential scheme [point 91 of the grounds of the contested decision].’</prem>
+<prem ID="A8" T="F" SUP="A5bis|A6|A7">On the basis of those considerations, the Commission concluded that the Italian Republic had conferred a selective advantage on those undertakings, corresponding to the difference between the tax actually paid pursuant to Article 2(26) of Law … 350/2003 and the normal tax that would have been paid if the realignment had taken place in the absence of the preferential scheme [point 91 of the grounds of the contested decision].’</prem>
 
 63
 
@@ -495,12 +495,12 @@ The only measure with which realignment under Article 2(26) of Law … 350/2003 
 68
 
 
-Concerning the complaints that the General Court distorted the facts regarding a circular from the Italian Ministry of Finance and that it incorrectly declared inadmissible an item of evidence which the appellants produced at the stage of the reply, it must be observed that the reasoning at issue was expounded by the General Court in response to the appellants’ arguments that the tax scheme at issue had not conferred any economic advantage on them in the light of the general realignment scheme. However, it is apparent from point 101 of the application submitted to the General Court that those arguments were made solely in the alternative, in the event that the General Court were to hold that the tax scheme at issue was comparable to the general realignment scheme. That was not the case, as stated in paragraph 66 of this judgment.
+<prem ID="A22" T="F" INH="A23">Concerning the complaints that the General Court distorted the facts regarding a circular from the Italian Ministry of Finance and that it incorrectly declared inadmissible an item of evidence which the appellants produced at the stage of the reply, it must be observed that the reasoning at issue was expounded by the General Court in response to the appellants’ arguments that the tax scheme at issue had not conferred any economic advantage on them in the light of the general realignment scheme.</prem><prem ID="A23" T="F">However, it is apparent from point 101 of the application submitted to the General Court that those arguments were made solely in the alternative, in the event that the General Court were to hold that the tax scheme at issue was comparable to the general realignment scheme.</prem><prem ID="A24" T="F" SUP="A23|A17">That was not the case, as stated in paragraph 66 of this judgment.</prem>
 
 69
 
 
- It follows from all those considerations that the third ground of appeal must be declared in part inadmissible and in part unfounded. 
+<conc ID="A25" SUP="A4|A8|A13|A17|A19|A21|A24">It follows from all those considerations that the third ground of appeal must be declared in part inadmissible and in part unfounded.</conc>
 
 The fourth ground of appeal
 
@@ -582,7 +582,7 @@ Findings of the Court
 82
 
 
- <conc ID="B4" SUP="B1|B2">It follows that the fifth ground of appeal is unfounded.</conc>
+ <conc ID="B4" SUP="B2|B3">It follows that the fifth ground of appeal is unfounded.</conc>
 
  The first two grounds of appeal
 
@@ -663,7 +663,7 @@ Findings of the Court
 97
 
 
-<prem ID="C2" T="F" REPH="C7">It is apparent from paragraphs 124 to 130 and from paragraph 200 of the judgment under appeal that the appellants submitted that the tax scheme established in Articles 17 and 18 of Law 342/2000 was extended only in respect of companies and entities which took part in transfers of assets in exchange for shares under the system of fiscal neutrality provided for in Article 7(2) of Law 218/1990.</prem> <prem ID="C3" T="F" REPH="C6">They argued that, following the entry into force of Legislative Decree 344/2003 and the establishment of the special exemption regime known as ‘shareholding exemption’, the risk of double taxation disappeared for the companies and entities which carried out such transactions under the system of fiscal neutrality provided for in Article 4 of Legislative Decree 358/1997.</prem>
+<prem ID="C2" T="F" ATT="C4">It is apparent from paragraphs 124 to 130 and from paragraph 200 of the judgment under appeal that the appellants submitted that the tax scheme established in Articles 17 and 18 of Law 342/2000 was extended only in respect of companies and entities which took part in transfers of assets in exchange for shares under the system of fiscal neutrality provided for in Article 7(2) of Law 218/1990.</prem> <prem ID="C3" T="F" REPH="C6" ATT="C5">They argued that, following the entry into force of Legislative Decree 344/2003 and the establishment of the special exemption regime known as ‘shareholding exemption’, the risk of double taxation disappeared for the companies and entities which carried out such transactions under the system of fiscal neutrality provided for in Article 4 of Legislative Decree 358/1997.</prem>
 
 98
 
@@ -680,15 +680,15 @@ Findings of the Court
 
 Next, it is necessary to consider the [appellants’] complaint … alleging that the Commission was wrong to consider that the selective nature of the scheme established by Article 2(26) of Law … 350/2003 could not be justified by the inherent logic of the system.</prem>
 
-<prem ID="C6" T="F" REPH="C3">200
+200
 
 
-In that context, the applicants submit essentially … that the 2003 tax reform eliminated any risk of the double taxation of the gains arising on the transfer of assets under the system of fiscal neutrality established by Article 4 of Legislative Decree … 358/1997, namely the taxation of both the companies transferring and the companies in receipt of assets.</prem> <prem ID="C7" T="F" REPH="C2">On the other hand, that reform did not remove the risk of the double taxation of the gains arising in connection with the transfer of assets under the system of fiscal neutrality introduced by Law … 218/1990. The [appellants] maintain that that explains the decision of the Italian legislature to extend the realignment scheme under Articles 17 and 18 of Law … 342/2000 only to assets transferred in the context of Law … 218/1990.</prem>
+<prem ID="C6" T="F" REPH="C3" ATT="C5">In that context, the applicants submit essentially … that the 2003 tax reform eliminated any risk of the double taxation of the gains arising on the transfer of assets under the system of fiscal neutrality established by Article 4 of Legislative Decree … 358/1997, namely the taxation of both the companies transferring and the companies in receipt of assets.</prem> <prem ID="C7" T="F">On the other hand, that reform did not remove the risk of the double taxation of the gains arising in connection with the transfer of assets under the system of fiscal neutrality introduced by Law … 218/1990.</prem><prem ID="C8" T="F" SUP="C6|C7">The [appellants] maintain that that explains the decision of the Italian legislature to extend the realignment scheme under Articles 17 and 18 of Law … 342/2000 only to assets transferred in the context of Law … 218/1990.</prem>
 
-<prem ID="C8" T="F">201
+<prem ID="C8bis" T="F" SUP="C5bis">201
 
 
-However, it should be recalled that the contested decision does not concern transferring entities but only banking establishments to which assets were transferred under Law … 218/1990 and the economic advantage reserved to those establishments by the scheme at issue.</prem> <prem ID="C9" T="F" SUP="C8">Consequently, the fact that the transferring entities under Law … 218/1990 might have been taxed because there was a possibility of double taxation cannot be a factor that justifies a selective advantage being conferred on recipient banks by means of Article 2(26) of Law … 350/2003.</prem>
+However, it should be recalled that the contested decision does not concern transferring entities but only banking establishments to which assets were transferred under Law … 218/1990 and the economic advantage reserved to those establishments by the scheme at issue.</prem> <prem ID="C9" T="F" SUP="C8bis">Consequently, the fact that the transferring entities under Law … 218/1990 might have been taxed because there was a possibility of double taxation cannot be a factor that justifies a selective advantage being conferred on recipient banks by means of Article 2(26) of Law … 350/2003.</prem>
 
 <prem ID="C10" T="F" SUP="C9">202
 
@@ -717,12 +717,12 @@ The Commission was therefore correct to consider, at recital 105 in the preamble
 104
 
 
- <prem ID="C17" T="F" SUP="C14|C16">Thus, by merely observing that the contested decision did not concern the transferring entities without considering the tax realignment scheme in its entirety, and without having assessed the appellants’ and the Commission’s arguments, the General Court erred in law by failing to carry out a comprehensive review as to whether the tax scheme at issue came within the scope of Article 107(1) TFEU (see, to that effect, British Aggregates v Commission, paragraph 115).</prem> 
+ <prem ID="C17" T="F" SUP="C16">Thus, by merely observing that the contested decision did not concern the transferring entities without considering the tax realignment scheme in its entirety, and without having assessed the appellants’ and the Commission’s arguments, the General Court erred in law by failing to carry out a comprehensive review as to whether the tax scheme at issue came within the scope of Article 107(1) TFEU (see, to that effect, British Aggregates v Commission, paragraph 115).</prem> 
 
 105
 
 
- <conc ID="C18" SFF="C17">The judgment under appeal must therefore be set aside to the extent that it infringed Article 107(1) TFEU.</conc>
+ <conc ID="C18" SUP="C1|C17">The judgment under appeal must therefore be set aside to the extent that it infringed Article 107(1) TFEU.</conc>
 
 The action before the General Court
 

@@ -350,7 +350,7 @@ Findings of the Court
 19
 
 
-<prem ID="A1" T="L" S="Prec|Rule|Class"> According to the settled case-law of the Court, classification as ‘State aid’ within the meaning of Article 107(1) TFEU requires that all the conditions set out in that provision are fulilled.</prem> <prem ID="A2" T="L" S="Class" SUP="A1"> Thus, first, there must be intervention by the State or through State resources;</prem> <prem ID="A2bis" T="L" S="Class">second, the intervention must be liable to affect trade between Member States;</prem> <prem ID="A2ter" T="L" S="Class">third, it must confer a selective advantage on the recipient;</prem> <prem ID="A2quater" T="L" S="Prec|Class">fourth, it must distort or threaten to distort competition (judgments of 21 December 2016, Commission v Hansestadt Lübeck, C‑524/14 P, EU:C:2016:971, paragraph 40, and of 21 December 2016, Commission v World Duty Free Group and Others, C‑20/15 P and C‑21/15 P, EU:C:2016:981, paragraph 53).</prem>
+<prem ID="A1" T="L" S="Prec|Rule|Class"> According to the settled case-law of the Court, classification as ‘State aid’ within the meaning of Article 107(1) TFEU requires that all the conditions set out in that provision are fulilled.</prem> <prem ID="A2" T="L" S="Class" SUP="A1"> Thus, first, there must be intervention by the State or through State resources;</prem> <prem ID="A2bis" T="L" S="Class" SUP="A1">second, the intervention must be liable to affect trade between Member States;</prem> <prem ID="A2ter" T="L" S="Class" SUP="A1">third, it must confer a selective advantage on the recipient;</prem> <prem ID="A2quater" T="L" S="Prec|Class" SUP="A1">fourth, it must distort or threaten to distort competition (judgments of 21 December 2016, Commission v Hansestadt Lübeck, C‑524/14 P, EU:C:2016:971, paragraph 40, and of 21 December 2016, Commission v World Duty Free Group and Others, C‑20/15 P and C‑21/15 P, EU:C:2016:981, paragraph 53).</prem>
 
 20
 
@@ -394,12 +394,12 @@ Findings of the Court
 28
 
 
-<prem ID="A12" T="L" S="Prec">In any case, the private creditor test is intended to determine whether the recipient undertaking would manifestly not have obtained comparable facilities from a private creditor in a situation as close as possible to that of the public creditor that sought to recover sums due to it by a debtor in financial difficulty (judgment of 24 January 2013, Frucona Košice v Commission, C‑73/11 P, EU:C:2013:32, paragraph 72) and, accordingly, whether that undertaking could, in circumstances which correspond to normal market conditions, have obtained the same advantage as that which has been made available to it through State resources (judgment of 24 January 2013, Frucona Košice v Commission, C‑73/11 P, EU:C:2013:32, paragraph 70).</prem>
+<prem ID="A12" T="L" S="Prec" SUP="A9|A10|A11">In any case, the private creditor test is intended to determine whether the recipient undertaking would manifestly not have obtained comparable facilities from a private creditor in a situation as close as possible to that of the public creditor that sought to recover sums due to it by a debtor in financial difficulty (judgment of 24 January 2013, Frucona Košice v Commission, C‑73/11 P, EU:C:2013:32, paragraph 72) and, accordingly, whether that undertaking could, in circumstances which correspond to normal market conditions, have obtained the same advantage as that which has been made available to it through State resources (judgment of 24 January 2013, Frucona Košice v Commission, C‑73/11 P, EU:C:2013:32, paragraph 70).</prem>
 
 29
 
 
-<prem ID="A13" T="L"> It follows from this that the assessment which the Commission is required, where appropriate, to carry out cannot be limited to just the options that the competent public authority actually took into consideration, but must necessarily cover all the options that a private creditor would reasonably have envisaged in such a situation.</prem>
+<prem ID="A13" T="L" S="Itpr" SUP="A11|A12"> It follows from this that the assessment which the Commission is required, where appropriate, to carry out cannot be limited to just the options that the competent public authority actually took into consideration, but must necessarily cover all the options that a private creditor would reasonably have envisaged in such a situation.</prem>
 
 30
 
@@ -638,7 +638,7 @@ Findings of the Court
 73
 
 
-<prem ID="D16" T="F" S="Itpr" REPH="D10" SUP="D11|D12|D13|D14|D15"> Paragraphs 180 to 213 and 235 of the judgment under appeal, against which the Commission’s objections referred to in paragraph 64 of the present judgment are directed, when read in the legal context referred to by the General Court, do not imply new requirements that are incompatible with the case-law of the Court of Justice.</prem>
+<prem ID="D16" T="F|L" S="Itpr" REPH="D10" SUP="D11|D12|D13|D14|D15"> Paragraphs 180 to 213 and 235 of the judgment under appeal, against which the Commission’s objections referred to in paragraph 64 of the present judgment are directed, when read in the legal context referred to by the General Court, do not imply new requirements that are incompatible with the case-law of the Court of Justice.</prem>
 
 74
 
@@ -658,7 +658,7 @@ Findings of the Court
 77
 
 
-<prem ID="D20" T="F" S="Aut" SUP="D10|D16"> As the Advocate General noted in paragraphs 125 and 131 of his Opinion, the General Court merely noted, in paragraphs 191 to 195, 198 and 199 of the judgment under appeal, the internal contradictions of the decision at issue and made findings of fact according to which none of the evidence on the administrative file was able to substantiate the liquidation factors used by the Commission.</prem>
+<prem ID="D20" T="F|L" S="Aut" SUP="D10|D16"> As the Advocate General noted in paragraphs 125 and 131 of his Opinion, the General Court merely noted, in paragraphs 191 to 195, 198 and 199 of the judgment under appeal, the internal contradictions of the decision at issue and made findings of fact according to which none of the evidence on the administrative file was able to substantiate the liquidation factors used by the Commission.</prem>
 
 78
 

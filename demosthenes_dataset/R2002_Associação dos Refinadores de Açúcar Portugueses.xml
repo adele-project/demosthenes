@@ -200,7 +200,7 @@ Admissibility of the main appeal
 	
 49 <prem ID="A4" T="L" S="Prec">However, provided that the appellant challenges the interpretation or application of Community law by the Court of First Instance, the points of law examined at first instance may be discussed again in the course of an appeal (Case C-210/98 P Salzgitter v Commission [2000] ECR I-5843, paragraph 43).</prem> <prem ID="A5" T="L" SUP="A4" S="Itpr">Indeed, if an appellant could not thus base his appeal on pleas in law and arguments already relied on before the Court of First Instance, an appeal would be deprived of part of its purpose.</prem>
 
-50 <prem ID="A6" T="F">In the present case the main appeal, taken as a whole, specifically seeks to challenge the position adopted by the Court of First Instance on various points of law raised before it at first instance.</prem><prem ID="A6bis" T="F"> It indicates clearly the aspects of the judgment under appeal which are criticised and the pleas in law and arguments on which it is based.</prem>
+50 <prem ID="A6" T="F">In the present case the main appeal, taken as a whole, specifically seeks to challenge the position adopted by the Court of First Instance on various points of law raised before it at first instance.</prem><prem ID="A6bis" T="F" SUP="A6"> It indicates clearly the aspects of the judgment under appeal which are criticised and the pleas in law and arguments on which it is based.</prem>
 
 51 <conc ID="A7" SUP="A5|A6bis">The claim that the Court should dismiss the appeal as manifestly inadmissible in its entirety must therefore be rejected.</conc>
 
@@ -328,7 +328,7 @@ Findings of the Court
 
 100 <prem ID="E13" T="F" SUP="E14|E15|E17|E18|E19|E20">Those texts make provision for the Community, or the Portuguese Republic, to grant financial support for the investment project at issue.</prem>
 
-101 <prem ID="E14" T="L">First of all, Article 16(5) of Regulation No 866/90, a regulation adopted on the basis of Articles 42 and 43 of the Treaty and thus an integral part of the common agricultural policy, makes provision for Member States to grant, over and above the measures specifically provided for by that regulation, aid for the processing and marketing of agricultural products, under the conditions laid down by Articles 92 to 94 of the Treaty.</prem>
+101 <prem ID="E14" T="L" S="Rule">First of all, Article 16(5) of Regulation No 866/90, a regulation adopted on the basis of Articles 42 and 43 of the Treaty and thus an integral part of the common agricultural policy, makes provision for Member States to grant, over and above the measures specifically provided for by that regulation, aid for the processing and marketing of agricultural products, under the conditions laid down by Articles 92 to 94 of the Treaty.</prem>
 
 102 <prem ID="E15" T="F" SUP="E16">Next, the aid granted to DAI meets the criteria for eligibility of investment liable to benefit from financial aid under the Guidance Section of the EAGGF laid down by Decision 94/173.</prem> <prem ID="E16" T="F">That decision provides, at point 2.8 of its annex, that, by way of exception to the rule which excludes investment in the sugar sector, investment for the purpose of the utilisation of the quota provided for in the Act of Accession of the Kingdom of Spain and the Portuguese Republic may be given Community financing.</prem>
 
@@ -338,7 +338,7 @@ Findings of the Court
 
 105 <prem ID="E21" T="F">Finally, it must be pointed out that the fact that the investment made by DAI is specifically taken into account is a result precisely of the special treatment given to the Portuguese Republic by the Act of Accession of the Kingdom of Spain and the Portuguese Republic, as the Court of First Instance observed at paragraph 89 of the judgment under appeal.</prem>
 
-106 <prem ID="E22" T="F" SUP="E3|E8|E10|E11|E12|E12bis|E13">Accordingly, the appellants' argument that the contested decision creates an artificial sugar producer and distorts competition by aggravating overproduction on the common market in sugar must be rejected.</prem>
+106 <prem ID="E22" T="F" SUP="E3|E8|E10|E11|E12|E12bis|E13|E21">Accordingly, the appellants' argument that the contested decision creates an artificial sugar producer and distorts competition by aggravating overproduction on the common market in sugar must be rejected.</prem>
 
 107 <prem ID="E23" T="F" SUP="E22">It follows from the foregoing that, in holding that the tax reliefs granted to DAI were not incompatible with the aims of the common agricultural policy, the Court of First Instance did not err in law.</prem> <conc ID="E24" SUP="E23">Accordingly, the third plea can only be rejected.</conc>
 
